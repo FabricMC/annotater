@@ -35,6 +35,10 @@ group int
    @scope class net.minecraft.nbt.ByteTag$1
    net.minecraft.nbt.ByteTag.SELF_SIZE_IN_BYTES
 
+group int
+   @scope class net.minecraft.nbt.ByteTag$1
+   java.lang.Byte.BYTES
+
 # CompoundTag
 group int
    @scope class net.minecraft.nbt.CompoundTag
@@ -42,6 +46,11 @@ group int
    net.minecraft.nbt.CompoundTag.SELF_SIZE_IN_BYTES
    net.minecraft.nbt.Tag.STRING_SIZE
    net.minecraft.nbt.CompoundTag.MAP_ENTRY_SIZE_IN_BYTES + net.minecraft.nbt.Tag.OBJECT_REFERENCE # doesn't unpick 36 in sizeInBytes()
+   
+group int
+   @scope class net.minecraft.nbt.CompoundTag$1
+   @scope method net.minecraft.nbt.CompoundTag sizeInBytes ()I
+   java.lang.Character.BYTES
 
 # DoubleTag
 group int
@@ -110,3 +119,4 @@ group int
    @scope class net.minecraft.nbt.StringTag
    @scope class net.minecraft.nbt.StringTag$1
    net.minecraft.nbt.StringTag.SELF_SIZE_IN_BYTES
+   java.lang.Character.BYTES
