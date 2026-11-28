@@ -1,0 +1,268 @@
+unpick v4
+
+group int potion_argb_color
+   @format hex
+   net.minecraft.world.entity.projectile.arrow.Arrow.NO_EFFECT_COLOR
+   net.minecraft.world.item.alchemy.PotionContents.BASE_POTION_COLOR
+
+group int argb_color
+   @format hex
+   net.minecraft.util.CommonColors.*
+   net.minecraft.world.level.DryFoliageColor.FOLIAGE_DRY_DEFAULT
+   net.minecraft.world.level.FoliageColor.FOLIAGE_EVERGREEN
+   net.minecraft.world.level.FoliageColor.FOLIAGE_BIRCH
+   net.minecraft.world.level.FoliageColor.FOLIAGE_DEFAULT
+   net.minecraft.world.level.FoliageColor.FOLIAGE_MANGROVE
+   net.minecraft.client.color.block.BlockColors.LILY_PAD_DEFAULT
+   net.minecraft.client.color.block.BlockColors.LILY_PAD_IN_WORLD
+   net.minecraft.world.item.component.DyedItemColor.LEATHER_COLOR
+   net.minecraft.core.particles.DustParticleOptions.REDSTONE_PARTICLE_COLOR
+   net.minecraft.world.item.alchemy.PotionContents.BASE_POTION_COLOR
+   net.minecraft.realms.RealmsScreen.COLOR_DARK_GRAY
+   net.minecraft.realms.RealmsScreen.COLOR_GREEN
+   net.minecraft.realms.RealmsScreen.COLOR_LINK
+   net.minecraft.realms.RealmsScreen.COLOR_LINK_HOVER
+   com.mojang.realmsclient.gui.screens.RealmsPopups.COLOR_INFO
+
+# ARGB utils
+target_method net.minecraft.util.ARGB alpha (I)I
+   param 0 argb_color
+target_method net.minecraft.util.ARGB red (I)I
+   param 0 argb_color
+target_method net.minecraft.util.ARGB green (I)I
+   param 0 argb_color
+target_method net.minecraft.util.ARGB blue (I)I
+   param 0 argb_color
+target_method net.minecraft.util.ARGB color (IIII)I
+   return argb_color
+target_method net.minecraft.util.ARGB color (III)I
+   return argb_color
+target_method net.minecraft.util.ARGB color (Lnet/minecraft/world/phys/Vec3;)I
+   return argb_color
+target_method net.minecraft.util.ARGB colorFromFloat (FFFF)I
+   return argb_color
+target_method net.minecraft.util.ARGB colorFromVector3f (Lorg/joml/Vector3fc;)I
+   return argb_color
+target_method net.minecraft.util.ARGB colorFromVector4f (Lorg/joml/Vector4fc;)I
+   return argb_color
+target_method net.minecraft.util.ARGB multiply (II)I
+   param 0 argb_color
+   param 1 argb_color
+   return argb_color
+target_method net.minecraft.util.ARGB scaleRGB (IF)I
+   param 0 argb_color
+   return argb_color
+target_method net.minecraft.util.ARGB scaleRGB (II)I
+   param 0 argb_color
+   return argb_color
+target_method net.minecraft.util.ARGB scaleRGB (IFFF)I
+   param 0 argb_color
+   return argb_color
+target_method net.minecraft.util.ARGB greyscale (I)I
+   param 0 argb_color
+   return argb_color
+target_method net.minecraft.util.ARGB srgbLerp (FII)I
+   param 1 argb_color
+   param 2 argb_color
+   return argb_color
+target_method net.minecraft.util.ARGB opaque (I)I
+   param 0 argb_color
+   return argb_color
+target_method net.minecraft.util.ARGB transparent (I)I
+   param 0 argb_color
+   return argb_color
+target_method net.minecraft.util.ARGB color (II)I
+   param 1 argb_color
+   return argb_color
+target_method net.minecraft.util.ARGB color (FI)I
+   param 1 argb_color
+   return argb_color
+
+# Font preperation
+target_method net.minecraft.client.gui.Font prepareText (Ljava/lang/String;FFIZI)Lnet/minecraft/client/gui/Font$PreparedText;
+	param 3 argb_color
+   param 5 argb_color
+target_method net.minecraft.client.gui.Font prepareText (Lnet/minecraft/util/FormattedCharSequence;FFIZZI)Lnet/minecraft/client/gui/Font$PreparedText;
+	param 3 argb_color
+   param 6 argb_color
+target_method net.minecraft.client.gui.Font prepareBackground (FFFFI)Lnet/minecraft/client/gui/font/TextRenderable;
+	param 4 argb_color
+target_method net.minecraft.client.gui.Font prepare8xTextOutline (Lnet/minecraft/util/FormattedCharSequence;FFI)Lnet/minecraft/client/gui/Font$PreparedText;
+   param 3 argb_color
+
+# GUI extracting
+target_method net.minecraft.client.gui.GuiGraphicsExtractor horizontalLine (IIII)V
+   param 3 argb_color
+target_method net.minecraft.client.gui.GuiGraphicsExtractor verticalLine (IIII)V
+   param 3 argb_color
+target_method net.minecraft.client.gui.GuiGraphicsExtractor fill (IIIII)V
+   param 4 argb_color
+target_method net.minecraft.client.gui.GuiGraphicsExtractor fill (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;IIIII)V
+   param 5 argb_color
+target_method net.minecraft.client.gui.GuiGraphicsExtractor fillGradient (IIIIII)V
+   param 4 argb_color
+   param 5 argb_color
+target_method net.minecraft.client.gui.GuiGraphicsExtractor outline (IIIII)V
+   param 4 argb_color
+target_method net.minecraft.client.gui.GuiGraphicsExtractor innerFill (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/client/gui/render/TextureSetup;IIIIILjava/lang/Integer;)V
+   param 6 argb_color
+target_method net.minecraft.client.gui.GuiGraphicsExtractor text (Lnet/minecraft/client/gui/Font;Ljava/lang/String;III)V
+   param 4 argb_color
+target_method net.minecraft.client.gui.GuiGraphicsExtractor text (Lnet/minecraft/client/gui/Font;Ljava/lang/String;IIIZ)V
+   param 4 argb_color
+target_method net.minecraft.client.gui.GuiGraphicsExtractor text (Lnet/minecraft/client/gui/Font;Lnet/minecraft/util/FormattedCharSequence;III)V
+   param 4 argb_color
+target_method net.minecraft.client.gui.GuiGraphicsExtractor text (Lnet/minecraft/client/gui/Font;Lnet/minecraft/util/FormattedCharSequence;IIIZ)V
+   param 4 argb_color
+target_method net.minecraft.client.gui.GuiGraphicsExtractor text (Lnet/minecraft/client/gui/Font;Lnet/minecraft/network/chat/Component;III)V
+   param 4 argb_color
+target_method net.minecraft.client.gui.GuiGraphicsExtractor text (Lnet/minecraft/client/gui/Font;Lnet/minecraft/network/chat/Component;IIIZ)V
+   param 4 argb_color
+target_method net.minecraft.client.gui.GuiGraphicsExtractor centeredText (Lnet/minecraft/client/gui/Font;Ljava/lang/String;III)V
+   param 4 argb_color
+target_method net.minecraft.client.gui.GuiGraphicsExtractor centeredText (Lnet/minecraft/client/gui/Font;Lnet/minecraft/network/chat/Component;III)V
+   param 4 argb_color
+target_method net.minecraft.client.gui.GuiGraphicsExtractor centeredText (Lnet/minecraft/client/gui/Font;Lnet/minecraft/util/FormattedCharSequence;III)V
+   param 4 argb_color
+target_method net.minecraft.client.gui.GuiGraphicsExtractor textWithWordWrap (Lnet/minecraft/client/gui/Font;Lnet/minecraft/network/chat/FormattedText;IIII)I
+   param 5 argb_color
+target_method net.minecraft.client.gui.GuiGraphicsExtractor textWithWordWrap (Lnet/minecraft/client/gui/Font;Lnet/minecraft/network/chat/FormattedText;IIIIZ)I
+   param 5 argb_color
+target_method net.minecraft.client.gui.GuiGraphicsExtractor textWithBackdrop (Lnet/minecraft/client/gui/Font;Lnet/minecraft/network/chat/Component;IIII)V
+   param 5 argb_color
+target_method net.minecraft.client.gui.GuiGraphicsExtractor blit (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/resources/Identifier;IIFFIIIII)V
+   param 10 argb_color
+target_method net.minecraft.client.gui.GuiGraphicsExtractor blit (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/resources/Identifier;IIFFIIIIIII)V
+   param 12 argb_color
+target_method net.minecraft.client.gui.GuiGraphicsExtractor blitSprite (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/resources/Identifier;IIIII)V
+   param 6 argb_color
+target_method net.minecraft.client.gui.GuiGraphicsExtractor blitSprite (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/resources/Identifier;IIIIIIIII)V
+   param 10 argb_color
+target_method net.minecraft.client.gui.GuiGraphicsExtractor blitSprite (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;IIIII)V
+   param 6 argb_color
+target_method net.minecraft.client.gui.GuiGraphicsExtractor blitNineSlicedSprite (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;Lnet/minecraft/client/resources/metadata/gui/GuiSpriteScaling$NineSlice;IIIII)V
+   param 7 argb_color
+target_method net.minecraft.client.gui.GuiGraphicsExtractor blitNineSliceInnerSegment (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/client/resources/metadata/gui/GuiSpriteScaling$NineSlice;Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;IIIIIIIIIII)V
+   param 13 argb_color
+target_method net.minecraft.client.gui.GuiGraphicsExtractor blitTiledSprite (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;IIIIIIIIIII)V
+   param 12 argb_color
+target_method net.minecraft.client.gui.GuiGraphicsExtractor innerBlit (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/resources/Identifier;IIIIFFFFI)V
+   param 10 argb_color
+target_method net.minecraft.client.gui.GuiGraphicsExtractor innerBlit (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lcom/mojang/renderpearl/api/textures/GpuTextureView;Lcom/mojang/renderpearl/api/textures/GpuSampler;IIIIFFFFI)V
+   param 11 argb_color
+target_method net.minecraft.client.gui.GuiGraphicsExtractor innerTiledBlit (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lcom/mojang/renderpearl/api/textures/GpuTextureView;Lcom/mojang/renderpearl/api/textures/GpuSampler;IIIIIIFFFFI)V
+   param 13 argb_color
+
+target_method net.minecraft.client.renderer.state.gui.BlitRenderState <init> (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/client/gui/render/TextureSetup;Lorg/joml/Matrix3x2f;IIIIFFFFILnet/minecraft/client/gui/navigation/ScreenRectangle;)V
+   param 11 argb_color
+target_method net.minecraft.client.renderer.state.gui.BlitRenderState <init> (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/client/gui/render/TextureSetup;Lorg/joml/Matrix3x2fc;IIIIFFFFILnet/minecraft/client/gui/navigation/ScreenRectangle;Lnet/minecraft/client/gui/navigation/ScreenRectangle;)V
+   param 11 argb_color
+target_method net.minecraft.client.renderer.state.gui.BlitRenderState color ()I
+   return argb_color
+target_field net.minecraft.client.renderer.state.gui.BlitRenderState color I argb_color
+
+# Item tints
+target_method net.minecraft.client.color.item.Constant <init> (I)V
+   param 0 argb_color
+target_method net.minecraft.client.color.item.Constant value ()I
+   return argb_color
+target_field net.minecraft.client.color.item.Constant value I argb_color
+
+target_method net.minecraft.client.color.item.CustomModelDataSource <init> (II)V
+   param 1 argb_color
+target_method net.minecraft.client.color.item.CustomModelDataSource defaultColor ()I
+   return argb_color
+target_field net.minecraft.client.color.item.CustomModelDataSource defaultColor I argb_color
+
+target_method net.minecraft.client.color.item.Dye <init> (I)V
+   param 0 argb_color
+target_method net.minecraft.client.color.item.Dye defaultColor ()I
+   return argb_color
+target_field net.minecraft.client.color.item.Dye defaultColor I argb_color
+
+target_method net.minecraft.client.color.item.Firework <init> (I)V
+   param 0 argb_color
+target_method net.minecraft.client.color.item.Firework defaultColor ()I
+   return argb_color
+target_field net.minecraft.client.color.item.Firework defaultColor I argb_color
+
+target_method net.minecraft.client.color.item.Potion <init> (I)V
+   param 0 argb_color
+target_method net.minecraft.client.color.item.Potion defaultColor ()I
+   return argb_color
+target_field net.minecraft.client.color.item.Potion defaultColor I argb_color
+
+
+target_method net.minecraft.client.color.item.ItemTintSource calculate (Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/world/entity/LivingEntity;)I
+   return argb_color
+
+# Misc
+target_method net.minecraft.client.data.models.model.ItemModelUtils constantTint (I)Lnet/minecraft/client/color/item/ItemTintSource;
+   param 0 argb_color
+
+target_method com.mojang.blaze3d.vertex.VertexConsumer setColor (I)Lcom/mojang/blaze3d/vertex/VertexConsumer;
+	param 0 argb_color
+
+target_method net.minecraft.client.color.block.BlockTintSources constant (I)Lnet/minecraft/client/color/block/BlockTintSource;
+   param 0 argb_color
+target_method net.minecraft.client.color.block.BlockTintSources constant (II)Lnet/minecraft/client/color/block/BlockTintSource;
+   param 0 argb_color
+   param 1 argb_color
+
+target_method net.minecraft.client.color.block.BlockTintSource color (Lnet/minecraft/world/level/block/state/BlockState;)I
+   return argb_color
+
+target_method net.minecraft.client.data.models.BlockModelGenerators createTintedLeaves (Lnet/minecraft/world/level/block/Block;Lnet/minecraft/client/data/models/model/TexturedModel$Provider;I)V
+   param 2 argb_color
+target_method net.minecraft.client.data.models.ItemModelGenerators generateItemWithTintedBaseLayer (Lnet/minecraft/world/item/Item;I)V
+   param 1 argb_color
+
+target_method net.minecraft.world.level.ColorMapColorUtil get (DD[II)I
+   param 3 argb_color
+   return argb_color
+
+target_method net.minecraft.world.item.alchemy.PotionContents getColor ()I
+   return potion_argb_color
+target_method net.minecraft.world.item.alchemy.PotionContents getColorOr (I)I
+   param 0 potion_argb_color
+   return potion_argb_color
+
+target_method net.minecraft.world.entity.projectile.arrow.Arrow getColor ()I
+   return potion_argb_color
+
+target_method net.minecraft.world.level.block.RedstoneWireBlock getColorForPower (I)I
+   return argb_color
+target_method net.minecraft.world.level.block.RedstoneWireBlock spawnParticlesAlongLine (Lnet/minecraft/world/level/Level;Lnet/minecraft/util/RandomSource;Lnet/minecraft/core/BlockPos;ILnet/minecraft/core/Direction;Lnet/minecraft/core/Direction;FF)V
+   param 3 argb_color
+
+target_method net.minecraft.core.particles.DustParticleOptions <init> (IF)V
+   param 0 argb_color
+target_field net.minecraft.core.particles.DustParticleOptions color I argb_color
+
+target_method net.minecraft.core.particles.ColorParticleOption <init> (Lnet/minecraft/core/particles/ParticleType;I)V
+   param 1 potion_argb_color
+target_method net.minecraft.core.particles.ColorParticleOption create (Lnet/minecraft/core/particles/ParticleType;I)Lnet/minecraft/core/particles/ColorParticleOption;
+   param 1 potion_argb_color
+target_field net.minecraft.core.particles.ColorParticleOption color I potion_argb_color
+
+target_method net.minecraft.client.renderer.blockentity.state.BeaconRenderState$Section <init> (II)V
+   param 0 argb_color
+target_method net.minecraft.client.renderer.blockentity.state.BeaconRenderState$Section color ()I
+   return argb_color
+target_method net.minecraft.world.level.block.entity.BeaconBeamOwner$Section <init> (I)V
+   param 0 argb_color
+target_method net.minecraft.world.level.block.entity.BeaconBeamOwner$Section getColor ()I
+   return argb_color
+target_field net.minecraft.world.level.block.entity.BeaconBeamOwner$Section color I argb_color
+
+# These technically accept RGB colors, not ARGB;
+# however, it ignores the alpha part, so there is no problem passing ARGB.
+
+target_method net.minecraft.network.chat.TextColor fromRgb (I)Lnet/minecraft/network/chat/TextColor;
+	param 0 argb_color
+target_method net.minecraft.network.chat.Style withColor (I)Lnet/minecraft/network/chat/Style;
+	param 0 argb_color
+target_method net.minecraft.network.chat.Style withShadowColor (I)Lnet/minecraft/network/chat/Style;
+	param 0 argb_color
+target_method net.minecraft.network.chat.MutableComponent withColor (I)Lnet/minecraft/network/chat/MutableComponent;
+	param 0 argb_color
