@@ -92,6 +92,11 @@ group int
    @scope class net.minecraft.nbt.ListTag$1
    net.minecraft.nbt.ListTag.SELF_SIZE_IN_BYTES
    net.minecraft.nbt.Tag.OBJECT_REFERENCE
+   net.minecraft.nbt.Tag.TAG_COMPOUND
+
+group int
+   @scope method net.minecraft.nbt.ListTag identifyRawElementType ()B
+   net.minecraft.nbt.Tag.TAG_END
 
 # LongArrayTag
 group int
@@ -120,3 +125,10 @@ group int
    @scope class net.minecraft.nbt.StringTag$1
    net.minecraft.nbt.StringTag.SELF_SIZE_IN_BYTES
    java.lang.Character.BYTES
+
+group int
+   @scope class net.minecraft.nbt.StringTag
+   net.minecraft.nbt.StringTag.DOUBLE_QUOTE
+   net.minecraft.nbt.StringTag.SINGLE_QUOTE
+   net.minecraft.nbt.StringTag.ESCAPE
+   net.minecraft.nbt.StringTag.NOT_SET
