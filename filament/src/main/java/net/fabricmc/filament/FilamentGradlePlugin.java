@@ -40,10 +40,10 @@ public final class FilamentGradlePlugin implements Plugin<Project> {
 	@Override
 	public void apply(Project project) {
         final var gitRef = project.getProviders()
-                .exec(x -> x.commandLine("git", "rev-parse", "--abbrev-ref", "HEAD"))
-                .getStandardOutput()
-                .getAsText()
-                .map(String::trim);
+			.exec(x -> x.commandLine("git", "rev-parse", "--abbrev-ref", "HEAD"))
+			.getStandardOutput()
+			.getAsText()
+			.map(String::trim);
 		project.getPluginManager().apply("net.fabricmc.fabric-loom");
 
 		final TaskContainer tasks = project.getTasks();
