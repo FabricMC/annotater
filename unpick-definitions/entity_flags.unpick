@@ -1,0 +1,123 @@
+unpick v4
+
+group int bee_flags
+   @flags
+   net.minecraft.world.entity.animal.bee.Bee.FLAG_ROLL
+   net.minecraft.world.entity.animal.bee.Bee.FLAG_HAS_STUNG
+   net.minecraft.world.entity.animal.bee.Bee.FLAG_HAS_NECTAR
+
+target_method net.minecraft.world.entity.animal.bee.Bee getFlag (I)Z
+   param 0 bee_flags
+target_method net.minecraft.world.entity.animal.bee.Bee setFlag (IZ)V
+   param 0 bee_flags
+
+group int fox_flags
+   @flags
+   net.minecraft.world.entity.animal.fox.Fox.FLAG_SITTING
+   net.minecraft.world.entity.animal.fox.Fox.FLAG_CROUCHING
+   net.minecraft.world.entity.animal.fox.Fox.FLAG_INTERESTED
+   net.minecraft.world.entity.animal.fox.Fox.FLAG_POUNCING
+   net.minecraft.world.entity.animal.fox.Fox.FLAG_SLEEPING
+   net.minecraft.world.entity.animal.fox.Fox.FLAG_FACEPLANTED
+   net.minecraft.world.entity.animal.fox.Fox.FLAG_DEFENDING
+
+target_method net.minecraft.world.entity.animal.fox.Fox getFlag (I)Z
+   param 0 fox_flags
+target_method net.minecraft.world.entity.animal.fox.Fox setFlag (IZ)V
+   param 0 fox_flags
+
+group int horse_flags
+   @flags
+   net.minecraft.world.entity.animal.equine.AbstractHorse.FLAG_TAME
+   net.minecraft.world.entity.animal.equine.AbstractHorse.FLAG_BRED
+   net.minecraft.world.entity.animal.equine.AbstractHorse.FLAG_STANDING
+   net.minecraft.world.entity.animal.equine.AbstractHorse.FLAG_OPEN_MOUTH
+
+target_method net.minecraft.world.entity.animal.equine.AbstractHorse getFlag (I)Z
+   param 0 horse_flags
+target_method net.minecraft.world.entity.animal.equine.AbstractHorse setFlag (IZ)V
+   param 0 horse_flags
+
+group int living_entity_flags
+   @flags
+   net.minecraft.world.entity.LivingEntity.LIVING_ENTITY_FLAG_IS_USING
+   net.minecraft.world.entity.LivingEntity.LIVING_ENTITY_FLAG_OFF_HAND
+   net.minecraft.world.entity.LivingEntity.LIVING_ENTITY_FLAG_SPIN_ATTACK
+
+target_method net.minecraft.world.entity.LivingEntity setLivingEntityFlag (IZ)V
+   param 0 living_entity_flags
+
+group int panda_flags
+   @flags
+   net.minecraft.world.entity.animal.panda.Panda.FLAG_SNEEZE
+   net.minecraft.world.entity.animal.panda.Panda.FLAG_ROLL
+   net.minecraft.world.entity.animal.panda.Panda.FLAG_SIT
+   net.minecraft.world.entity.animal.panda.Panda.FLAG_ON_BACK
+
+target_method net.minecraft.world.entity.animal.panda.Panda getFlag (I)Z
+   param 0 panda_flags
+target_method net.minecraft.world.entity.animal.panda.Panda setFlag (IZ)V
+   param 0 panda_flags
+
+group int arrow_flags
+   @flags
+   net.minecraft.world.entity.projectile.arrow.AbstractArrow.FLAG_CRIT
+   net.minecraft.world.entity.projectile.arrow.AbstractArrow.FLAG_NOPHYSICS
+
+target_method net.minecraft.world.entity.projectile.arrow.AbstractArrow setFlag (IZ)V
+   param 0 arrow_flags
+
+group int vex_flags
+   @flags
+   net.minecraft.world.entity.monster.Vex.FLAG_IS_CHARGING
+
+target_method net.minecraft.world.entity.monster.Vex getVexFlag (I)Z
+   param 0 vex_flags
+target_method net.minecraft.world.entity.monster.Vex setVexFlag (IZ)V
+   param 0 vex_flags
+
+group int armor_stand_flags
+   @flags
+   net.minecraft.world.entity.decoration.ArmorStand.CLIENT_FLAG_SMALL
+   net.minecraft.world.entity.decoration.ArmorStand.CLIENT_FLAG_SHOW_ARMS
+   net.minecraft.world.entity.decoration.ArmorStand.CLIENT_FLAG_NO_BASEPLATE
+   net.minecraft.world.entity.decoration.ArmorStand.CLIENT_FLAG_MARKER
+
+target_method net.minecraft.world.entity.decoration.ArmorStand setBit (BIZ)B
+   param 1 armor_stand_flags
+
+group int text_display_flags
+   @flags
+   net.minecraft.world.entity.Display$TextDisplay.FLAG_SHADOW
+   net.minecraft.world.entity.Display$TextDisplay.FLAG_SEE_THROUGH
+   net.minecraft.world.entity.Display$TextDisplay.FLAG_USE_DEFAULT_BACKGROUND
+   net.minecraft.world.entity.Display$TextDisplay.FLAG_ALIGN_LEFT
+   net.minecraft.world.entity.Display$TextDisplay.FLAG_ALIGN_RIGHT
+
+target_method net.minecraft.world.entity.Display$TextDisplay loadFlag (BLnet/minecraft/world/level/storage/ValueInput;Ljava/lang/String;B)B
+   param 3 text_display_flags
+target_method net.minecraft.world.entity.Display$TextDisplay storeFlag (BLnet/minecraft/world/level/storage/ValueOutput;Ljava/lang/String;B)V
+   param 3 text_display_flags
+target_method net.minecraft.world.entity.Display$TextDisplay getAlign (B)Lnet/minecraft/world/entity/Display$TextDisplay$Align;
+   param 0 text_display_flags
+target_method net.minecraft.world.entity.Display$TextDisplay getFlags ()B
+   return text_display_flags
+target_method net.minecraft.world.entity.Display$TextDisplay setFlags (B)V
+   param 0 text_display_flags
+
+group int entity_flags
+   net.minecraft.world.entity.Entity.FLAG_ONFIRE
+   net.minecraft.world.entity.Entity.FLAG_SHIFT_KEY_DOWN
+   net.minecraft.world.entity.Entity.FLAG_SPRINTING
+   net.minecraft.world.entity.Entity.FLAG_SWIMMING
+   net.minecraft.world.entity.Entity.FLAG_INVISIBLE
+   net.minecraft.world.entity.Entity.FLAG_GLOWING
+   net.minecraft.world.entity.Entity.FLAG_FALL_FLYING
+
+target_annotation net.minecraft.world.entity.Entity$Flags entity_flags
+target_method net.minecraft.world.entity.Entity getSharedFlag (I)Z
+   param 0 entity_flags
+target_method net.minecraft.world.entity.Entity setSharedFlag (IZ)V
+   param 0 entity_flags
+
+

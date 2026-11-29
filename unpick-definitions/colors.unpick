@@ -200,3 +200,5 @@ target_method net.minecraft.network.chat.Style withShadowColor (I)Lnet/minecraft
 
 target_method net.minecraft.network.chat.MutableComponent withColor (I)Lnet/minecraft/network/chat/MutableComponent;
    param 0 argb_color
+
+target_field net.minecraft.world.entity.Display$TextDisplay INITIAL_BACKGROUND I argb_color
