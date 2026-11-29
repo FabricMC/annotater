@@ -7,7 +7,9 @@ import java.io.UncheckedIOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 import java.util.concurrent.atomic.AtomicInteger;
 import java.util.stream.Stream;
 
@@ -18,6 +20,7 @@ import daomephsta.unpick.api.classresolvers.ClassResolvers;
 import daomephsta.unpick.api.classresolvers.IClassResolver;
 import daomephsta.unpick.constantmappers.datadriven.parser.UnpickSyntaxException;
 import daomephsta.unpick.constantmappers.datadriven.parser.v3.UnpickV3Reader;
+import daomephsta.unpick.constantmappers.datadriven.tree.GroupDefinition;
 import org.gradle.api.DefaultTask;
 import org.gradle.api.file.ConfigurableFileCollection;
 import org.gradle.api.tasks.InputFiles;
@@ -82,6 +85,7 @@ public abstract class CheckUnpickDefinitionsTask extends DefaultTask {
 
 				AtomicInteger failureCount = new AtomicInteger(0);
 				String[] currentFile = new String[1];
+				Map<String, String> groupFiles = new HashMap<>();
 
 				// A single validator for all files, so that each file may reference the groups declared in the others
 				ValidatingUnpickV3Visitor validator = new ValidatingUnpickV3Visitor(classResolver) {
@@ -92,6 +96,21 @@ public abstract class CheckUnpickDefinitionsTask extends DefaultTask {
 						}
 
 						super.visitHeader(version);
+					}
+
+					@Override
+					public void visitGroupDefinition(GroupDefinition groupDefinition) {
+						String name = groupDefinition.name();
+
+						if (name != null) {
+							String declaringFile = groupFiles.putIfAbsent(name, currentFile[0]);
+
+							if (declaringFile != null && !declaringFile.equals(currentFile[0])) {
+								report(currentFile[0], new UnpickSyntaxException("Group " + name + " is already declared in " + declaringFile), failureCount);
+							}
+						}
+
+						super.visitGroupDefinition(groupDefinition);
 					}
 
 					@Override
