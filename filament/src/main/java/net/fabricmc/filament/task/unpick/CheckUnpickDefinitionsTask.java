@@ -20,9 +20,9 @@ import daomephsta.unpick.constantmappers.datadriven.parser.UnpickSyntaxException
 import daomephsta.unpick.constantmappers.datadriven.parser.v3.UnpickV3Reader;
 import org.gradle.api.DefaultTask;
 import org.gradle.api.file.ConfigurableFileCollection;
-import org.gradle.api.file.DirectoryProperty;
-import org.gradle.api.tasks.InputDirectory;
 import org.gradle.api.tasks.InputFiles;
+import org.gradle.api.tasks.PathSensitive;
+import org.gradle.api.tasks.PathSensitivity;
 import org.gradle.api.tasks.TaskAction;
 import org.gradle.workers.WorkAction;
 import org.gradle.workers.WorkParameters;
@@ -31,14 +31,16 @@ import org.gradle.workers.WorkerExecutor;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
+import net.fabricmc.filament.task.unpick.UnpickFiles.UnpickFile;
 import net.fabricmc.loom.util.FileSystemUtil;
 
 public abstract class CheckUnpickDefinitionsTask extends DefaultTask {
 	private static final Logger LOGGER = LoggerFactory.getLogger(CheckUnpickDefinitionsTask.class);
 	private static final int CURRENT_UNPICK_VERSION = 4;
 
-	@InputDirectory
-	public abstract DirectoryProperty getInput();
+	@InputFiles
+	@PathSensitive(PathSensitivity.RELATIVE)
+	public abstract ConfigurableFileCollection getInput();
 
 	@InputFiles
 	public abstract ConfigurableFileCollection getClasspath();
@@ -50,13 +52,13 @@ public abstract class CheckUnpickDefinitionsTask extends DefaultTask {
 	public void run() {
 		WorkQueue workQueue = getWorkerExecutor().noIsolation();
 		workQueue.submit(CheckAction.class, parameters -> {
-			parameters.getInput().set(getInput());
+			parameters.getInput().setFrom(getInput());
 			parameters.getClasspath().setFrom(getClasspath());
 		});
 	}
 
 	public interface CheckParameters extends WorkParameters {
-		DirectoryProperty getInput();
+		ConfigurableFileCollection getInput();
 		ConfigurableFileCollection getClasspath();
 	}
 
@@ -79,29 +81,40 @@ public abstract class CheckUnpickDefinitionsTask extends DefaultTask {
 				IClassResolver classResolver = combineClassResolver(classResolvers);
 
 				AtomicInteger failureCount = new AtomicInteger(0);
-				getParameters().getInput().getAsFileTree().getFiles().parallelStream().forEach(unpickFile -> {
-					if (unpickFile.isDirectory() || !unpickFile.getName().endsWith(".unpick")) {
-						return;
-					}
+				String[] currentFile = new String[1];
 
-					List<UnpickSyntaxException> errors;
-
-					try {
-						errors = validateUnpickFile(unpickFile, classResolver, classpathJars);
-					} catch (IOException e) {
-						throw new UncheckedIOException(e);
-					}
-
-					if (!errors.isEmpty()) {
-						Path relativePath = getParameters().getInput().getAsFile().get().toPath().relativize(unpickFile.toPath());
-
-						for (UnpickSyntaxException error : errors) {
-							LOGGER.error("{}: {}", relativePath, error.getMessage());
+				// A single validator for all files, so that each file may reference the groups declared in the others
+				ValidatingUnpickV3Visitor validator = new ValidatingUnpickV3Visitor(classResolver) {
+					@Override
+					public void visitHeader(int version) {
+						if (version != CURRENT_UNPICK_VERSION) {
+							report(currentFile[0], new UnpickSyntaxException(1, 1, "Unpick file is v" + version + ", should be v" + CURRENT_UNPICK_VERSION), failureCount);
 						}
 
-						failureCount.addAndGet(errors.size());
+						super.visitHeader(version);
 					}
-				});
+
+					@Override
+					public boolean packageExists(String packageName) {
+						return CheckAction.packageExists(classpathJars, packageName);
+					}
+				};
+
+				for (UnpickFile file : UnpickFiles.find(getParameters().getInput())) {
+					currentFile[0] = file.relativePath();
+
+					try (UnpickV3Reader reader = new UnpickV3Reader(new FileReader(file.file()))) {
+						reader.accept(validator);
+					} catch (UnpickSyntaxException e) {
+						report(file.relativePath(), e, failureCount);
+					}
+				}
+
+				// TODO: built-in support for validation across multiple files, so these errors name their file
+				for (UnpickSyntaxException error : validator.finishValidation()) {
+					LOGGER.error("{}", error.getMessage());
+					failureCount.incrementAndGet();
+				}
 
 				if (failureCount.get() != 0) {
 					throw new UnpickSyntaxException("There were " + failureCount.get() + " unpick check failures, see prior log messages for details");
@@ -119,6 +132,11 @@ public abstract class CheckUnpickDefinitionsTask extends DefaultTask {
 			}
 		}
 
+		private static void report(String fileName, UnpickSyntaxException error, AtomicInteger failureCount) {
+			LOGGER.error("{}: {}", fileName, error.getMessage());
+			failureCount.incrementAndGet();
+		}
+
 		private static IClassResolver combineClassResolver(List<IClassResolver> classResolvers) {
 			if (classResolvers.isEmpty()) {
 				throw new IllegalArgumentException("classResolvers cannot be empty");
@@ -131,30 +149,6 @@ public abstract class CheckUnpickDefinitionsTask extends DefaultTask {
 			}
 
 			return result;
-		}
-
-		private static List<UnpickSyntaxException> validateUnpickFile(File file, IClassResolver classResolver, List<FileSystemUtil.Delegate> classpathJars) throws IOException {
-			try (UnpickV3Reader reader = new UnpickV3Reader(new FileReader(file))) {
-				List<UnpickSyntaxException> errors = new ArrayList<>();
-				ValidatingUnpickV3Visitor validator = new ValidatingUnpickV3Visitor(classResolver) {
-					@Override
-					public void visitHeader(int version) {
-						if (version != CURRENT_UNPICK_VERSION) {
-							errors.add(new UnpickSyntaxException(1, 1, "Unpick file is v" + version + ", should be v" + CURRENT_UNPICK_VERSION));
-						}
-
-						super.visitHeader(version);
-					}
-
-					@Override
-					public boolean packageExists(String packageName) {
-						return CheckAction.packageExists(classpathJars, packageName);
-					}
-				};
-				reader.accept(validator);
-				errors.addAll(validator.finishValidation());
-				return errors;
-			}
 		}
 
 		private static boolean packageExists(List<FileSystemUtil.Delegate> classpathJars, String packageName) {

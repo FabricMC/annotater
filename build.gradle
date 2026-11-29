@@ -23,6 +23,15 @@ dependencies {
 	decompileClasspath 'net.fabricmc:fabric-loader:0.19.5'
 }
 
+tasks.named('downloadGlRegistry') {
+	url = 'https://raw.githubusercontent.com/KhronosGroup/OpenGL-Registry/6af574a14089ccfee87efe230ebcdd8742859813/xml/gl.xml'
+	sha1 = '3c84d40cf661f5118a2b2e2a61677da8b53f2a0c'
+}
+tasks.named('downloadVkRegistry') {
+	url = 'https://raw.githubusercontent.com/KhronosGroup/Vulkan-Docs/v1.4.360/xml/vk.xml'
+	sha1 = 'cfda12f5348ca1ba170ef1070a9a329fb4034a3e'
+}
+
 // Disable the default jar task
 jar {
 	enabled = false
