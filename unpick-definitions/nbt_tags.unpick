@@ -27,6 +27,10 @@ group int
    @scope class net.minecraft.nbt.ByteArrayTag
    @scope class net.minecraft.nbt.ByteArrayTag$1
    net.minecraft.nbt.ByteArrayTag.SELF_SIZE_IN_BYTES
+
+group int
+   @scope class net.minecraft.nbt.ByteArrayTag$1
+   @scope method net.minecraft.nbt.ByteArrayTag sizeInBytes ()I
    java.lang.Byte.BYTES
 
 # ByteTag
