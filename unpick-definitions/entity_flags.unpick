@@ -119,5 +119,3 @@ target_method net.minecraft.world.entity.Entity getSharedFlag (I)Z
    param 0 entity_flags
 target_method net.minecraft.world.entity.Entity setSharedFlag (IZ)V
    param 0 entity_flags
-
-
