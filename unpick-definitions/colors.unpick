@@ -1,9 +1,10 @@
 unpick v4
 
-group int potion_argb_color
+# make arrow always use NO_EFFECT_COLOR instead of CommonColors.WHITE
+group int
    @format hex
+   @scope class net.minecraft.world.entity.projectile.arrow.Arrow
    net.minecraft.world.entity.projectile.arrow.Arrow.NO_EFFECT_COLOR
-   net.minecraft.world.item.alchemy.PotionContents.BASE_POTION_COLOR
 
 group int argb_color
    @format hex
@@ -159,39 +160,22 @@ target_method net.minecraft.client.renderer.state.gui.BlitRenderState <init> (Lc
    param 11 argb_color
 target_method net.minecraft.client.renderer.state.gui.BlitRenderState color ()I
    return argb_color
-target_field net.minecraft.client.renderer.state.gui.BlitRenderState color I argb_color
 
 # Item tints
 target_method net.minecraft.client.color.item.Constant <init> (I)V
    param 0 argb_color
-target_method net.minecraft.client.color.item.Constant value ()I
-   return argb_color
-target_field net.minecraft.client.color.item.Constant value I argb_color
 
 target_method net.minecraft.client.color.item.CustomModelDataSource <init> (II)V
    param 1 argb_color
-target_method net.minecraft.client.color.item.CustomModelDataSource defaultColor ()I
-   return argb_color
-target_field net.minecraft.client.color.item.CustomModelDataSource defaultColor I argb_color
 
 target_method net.minecraft.client.color.item.Dye <init> (I)V
    param 0 argb_color
-target_method net.minecraft.client.color.item.Dye defaultColor ()I
-   return argb_color
-target_field net.minecraft.client.color.item.Dye defaultColor I argb_color
 
 target_method net.minecraft.client.color.item.Firework <init> (I)V
    param 0 argb_color
-target_method net.minecraft.client.color.item.Firework defaultColor ()I
-   return argb_color
-target_field net.minecraft.client.color.item.Firework defaultColor I argb_color
 
 target_method net.minecraft.client.color.item.Potion <init> (I)V
    param 0 argb_color
-target_method net.minecraft.client.color.item.Potion defaultColor ()I
-   return argb_color
-target_field net.minecraft.client.color.item.Potion defaultColor I argb_color
-
 
 target_method net.minecraft.client.color.item.ItemTintSource calculate (Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/world/entity/LivingEntity;)I
    return argb_color
@@ -221,29 +205,27 @@ target_method net.minecraft.world.level.ColorMapColorUtil get (DD[II)I
    param 3 argb_color
    return argb_color
 
-target_method net.minecraft.world.item.alchemy.PotionContents getColor ()I
-   return potion_argb_color
-target_method net.minecraft.world.item.alchemy.PotionContents getColorOr (I)I
-   param 0 potion_argb_color
-   return potion_argb_color
-
-target_method net.minecraft.world.entity.projectile.arrow.Arrow getColor ()I
-   return potion_argb_color
+target_method net.minecraft.world.level.Level getClientLeafTintColor (Lnet/minecraft/core/BlockPos;)I
+   return argb_color
 
 target_method net.minecraft.world.level.block.RedstoneWireBlock getColorForPower (I)I
    return argb_color
 target_method net.minecraft.world.level.block.RedstoneWireBlock spawnParticlesAlongLine (Lnet/minecraft/world/level/Level;Lnet/minecraft/util/RandomSource;Lnet/minecraft/core/BlockPos;ILnet/minecraft/core/Direction;Lnet/minecraft/core/Direction;FF)V
    param 3 argb_color
 
-target_method net.minecraft.core.particles.DustParticleOptions <init> (IF)V
+target_method net.minecraft.world.item.alchemy.PotionContents getColor ()I
+   return argb_color
+target_method net.minecraft.world.item.alchemy.PotionContents getColorOr (I)I
    param 0 argb_color
-target_field net.minecraft.core.particles.DustParticleOptions color I argb_color
+   return argb_color
 
 target_method net.minecraft.core.particles.ColorParticleOption <init> (Lnet/minecraft/core/particles/ParticleType;I)V
-   param 1 potion_argb_color
+   param 1 argb_color
 target_method net.minecraft.core.particles.ColorParticleOption create (Lnet/minecraft/core/particles/ParticleType;I)Lnet/minecraft/core/particles/ColorParticleOption;
-   param 1 potion_argb_color
-target_field net.minecraft.core.particles.ColorParticleOption color I potion_argb_color
+   param 1 argb_color
+
+target_method net.minecraft.core.particles.DustParticleOptions <init> (IF)V
+   param 0 argb_color
 
 target_method net.minecraft.client.renderer.blockentity.state.BeaconRenderState$Section <init> (II)V
    param 0 argb_color
@@ -253,7 +235,6 @@ target_method net.minecraft.world.level.block.entity.BeaconBeamOwner$Section <in
    param 0 argb_color
 target_method net.minecraft.world.level.block.entity.BeaconBeamOwner$Section getColor ()I
    return argb_color
-target_field net.minecraft.world.level.block.entity.BeaconBeamOwner$Section color I argb_color
 
 # These technically accept RGB colors, not ARGB;
 # however, it ignores the alpha part, so there is no problem passing ARGB.
@@ -266,3 +247,11 @@ target_method net.minecraft.network.chat.Style withShadowColor (I)Lnet/minecraft
 	param 0 argb_color
 target_method net.minecraft.network.chat.MutableComponent withColor (I)Lnet/minecraft/network/chat/MutableComponent;
 	param 0 argb_color
+
+
+# applies to the particles spawned using a level event
+group int
+   @format hex
+   @scope method net.minecraft.world.entity.projectile.throwableitemprojectile.ThrownExperienceBottle onHit (Lnet/minecraft/world/phys/HitResult;)V
+   net.minecraft.world.item.alchemy.PotionContents.BASE_POTION_COLOR
+
