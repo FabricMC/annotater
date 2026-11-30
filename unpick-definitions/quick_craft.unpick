@@ -23,3 +23,5 @@ target_method net.minecraft.world.inventory.AbstractContainerMenu getQuickcraftH
 target_method net.minecraft.world.inventory.AbstractContainerMenu getQuickcraftMask (II)I
    param 0 quick_craft_header
    param 1 quick_craft_type
+
+target_field net.minecraft.client.gui.screens.inventory.AbstractContainerScreen quickCraftingType I quick_craft_type
