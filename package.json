@@ -1,0 +1,42 @@
+{
+  "name": "@fabricmc/annotater",
+  "version": "26.3.0",
+  "private": true,
+  "description": "Javadocs for Minecraft",
+  "keywords": [
+    "minecraft"
+  ],
+  "homepage": "https://github.com/FabricMC/annotater#readme",
+  "bugs": {
+    "url": "https://github.com/FabricMC/annotater/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FabricMC/annotater.git"
+  },
+  "license": "CC0-1.0",
+  "author": "The Fabric Annotater Team and contributors",
+  "type": "module",
+  "devDependencies": {
+    "@actions/core": "3.0.1",
+    "@types/node": "22.20.7",
+    "markdownlint": "0.42.2"
+  },
+  "packageManager": "npm@10.9.9",
+  "engines": {
+    "node": "22.23.5",
+    "npm": "10.9.9"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "npm",
+      "version": "10.9.9",
+      "onFail": "warn"
+    },
+    "runtime": {
+      "name": "node",
+      "version": "22.23.5",
+      "onFail": "warn"
+    }
+  }
+}
