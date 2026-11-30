@@ -24,6 +24,8 @@ group int argb_color
    net.minecraft.realms.RealmsScreen.COLOR_LINK
    net.minecraft.realms.RealmsScreen.COLOR_LINK_HOVER
    com.mojang.realmsclient.gui.screens.RealmsPopups.COLOR_INFO
+   net.minecraft.world.entity.monster.creaking.Creaking.CREAKING_GRAY
+   net.minecraft.world.entity.monster.creaking.Creaking.CREAKING_ORANGE
 
 # ARGB utils
 target_method net.minecraft.util.ARGB alpha (I)I
@@ -33,6 +35,14 @@ target_method net.minecraft.util.ARGB red (I)I
 target_method net.minecraft.util.ARGB green (I)I
    param 0 argb_color
 target_method net.minecraft.util.ARGB blue (I)I
+   param 0 argb_color
+target_method net.minecraft.util.ARGB redFloat (I)F
+   param 0 argb_color
+target_method net.minecraft.util.ARGB greenFloat (I)F
+   param 0 argb_color
+target_method net.minecraft.util.ARGB blueFloat (I)F
+   param 0 argb_color
+target_method net.minecraft.util.ARGB alphaFloat (I)F
    param 0 argb_color
 target_method net.minecraft.util.ARGB color (IIII)I
    return argb_color
@@ -50,6 +60,11 @@ target_method net.minecraft.util.ARGB multiply (II)I
    param 0 argb_color
    param 1 argb_color
    return argb_color
+target_method net.minecraft.util.ARGB addRgb (II)I
+   param 0 argb_color
+   param 1 argb_color
+target_method net.minecraft.util.ARGB multiplyAlpha (IF)I
+   param 0 argb_color
 target_method net.minecraft.util.ARGB scaleRGB (IF)I
    param 0 argb_color
    return argb_color
@@ -61,6 +76,9 @@ target_method net.minecraft.util.ARGB scaleRGB (IFFF)I
    return argb_color
 target_method net.minecraft.util.ARGB greyscale (I)I
    param 0 argb_color
+target_method net.minecraft.util.ARGB alphaBlend (II)I
+   param 0 argb_color
+   param 1 argb_color
    return argb_color
 target_method net.minecraft.util.ARGB srgbLerp (FII)I
    param 1 argb_color
@@ -78,18 +96,35 @@ target_method net.minecraft.util.ARGB color (II)I
 target_method net.minecraft.util.ARGB color (FI)I
    param 1 argb_color
    return argb_color
+target_method net.minecraft.util.ARGB vector4fFromARGB32 (I)Lorg/joml/Vector4f;
+   param 0 argb_color
+target_method net.minecraft.util.ARGB average (II)I
+   param 0 argb_color
+   param 1 argb_color
+target_method net.minecraft.util.ARGB toABGR (I)I
+   param 0 argb_color
+target_method net.minecraft.util.ARGB setBrightness (IF)I
+   param 0 argb_color
 
 # Font preperation
+target_method net.minecraft.client.gui.font.glyphs.BakedGlyph createGlyph (FFIILnet/minecraft/network/chat/Style;FF)Lnet/minecraft/client/gui/font/TextRenderable$Styled;
+   param 2 argb_color
+   param 3 argb_color
 target_method net.minecraft.client.gui.Font prepareText (Ljava/lang/String;FFIZI)Lnet/minecraft/client/gui/Font$PreparedText;
-	param 3 argb_color
+   param 3 argb_color
    param 5 argb_color
 target_method net.minecraft.client.gui.Font prepareText (Lnet/minecraft/util/FormattedCharSequence;FFIZZI)Lnet/minecraft/client/gui/Font$PreparedText;
-	param 3 argb_color
+   param 3 argb_color
    param 6 argb_color
 target_method net.minecraft.client.gui.Font prepareBackground (FFFFI)Lnet/minecraft/client/gui/font/TextRenderable;
 	param 4 argb_color
 target_method net.minecraft.client.gui.Font prepare8xTextOutline (Lnet/minecraft/util/FormattedCharSequence;FFI)Lnet/minecraft/client/gui/Font$PreparedText;
    param 3 argb_color
+target_method net.minecraft.client.gui.font.glyphs.EffectGlyph createEffect (FFFFFIIF)Lnet/minecraft/client/gui/font/TextRenderable;
+   param 5 argb_color
+   param 6 argb_color
+target_method net.minecraft.client.gui.font.PlainTextRenderable renderSprite (Lorg/joml/Matrix4fc;Lcom/mojang/blaze3d/vertex/VertexConsumer;IFFFI)V
+   param 6 argb_color
 
 # GUI extracting
 target_method net.minecraft.client.gui.GuiGraphicsExtractor horizontalLine (IIII)V
@@ -141,6 +176,8 @@ target_method net.minecraft.client.gui.GuiGraphicsExtractor blitSprite (Lcom/moj
    param 10 argb_color
 target_method net.minecraft.client.gui.GuiGraphicsExtractor blitSprite (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;IIIII)V
    param 6 argb_color
+target_method net.minecraft.client.gui.GuiGraphicsExtractor blitSprite (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;IIIIIIIII)V
+   param 10 argb_color
 target_method net.minecraft.client.gui.GuiGraphicsExtractor blitNineSlicedSprite (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;Lnet/minecraft/client/resources/metadata/gui/GuiSpriteScaling$NineSlice;IIIII)V
    param 7 argb_color
 target_method net.minecraft.client.gui.GuiGraphicsExtractor blitNineSliceInnerSegment (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/client/resources/metadata/gui/GuiSpriteScaling$NineSlice;Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;IIIIIIIIIII)V
@@ -177,15 +214,42 @@ target_method net.minecraft.client.color.item.Firework <init> (I)V
 target_method net.minecraft.client.color.item.Potion <init> (I)V
    param 0 argb_color
 
+target_method net.minecraft.client.color.item.TeamColor <init> (I)V
+   param 0 argb_color
+
 target_method net.minecraft.client.color.item.ItemTintSource calculate (Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/world/entity/LivingEntity;)I
    return argb_color
+
+# Gizmos
+
+target_method net.minecraft.gizmos.ArrowGizmo <init> (Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;IF)V
+   param 2 argb_color
+
+target_method net.minecraft.gizmos.LineGizmo <init> (Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;IF)V
+   param 2 argb_color
+
+target_method net.minecraft.gizmos.PointGizmo <init> (Lnet/minecraft/world/phys/Vec3;IF)V
+   param 1 argb_color
+
+target_method net.minecraft.gizmos.TextGizmo$Style <init> (IFLjava/util/OptionalDouble;)V
+   param 0 argb_color
+
+target_method net.minecraft.gizmos.GizmoStyle stroke (I)Lnet/minecraft/gizmos/GizmoStyle;
+   param 0 argb_color
+target_method net.minecraft.gizmos.GizmoStyle stroke (IF)Lnet/minecraft/gizmos/GizmoStyle;
+   param 0 argb_color
+target_method net.minecraft.gizmos.GizmoStyle fill (I)Lnet/minecraft/gizmos/GizmoStyle;
+   param 0 argb_color
+target_method net.minecraft.gizmos.GizmoStyle strokeAndFill (IFI)Lnet/minecraft/gizmos/GizmoStyle;
+   param 0 argb_color
+   param 2 argb_color
 
 # Misc
 target_method net.minecraft.client.data.models.model.ItemModelUtils constantTint (I)Lnet/minecraft/client/color/item/ItemTintSource;
    param 0 argb_color
 
 target_method com.mojang.blaze3d.vertex.VertexConsumer setColor (I)Lcom/mojang/blaze3d/vertex/VertexConsumer;
-	param 0 argb_color
+   param 0 argb_color
 
 target_method net.minecraft.client.color.block.BlockTintSources constant (I)Lnet/minecraft/client/color/block/BlockTintSource;
    param 0 argb_color
@@ -236,22 +300,33 @@ target_method net.minecraft.world.level.block.entity.BeaconBeamOwner$Section <in
 target_method net.minecraft.world.level.block.entity.BeaconBeamOwner$Section getColor ()I
    return argb_color
 
+target_method net.minecraft.client.gui.components.debugchart.AbstractDebugChart getSampleColor (DDIDIDI)I
+   param 2 argb_color
+   param 4 argb_color
+   param 6 argb_color
+
 # These technically accept RGB colors, not ARGB;
 # however, it ignores the alpha part, so there is no problem passing ARGB.
 
+target_method net.minecraft.network.chat.TextColor <init> (ILjava/lang/String;)V
+   param 0 argb_color
+target_method net.minecraft.network.chat.TextColor <init> (I)V
+   param 0 argb_color
+target_method net.minecraft.network.chat.TextColor named (Ljava/lang/String;I)Lnet/minecraft/network/chat/TextColor;
+   param 1 argb_color
 target_method net.minecraft.network.chat.TextColor fromRgb (I)Lnet/minecraft/network/chat/TextColor;
-	param 0 argb_color
+   param 0 argb_color
 target_method net.minecraft.network.chat.Style withColor (I)Lnet/minecraft/network/chat/Style;
-	param 0 argb_color
+   param 0 argb_color
 target_method net.minecraft.network.chat.Style withShadowColor (I)Lnet/minecraft/network/chat/Style;
-	param 0 argb_color
+   param 0 argb_color
 target_method net.minecraft.network.chat.MutableComponent withColor (I)Lnet/minecraft/network/chat/MutableComponent;
-	param 0 argb_color
+   param 0 argb_color
 
+target_field net.minecraft.world.entity.Display$TextDisplay INITIAL_BACKGROUND I argb_color
 
 # applies to the particles spawned using a level event
 group int
    @format hex
    @scope method net.minecraft.world.entity.projectile.throwableitemprojectile.ThrownExperienceBottle onHit (Lnet/minecraft/world/phys/HitResult;)V
    net.minecraft.world.item.alchemy.PotionContents.BASE_POTION_COLOR
-
