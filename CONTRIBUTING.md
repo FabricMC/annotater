@@ -20,7 +20,7 @@ Before contributing documentation, please be sure to read our [naming convention
 
 1. **If you're contributing unpick, run `./gradlew prepareMcSrc` in the terminal.**. This will set up the editor to allow unpick to be visible in [mcsrc.dev](https://mcsrc.dev).
 
-1. **Open mcsrc.dev and select the cloned/local repository on your system** [mcsrc.dev](https://mcsrc.dev/) allows you to view the Minecraft source and add Javadocs. With the site open, select the Settings gear icon in the top left, select Tools in the left sidebar, then click Open Annotater directory.**  Then, navigate to your local repository. This will give the site permission to write to that folder, making it far easier to contribute documentation.
+1. **Open mcsrc.dev and select the cloned/local repository on your system.** [mcsrc.dev](https://mcsrc.dev/) allows you to view the Minecraft source and add Javadocs. With the site open, select the _Settings_ gear icon in the top left, select _Tools_ in the left sidebar, then click _Open Annotater directory_.  Then, navigate to your local repository. This will give the site permission to write to that folder, making it far easier to contribute documentation.
 
 1. **Write Javadocs.**
     - Classes are listed at the left section of the interface, and a search bar is available in the top left. Click on a class to open it.
