@@ -45,4 +45,4 @@ CLASS net/minecraft/CrashReportCategory
 		COMMENT
 		COMMENT A value of `null` for either `source` or `next` means no such element should exist and this method will only return `true` if this category's stacktrace is too short to contain said element.
 		COMMENT
-		COMMENT @return whether the validation succeeds
+		COMMENT @return whether the validation succeeded
