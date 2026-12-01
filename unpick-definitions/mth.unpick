@@ -4,11 +4,49 @@ unpick v4
 group float
    @strict
    net.minecraft.util.Mth.PI
-   -net.minecraft.util.Mth.PI
    net.minecraft.util.Mth.HALF_PI
    net.minecraft.util.Mth.TWO_PI
+
+   -net.minecraft.util.Mth.PI
+   -net.minecraft.util.Mth.HALF_PI
+   -net.minecraft.util.Mth.TWO_PI
+
+   # Unit circle multiples
+   3 * net.minecraft.util.Mth.HALF_PI
+   net.minecraft.util.Mth.PI / 3
+   2 * net.minecraft.util.Mth.PI / 3
+   4 * net.minecraft.util.Mth.PI / 3
+   5 * net.minecraft.util.Mth.PI / 3
+   net.minecraft.util.Mth.PI / 4
+   3 * net.minecraft.util.Mth.PI / 4
+   5 * net.minecraft.util.Mth.PI / 4
+   7 * net.minecraft.util.Mth.PI / 4
+   net.minecraft.util.Mth.PI / 6
+   5 * net.minecraft.util.Mth.PI / 6
+   7 * net.minecraft.util.Mth.PI / 6
+   11 * net.minecraft.util.Mth.PI / 6
+
+   # Other multiples
+   net.minecraft.util.Mth.PI / 5
+   net.minecraft.util.Mth.PI / 8
+   net.minecraft.util.Mth.PI / 9
+   net.minecraft.util.Mth.PI / 10
+   net.minecraft.util.Mth.PI / 12
+   net.minecraft.util.Mth.PI / 20
+   
+   -net.minecraft.util.Mth.PI / 3
+   -net.minecraft.util.Mth.PI / 4
+   -net.minecraft.util.Mth.PI / 5
+   -net.minecraft.util.Mth.PI / 6
+   -net.minecraft.util.Mth.PI / 8
+   -net.minecraft.util.Mth.PI / 9
+   -net.minecraft.util.Mth.PI / 10
+   -net.minecraft.util.Mth.PI / 12
+   -net.minecraft.util.Mth.PI / 20
+
    net.minecraft.util.Mth.DEG_TO_RAD
    net.minecraft.util.Mth.RAD_TO_DEG
+
    net.minecraft.util.Mth.EPSILON
 
 #: Private doubles
