@@ -1,0 +1,12 @@
+CLASS net/minecraft/server/MinecraftServer
+	METHOD initServer ()Z
+		COMMENT Initializes the server.
+		COMMENT
+		COMMENT @return whether the initialization succeeded
+	METHOD spin (Ljava/util/function/Function;)Lnet/minecraft/server/MinecraftServer;
+		COMMENT Spins up a Minecraft server.
+		COMMENT
+		COMMENT Starts a new thread and uses the provided `factory` to construct a server to run on that thread, then starts that server.
+		COMMENT
+		COMMENT @param factory a function to create the server
+		COMMENT @return the server that was created
