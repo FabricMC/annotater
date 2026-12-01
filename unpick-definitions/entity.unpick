@@ -52,7 +52,7 @@ group int
 group int entity_id
   net.minecraft.world.entity.Entity.INVALID_ENTITY_ID
 
-target_method net.minecraft.world.entity.Entity getId ()I
+target_method net.minecraft.world.level.entity.EntityAccess getId ()I
   return entity_id
 
 target_field net.minecraft.world.entity.Entity id I entity_id
