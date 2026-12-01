@@ -40,11 +40,6 @@ public final class FilamentGradlePlugin implements Plugin<Project> {
 
 	@Override
 	public void apply(Project project) {
-		final var gitRef = project.getProviders()
-				.exec(x -> x.commandLine("git", "rev-parse", "--abbrev-ref", "HEAD"))
-				.getStandardOutput()
-				.getAsText()
-				.map(String::trim);
 		project.getPluginManager().apply("net.fabricmc.fabric-loom");
 
 		final TaskContainer tasks = project.getTasks();
@@ -120,7 +115,7 @@ public final class FilamentGradlePlugin implements Plugin<Project> {
 			task.getMappings().set(mappings);
 			task.getMinecraftJars().from(unpickJar.flatMap(UnpickJarTask::getOutput));
 			task.getLibraries().from(decompileClasspath);
-			task.getOutput().set(buildDir.dir("vineflower").flatMap(x -> x.dir(gitRef)));
+			task.getOutput().set(buildDir.dir("vineflower"));
 			task.getReport().set(buildDir.file("decompileVineflower/report.tsv"));
 			task.getJavadocLines().set(buildDir.file("decompileVineflower/javadoc-lines.tsv"));
 		});
