@@ -40,14 +40,14 @@ public abstract class MarkdownlintTask extends DefaultTask {
 		var tree = Mappings.read(getMappings().get().getAsFile().toPath());
 		var comments = new TreeMap<String, String>();
 
-		for (var claß : tree.getClasses()) {
-			putInto(comments, claß);
+		for (var cls : tree.getClasses()) {
+			putInto(comments, cls);
 
-			for (var field : claß.getFields()) {
+			for (var field : cls.getFields()) {
 				putInto(comments, field);
 			}
 
-			for (var method : claß.getMethods()) {
+			for (var method : cls.getMethods()) {
 				putInto(comments, method);
 			}
 		}
