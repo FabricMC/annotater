@@ -27,6 +27,7 @@ import net.fabricmc.filament.task.DropJavadocErrorsTask;
 import net.fabricmc.filament.task.FixMappingsTask;
 import net.fabricmc.filament.task.FormatMappingsTask;
 import net.fabricmc.filament.task.JavaRuntimeJarTask;
+import net.fabricmc.filament.task.MarkdownlintTask;
 import net.fabricmc.filament.task.unpick.CheckUnpickDefinitionsTask;
 import net.fabricmc.filament.task.unpick.CombineUnpickDefinitionsTask;
 import net.fabricmc.filament.task.unpick.UnpickJarTask;
@@ -153,6 +154,11 @@ public final class FilamentGradlePlugin implements Plugin<Project> {
 			task.setGroup(ANNOTATER_TASK_GROUP);
 			task.getReport().set(decompile.flatMap(DecompileTask::getReport));
 		});
+		var markdownlint = tasks.register("markdownlint", MarkdownlintTask.class, task -> {
+			task.getMappings().set(mappings);
+			task.getScript().set(project.getLayout().getProjectDirectory().file("markdownlint.ts"));
+			task.getWorkingDirectory().set(project.getLayout().getProjectDirectory());
+		});
 
 		// Checks the javadocs in the decompiled sources of the documented classes
 		tasks.named("javadoc", Javadoc.class, task -> {
@@ -165,12 +171,13 @@ public final class FilamentGradlePlugin implements Plugin<Project> {
 			FilamentConstants.JAVADOC_OPTIONS.forEach(flag -> options.addBooleanOption(flag.substring(1), true));
 		});
 
-		tasks.named("check", task -> task.dependsOn(checkMappings, checkDecompile, unpickJar, "javadoc"));
+		tasks.named("check", task -> task.dependsOn(checkMappings, checkDecompile, unpickJar, "javadoc", markdownlint));
 
 		// The check tasks have no outputs, so they are not automatically ordered after clean
 		checkMappings.configure(task -> task.mustRunAfter("clean"));
 		checkDecompile.configure(task -> task.mustRunAfter("clean"));
 		checkUnpickDefinitions.configure(task -> task.mustRunAfter("clean"));
+		markdownlint.configure(task -> task.mustRunAfter("clean"));
 
 		// A pipeline fixing the mappings, each step dropping the mappings failing one of the checks
 		var dropCheckMappingsErrors = tasks.register("dropCheckMappingsErrors", DropCheckMappingsErrorsTask.class, task -> {
