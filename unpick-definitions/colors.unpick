@@ -305,6 +305,14 @@ target_method net.minecraft.client.gui.components.debugchart.AbstractDebugChart 
    param 4 argb_color
    param 6 argb_color
 
+target_method net.minecraft.world.effect.MobEffect <init> (Lnet/minecraft/world/effect/MobEffectCategory;I)V
+   param 1 argb_color
+target_method net.minecraft.world.effect.MobEffect <init> (Lnet/minecraft/world/effect/MobEffectCategory;ILnet/minecraft/core/particles/ParticleOptions;)V
+   param 1 argb_color
+
+target_method net.minecraft.world.effect.MobEffect getColor ()I
+   return argb_color
+
 # These technically accept RGB colors, not ARGB;
 # however, it ignores the alpha part, so there is no problem passing ARGB.
 
