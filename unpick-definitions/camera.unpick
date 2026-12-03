@@ -1,0 +1,16 @@
+unpick v4
+
+group float
+   @scope class net.minecraft.client.Camera
+   net.minecraft.client.Camera.PROJECTION_Z_NEAR
+   net.minecraft.client.Camera.DEFAULT_CAMERA_DISTANCE
+   net.minecraft.client.Camera.BASE_HUD_FOV
+
+group int dirty_matrix_flags
+   net.minecraft.client.Camera.DIRTY_VIEW_ROT
+   net.minecraft.client.Camera.DIRTY_VIEW_ROT_PROJ
+   net.minecraft.client.Camera.DIRTY_VIEW_ROT | net.minecraft.client.Camera.DIRTY_VIEW_ROT_PROJ
+   ~net.minecraft.client.Camera.DIRTY_VIEW_ROT
+   ~net.minecraft.client.Camera.DIRTY_VIEW_ROT_PROJ
+
+target_field net.minecraft.client.Camera matrixPropertiesDirty I dirty_matrix_flags
