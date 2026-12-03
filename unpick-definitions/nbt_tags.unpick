@@ -1,0 +1,138 @@
+unpick v4
+
+# Tag Ids
+group int id
+   net.minecraft.nbt.Tag.TAG_END
+   net.minecraft.nbt.Tag.TAG_BYTE
+   net.minecraft.nbt.Tag.TAG_SHORT
+   net.minecraft.nbt.Tag.TAG_INT
+   net.minecraft.nbt.Tag.TAG_LONG
+   net.minecraft.nbt.Tag.TAG_FLOAT
+   net.minecraft.nbt.Tag.TAG_DOUBLE
+   net.minecraft.nbt.Tag.TAG_BYTE_ARRAY
+   net.minecraft.nbt.Tag.TAG_STRING
+   net.minecraft.nbt.Tag.TAG_LIST
+   net.minecraft.nbt.Tag.TAG_COMPOUND
+   net.minecraft.nbt.Tag.TAG_INT_ARRAY
+   net.minecraft.nbt.Tag.TAG_LONG_ARRAY
+
+target_method net.minecraft.nbt.Tag getId ()B
+   return id
+
+
+# Sizes
+
+# ByteArrayTag
+group int
+   @scope class net.minecraft.nbt.ByteArrayTag
+   @scope class net.minecraft.nbt.ByteArrayTag$1
+   net.minecraft.nbt.ByteArrayTag.SELF_SIZE_IN_BYTES
+
+group int
+   @scope class net.minecraft.nbt.ByteArrayTag$1
+   @scope method net.minecraft.nbt.ByteArrayTag sizeInBytes ()I
+   java.lang.Byte.BYTES
+
+# ByteTag
+group int
+   @scope class net.minecraft.nbt.ByteTag
+   @scope class net.minecraft.nbt.ByteTag$1
+   net.minecraft.nbt.ByteTag.SELF_SIZE_IN_BYTES
+
+group int
+   @scope class net.minecraft.nbt.ByteTag$1
+   java.lang.Byte.BYTES
+
+# CompoundTag
+group int
+   @scope class net.minecraft.nbt.CompoundTag
+   @scope class net.minecraft.nbt.CompoundTag$1
+   net.minecraft.nbt.CompoundTag.SELF_SIZE_IN_BYTES
+   net.minecraft.nbt.Tag.STRING_SIZE
+   net.minecraft.nbt.CompoundTag.MAP_ENTRY_SIZE_IN_BYTES + net.minecraft.nbt.Tag.OBJECT_REFERENCE # doesn't unpick 36 in sizeInBytes()
+   
+group int
+   @scope class net.minecraft.nbt.CompoundTag$1
+   @scope method net.minecraft.nbt.CompoundTag sizeInBytes ()I
+   java.lang.Character.BYTES
+
+# DoubleTag
+group int
+   @scope class net.minecraft.nbt.DoubleTag
+   @scope class net.minecraft.nbt.DoubleTag$1
+   net.minecraft.nbt.DoubleTag.SELF_SIZE_IN_BYTES
+   java.lang.Double.BYTES
+
+# EndTag
+group int
+   @scope class net.minecraft.nbt.EndTag
+   @scope class net.minecraft.nbt.EndTag$1
+   net.minecraft.nbt.EndTag.SELF_SIZE_IN_BYTES
+
+# FloatTag
+group int
+   @scope class net.minecraft.nbt.FloatTag
+   @scope class net.minecraft.nbt.FloatTag$1
+   net.minecraft.nbt.FloatTag.SELF_SIZE_IN_BYTES
+   java.lang.Float.BYTES
+
+# IntArrayTag
+group int
+   @scope class net.minecraft.nbt.IntArrayTag
+   @scope class net.minecraft.nbt.IntArrayTag$1
+   net.minecraft.nbt.IntArrayTag.SELF_SIZE_IN_BYTES
+   java.lang.Integer.BYTES
+
+# IntTag
+group int
+   @scope class net.minecraft.nbt.IntTag
+   @scope class net.minecraft.nbt.IntTag$1
+   net.minecraft.nbt.IntTag.SELF_SIZE_IN_BYTES
+   java.lang.Integer.BYTES
+
+# ListTag
+group int
+   @scope class net.minecraft.nbt.ListTag
+   @scope class net.minecraft.nbt.ListTag$1
+   net.minecraft.nbt.ListTag.SELF_SIZE_IN_BYTES
+   net.minecraft.nbt.Tag.OBJECT_REFERENCE
+   net.minecraft.nbt.Tag.TAG_COMPOUND
+
+group int
+   @scope method net.minecraft.nbt.ListTag identifyRawElementType ()B
+   net.minecraft.nbt.Tag.TAG_END
+
+# LongArrayTag
+group int
+   @scope class net.minecraft.nbt.LongArrayTag
+   @scope class net.minecraft.nbt.LongArrayTag$1
+   net.minecraft.nbt.LongArrayTag.SELF_SIZE_IN_BYTES
+   java.lang.Long.BYTES
+
+# LongTag
+group int
+   @scope class net.minecraft.nbt.LongTag
+   @scope class net.minecraft.nbt.LongTag$1
+   net.minecraft.nbt.LongTag.SELF_SIZE_IN_BYTES
+   java.lang.Long.BYTES
+
+# ShortTag
+group int
+   @scope class net.minecraft.nbt.ShortTag
+   @scope class net.minecraft.nbt.ShortTag$1
+   net.minecraft.nbt.ShortTag.SELF_SIZE_IN_BYTES
+   java.lang.Short.BYTES
+
+# StringTag
+group int
+   @scope class net.minecraft.nbt.StringTag
+   @scope class net.minecraft.nbt.StringTag$1
+   net.minecraft.nbt.StringTag.SELF_SIZE_IN_BYTES
+   java.lang.Character.BYTES
+
+group int
+   @scope class net.minecraft.nbt.StringTag
+   net.minecraft.nbt.StringTag.DOUBLE_QUOTE
+   net.minecraft.nbt.StringTag.SINGLE_QUOTE
+   net.minecraft.nbt.StringTag.ESCAPE
+   net.minecraft.nbt.StringTag.NOT_SET
