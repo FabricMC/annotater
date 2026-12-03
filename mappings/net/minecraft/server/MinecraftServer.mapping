@@ -1,7 +1,7 @@
 CLASS net/minecraft/server/MinecraftServer
 	COMMENT Represents a logical Minecraft server.
 	COMMENT
-	COMMENT Since Minecraft uses a Client-Server architecture for the game, the server processes all logical game functions. 
+	COMMENT Since Minecraft uses a Client-Server architecture for the game, the server processes all logical game functions.
 	COMMENT A few of the actions a Minecraft server will handle includes processing player actions, handling damage to entities, advancing the world time and executing commands.
 	COMMENT
 	COMMENT There are two primary implementations for a Minecraft server: a dedicated and an integrated server.
@@ -25,7 +25,7 @@ CLASS net/minecraft/server/MinecraftServer
 		COMMENT Instructs the server to begin shutting down.
 		COMMENT
 		COMMENT @apiNote
-		COMMENT Pass `true` to `wait` to wait until the server shuts down. 
+		COMMENT Pass `true` to `wait` to wait until the server shuts down.
 		COMMENT Note that this must be `false` if called from the server thread, otherwise it deadlocks.
 		COMMENT
 		COMMENT @param wait whether to wait for the server to shut down, if called outside the server thread
