@@ -19,6 +19,8 @@ group int id
 target_method net.minecraft.nbt.Tag getId ()B
    return id
 
+target_method net.minecraft.nbt.TagTypes getType (I)Lnet/minecraft/nbt/TagType;
+   param 0 id
 
 # Sizes
 
