@@ -14,6 +14,7 @@ target_method net.minecraft.world.item.component.BundleContents$Mutable findStac
 group int selectedItemIndex
    @scope class net.minecraft.world.item.component.BundleContents
    @scope class net.minecraft.world.item.component.BundleContents$Mutable
+   @scope class net.minecraft.world.item.BundleItem
    net.minecraft.world.item.component.BundleContents.NO_SELECTED_ITEM_INDEX
 
 target_method net.minecraft.world.item.component.BundleContents <init> (Ljava/util/List;I)V
@@ -28,3 +29,6 @@ target_method net.minecraft.world.item.component.BundleContents$Mutable <init> (
    param 2 selectedItemIndex
 
 target_field net.minecraft.world.item.component.BundleContents$Mutable selectedItem I selectedItemIndex
+
+target_method net.minecraft.world.item.BundleItem toggleSelectedItem (Lnet/minecraft/world/item/ItemStack;I)V
+   param 1 selectedItemIndex
