@@ -1,0 +1,16 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.item.component.KineticWeapon
+   net.minecraft.world.item.component.KineticWeapon.HIT_FEEDBACK_TICKS
+
+group int contactCooldownTicks
+   net.minecraft.world.item.component.KineticWeapon.HIT_FEEDBACK_TICKS
+
+target_method net.minecraft.world.item.component.KineticWeapon <init> (IILjava/util/Optional;Ljava/util/Optional;Ljava/util/Optional;FFLjava/util/Optional;Ljava/util/Optional;)V
+   param 0 contactCooldownTicks
+
+target_method net.minecraft.world.item.component.KineticWeapon contactCooldownTicks ()I
+   return contactCooldownTicks
+
+target_field net.minecraft.world.item.component.KineticWeapon contactCooldownTicks I contactCooldownTicks
