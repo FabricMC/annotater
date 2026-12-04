@@ -6,6 +6,8 @@ It's fairly simple to begin contributing Javadocs.
 
 ### Prerequisites
 
+- You have [Node.js](https://nodejs.org/) version `22.23.5` or higher installed. You can check your currently installed version by running `node -v` in your terminal.
+
 - You have an account on [GitHub](https://github.com), and know how to use basic GitHub functions such as Pull Requests.
 - You have basic knowledge of [git](https://docs.github.com/en/get-started/using-git/about-git) (such as what commits are, what branches are), and using it (cloning a repository, pushing, pulling). This guide assumes you are using the terminal/command line for git operations. If you are using a GUI for git, please consult that application's manual/user guide on how to do these operations.
 - You have access to a Chromium-based web browser. [Annotater's editor](https://mcsrc.dev) makes use of the [Filesystem API](https://caniuse.com/filesystem), which is currently unsupported in Safari and Firefox based browsers. Alternatively, the [Minecraft Development IntellIJ Idea Plugin](https://mcdev.io/) can also be used to contribute to Annotater. Follow [its tutorial](https://mcdev.io/docs/annotater/) after cloning the repository.
