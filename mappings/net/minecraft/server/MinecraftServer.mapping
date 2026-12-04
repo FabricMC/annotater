@@ -9,7 +9,7 @@ CLASS net/minecraft/server/MinecraftServer
 	COMMENT A dedicated server is a Minecraft server not attached to a Minecraft game client and may be run remotely from any connected players.
 	COMMENT A dedicated server has a few exclusive features such as a whitelist/blacklist, remote rcon connections, and a terminal to input commands.
 	COMMENT
-	COMMENT An integrated server is functionally equivalent to a dedicated server except that is hosted by a Minecraft game client and is typically used in a single player world. An integrated server differs from a dedicated server by allowing connections within the local area network (LAN) and the host client.
+	COMMENT An integrated server is functionally equivalent to a dedicated server except that is hosted by a Minecraft game client and is typically used in a singleplayer world. An integrated server differs from a dedicated server by allowing connections within the local area network (LAN) and the host client.
 	COMMENT
 	COMMENT Generally, you will always want to treat connection to an integrated server like you would to a dedicated server since the concept of an integrated server is an implementation detail in Minecraft.
 	COMMENT
