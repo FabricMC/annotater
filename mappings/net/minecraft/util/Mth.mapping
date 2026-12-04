@@ -81,7 +81,7 @@ CLASS net/minecraft/util/Mth
 	METHOD smallestSquareSide (I)I
 		COMMENT Returns the minimum side length `n` such that an `n × n` grid can hold `itemCount` items.
 		COMMENT
-		COMMENT @throws [java.lang.IllegalArgumentException] if `itemCount` is negative
+		COMMENT @throws IllegalArgumentException if `itemCount` is negative
 	METHOD unpackDegrees (B)F
 		COMMENT Converts a byte-quantized rotation back into degrees in `[-180.0F, 178.59375F]`.
 		COMMENT
