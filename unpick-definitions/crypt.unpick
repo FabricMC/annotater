@@ -1,0 +1,14 @@
+unpick v4
+
+group String
+   @scope class net.minecraft.util.Crypt
+   net.minecraft.util.Crypt.SYMMETRIC_ALGORITHM
+   net.minecraft.util.Crypt.ASYMMETRIC_ALGORITHM
+   net.minecraft.util.Crypt.BYTE_ENCODING
+   net.minecraft.util.Crypt.HASH_ALGORITHM
+   net.minecraft.util.Crypt.SIGNING_ALGORITHM
+   net.minecraft.util.Crypt.PEM_RSA_PRIVATE_KEY_HEADER
+   net.minecraft.util.Crypt.PEM_RSA_PRIVATE_KEY_FOOTER
+   net.minecraft.util.Crypt.RSA_PUBLIC_KEY_HEADER
+   net.minecraft.util.Crypt.RSA_PUBLIC_KEY_FOOTER
+   net.minecraft.util.Crypt.MIME_LINE_SEPARATOR
