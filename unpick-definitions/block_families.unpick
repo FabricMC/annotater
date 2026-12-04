@@ -1,0 +1,14 @@
+unpick v4
+
+group String recipe_group_prefix
+   net.minecraft.data.BlockFamilies.RECIPE_GROUP_PREFIX_WOODEN
+   net.minecraft.data.BlockFamilies.RECIPE_GROUP_PREFIX_WOOLEN
+
+target_method net.minecraft.data.BlockFamily$Builder recipeGroupPrefix (Ljava/lang/String;)Lnet/minecraft/data/BlockFamily$Builder;
+   param 0 recipe_group_prefix
+
+group String recipe_unlocked_by
+   net.minecraft.data.BlockFamilies.RECIPE_UNLOCKED_BY_HAS_PLANKS
+
+target_method net.minecraft.data.BlockFamily$Builder recipeUnlockedBy (Ljava/lang/String;)Lnet/minecraft/data/BlockFamily$Builder;
+   param 0 recipe_unlocked_by
