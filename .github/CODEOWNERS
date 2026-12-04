@@ -10,11 +10,16 @@
 .editorconfig @FabricMC/toolchain-maintainers
 .gitattributes @FabricMC/toolchain-maintainers
 .gitignore @FabricMC/toolchain-maintainers
+.nvmrc @FabricMC/toolchain-maintainers
 build.gradle @FabricMC/toolchain-maintainers
 config.json @FabricMC/toolchain-maintainers
 gradle.properties @FabricMC/toolchain-maintainers
 gradlew @FabricMC/toolchain-maintainers
 gradlew.bat @FabricMC/toolchain-maintainers
 LICENSE @FabricMC/toolchain-maintainers
+markdownlint.ts @FabricMC/toolchain-maintainers
+package-lock.json @FabricMC/toolchain-maintainers
+package.json @FabricMC/toolchain-maintainers
 README.md @FabricMC/toolchain-maintainers
 settings.gradle @FabricMC/toolchain-maintainers
+tsconfig.json @FabricMC/toolchain-maintainers

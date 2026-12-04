@@ -12,11 +12,17 @@
 !.editorconfig
 !.gitattributes
 !.gitignore
+!.nvmrc
 !build.gradle
 !config.json
+!CONVENTIONS.md
 !gradle.properties
 !gradlew
 !gradlew.bat
 !LICENSE
+!/markdownlint.ts
+!package-lock.json
+!package.json
 !README.md
 !settings.gradle
+!tsconfig.json

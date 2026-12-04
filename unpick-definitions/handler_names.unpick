@@ -1,0 +1,38 @@
+unpick v4
+
+group String handler_name
+   net.minecraft.network.HandlerNames.*
+
+target_method io.netty.channel.ChannelPipeline addAfter (Ljava/lang/String;Ljava/lang/String;Lio/netty/channel/ChannelHandler;)Lio/netty/channel/ChannelPipeline;
+   param 0 handler_name
+   param 1 handler_name
+target_method io.netty.channel.ChannelPipeline addAfter (Lio/netty/util/concurrent/EventExecutorGroup;Ljava/lang/String;Ljava/lang/String;Lio/netty/channel/ChannelHandler;)Lio/netty/channel/ChannelPipeline;
+   param 1 handler_name
+   param 2 handler_name
+target_method io.netty.channel.ChannelPipeline addBefore (Ljava/lang/String;Ljava/lang/String;Lio/netty/channel/ChannelHandler;)Lio/netty/channel/ChannelPipeline;
+   param 0 handler_name
+   param 1 handler_name
+target_method io.netty.channel.ChannelPipeline addBefore (Lio/netty/util/concurrent/EventExecutorGroup;Ljava/lang/String;Ljava/lang/String;Lio/netty/channel/ChannelHandler;)Lio/netty/channel/ChannelPipeline;
+   param 1 handler_name
+   param 2 handler_name
+target_method io.netty.channel.ChannelPipeline addFirst (Ljava/lang/String;Lio/netty/channel/ChannelHandler;)Lio/netty/channel/ChannelPipeline;
+   param 0 handler_name
+target_method io.netty.channel.ChannelPipeline addFirst (Lio/netty/util/concurrent/EventExecutorGroup;Ljava/lang/String;Lio/netty/channel/ChannelHandler;)Lio/netty/channel/ChannelPipeline;
+   param 1 handler_name
+target_method io.netty.channel.ChannelPipeline addLast (Ljava/lang/String;Lio/netty/channel/ChannelHandler;)Lio/netty/channel/ChannelPipeline;
+   param 0 handler_name
+target_method io.netty.channel.ChannelPipeline addLast (Lio/netty/util/concurrent/EventExecutorGroup;Ljava/lang/String;Lio/netty/channel/ChannelHandler;)Lio/netty/channel/ChannelPipeline;
+   param 1 handler_name
+target_method io.netty.channel.ChannelPipeline context (Ljava/lang/String;)Lio/netty/channel/ChannelHandlerContext;
+   param 0 handler_name
+target_method io.netty.channel.ChannelPipeline get (Ljava/lang/String;)Lio/netty/channel/ChannelHandler;
+   param 0 handler_name
+target_method io.netty.channel.ChannelPipeline remove (Ljava/lang/String;)Lio/netty/channel/ChannelHandler;
+   param 0 handler_name
+target_method io.netty.channel.ChannelPipeline replace (Lio/netty/channel/ChannelHandler;Ljava/lang/String;Lio/netty/channel/ChannelHandler;)Lio/netty/channel/ChannelPipeline;
+   param 1 handler_name
+target_method io.netty.channel.ChannelPipeline replace (Ljava/lang/String;Ljava/lang/String;Lio/netty/channel/ChannelHandler;)Lio/netty/channel/ChannelHandler;
+   param 0 handler_name
+   param 1 handler_name
+target_method io.netty.channel.ChannelPipeline replace (Ljava/lang/Class;Ljava/lang/String;Lio/netty/channel/ChannelHandler;)Lio/netty/channel/ChannelHandler;
+   param 1 handler_name

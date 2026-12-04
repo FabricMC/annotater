@@ -1,0 +1,43 @@
+unpick v4
+
+# COORD_BITS
+group int
+   @scope method net.minecraft.world.level.ChunkPos unpack (J)Lnet/minecraft/world/level/ChunkPos;
+   @scope method net.minecraft.world.level.ChunkPos pack (II)J
+   @scope method net.minecraft.world.level.ChunkPos getZ (J)I
+   net.minecraft.world.level.ChunkPos.COORD_BITS
+
+# COORD_MASK
+group long
+   @scope method net.minecraft.world.level.ChunkPos pack (II)J
+   @scope method net.minecraft.world.level.ChunkPos getX (J)I
+   @scope method net.minecraft.world.level.ChunkPos getZ (J)I
+   net.minecraft.world.level.ChunkPos.COORD_MASK
+
+# REGION_BITS
+group int
+   @scope method net.minecraft.world.level.ChunkPos minFromRegion (II)Lnet/minecraft/world/level/ChunkPos;
+   @scope method net.minecraft.world.level.ChunkPos maxFromRegion (II)Lnet/minecraft/world/level/ChunkPos;
+   @scope method net.minecraft.world.level.ChunkPos getRegionX ()I
+   @scope method net.minecraft.world.level.ChunkPos getRegionZ ()I
+   @scope method net.minecraft.world.level.ChunkPos getRegionX (J)I
+   @scope method net.minecraft.world.level.ChunkPos getRegionZ (J)I
+   net.minecraft.world.level.ChunkPos.REGION_BITS
+
+# REGION_MASK
+group int
+   @scope method net.minecraft.world.level.ChunkPos getRegionLocalX ()I
+   @scope method net.minecraft.world.level.ChunkPos getRegionLocalZ ()I
+   net.minecraft.world.level.ChunkPos.REGION_MASK
+   
+# REGION_MAX_INDEX
+group int
+   @scope method net.minecraft.world.level.ChunkPos maxFromRegion (II)Lnet/minecraft/world/level/ChunkPos;
+   net.minecraft.world.level.ChunkPos.REGION_MAX_INDEX
+
+# Hashing constants
+group int
+   @scope method net.minecraft.world.level.ChunkPos hash (II)I
+   net.minecraft.world.level.ChunkPos.HASH_A
+   net.minecraft.world.level.ChunkPos.HASH_C
+   net.minecraft.world.level.ChunkPos.HASH_Z_XOR
