@@ -1,0 +1,8 @@
+unpick v4
+
+group double
+   @scope class net.minecraft.world.item.BrushItem$DustParticlesDelta
+   net.minecraft.world.item.BrushItem$DustParticlesDelta.ALONG_SIDE_DELTA
+   net.minecraft.world.item.BrushItem$DustParticlesDelta.OUT_FROM_SIDE_DELTA
+   -net.minecraft.world.item.BrushItem$DustParticlesDelta.ALONG_SIDE_DELTA
+   -net.minecraft.world.item.BrushItem$DustParticlesDelta.OUT_FROM_SIDE_DELTA
