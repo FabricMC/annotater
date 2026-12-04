@@ -1,0 +1,22 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.inventory.AbstractContainerMenu
+   net.minecraft.world.inventory.AbstractContainerMenu.SLOTS_PER_ROW
+   net.minecraft.world.inventory.AbstractContainerMenu.SLOT_SIZE
+   net.minecraft.world.inventory.AbstractContainerMenu.SLOT_CLICKED_OUTSIDE
+
+group int
+   @scope method net.minecraft.world.inventory.AbstractContainerMenu addStandardInventorySlots (Lnet/minecraft/world/Container;II)V
+   3 * net.minecraft.world.inventory.AbstractContainerMenu.SLOT_SIZE + 4
+
+group int container_click
+   net.minecraft.world.inventory.AbstractContainerMenu.CONTAINER_CLICK_PRIMARY
+   net.minecraft.world.inventory.AbstractContainerMenu.CONTAINER_CLICK_SECONDARY
+
+target_method net.minecraft.world.inventory.AbstractContainerMenu isContainerClickButton (I)Z
+   param 0 container_click
+
+group int
+   @scope method net.minecraft.world.inventory.AbstractContainerMenu incrementStateId ()I
+   java.lang.Short.MAX_VALUE

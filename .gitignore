@@ -6,11 +6,13 @@
 !/filament
 !/gradle
 !/mappings
+!/unpick-definitions
 
 # Files
 !.editorconfig
 !.gitattributes
 !.gitignore
+!.nvmrc
 !build.gradle
 !config.json
 !CONTRIBUTING.md
@@ -19,5 +21,9 @@
 !gradlew
 !gradlew.bat
 !LICENSE
+!/markdownlint.ts
+!package-lock.json
+!package.json
 !README.md
 !settings.gradle
+!tsconfig.json

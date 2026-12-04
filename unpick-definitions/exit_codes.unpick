@@ -1,0 +1,7 @@
+unpick v4
+
+group int exit_code
+   net.minecraft.ExitCodes.*
+
+target_method java.lang.System exit (I)V
+   param 0 exit_code
