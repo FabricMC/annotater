@@ -17,7 +17,7 @@ CLASS net/minecraft/resources/Identifier
 	METHOD toLanguageKey (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 		COMMENT @return A translation key in the format `prefix.namespace.path.suffix`.
 	METHOD toShortLanguageKey ()Ljava/lang/String;
-		COMMENT @return A translation key in the format `namespace.path`. If the namespace is `minecraft`, the translation key is shortened to `path`.
+		COMMENT @return A translation key in the format `namespace.path`. If the namespace is [net.minecraft.resources.Identifier#DEFAULT_NAMESPACE], the translation key is shortened to `path`.
 	METHOD tryBuild (Ljava/lang/String;Ljava/lang/String;)Lnet/minecraft/resources/Identifier;
 		COMMENT Creates an `Identifier` from a namespace and a path.
 		COMMENT @param namespace the namespace, restricted to `[a-z0-9_.-]`.
