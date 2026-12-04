@@ -1,11 +1,11 @@
 CLASS net/minecraft/util/Mth
 	COMMENT Math functions and constants used throughout Minecraft.
 	METHOD absMax (DD)D
-		COMMENT Returns the larger of `|a|` and `|b|`.
+		COMMENT Returns the max of `|a|` and `|b|`.
 	METHOD absMax (FF)F
-		COMMENT Returns the larger of `|a|` and `|b|`.
+		COMMENT Returns the max of `|a|` and `|b|`.
 	METHOD absMax (II)I
-		COMMENT Returns the larger of `|a|` and `|b|`.
+		COMMENT Returns the max of `|a|` and `|b|`.
 	METHOD approach (FFF)F
 		COMMENT Moves `current` toward `target` by at most `|increment|` without overshooting.
 	METHOD approachDegrees (FFF)F
