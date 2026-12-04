@@ -4,5 +4,140 @@ group int redstone_signal
    net.minecraft.world.level.redstone.Redstone.SIGNAL_MAX
    net.minecraft.world.level.redstone.Redstone.SIGNAL_NONE
 
+#: advancements.triggers.TargetBlockTrigger
+target_method net.minecraft.advancements.triggers.TargetBlockTrigger$TriggerInstance matches (Lnet/minecraft/world/level/storage/loot/LootContext;Lnet/minecraft/world/phys/Vec3;I)Z
+   param 2 redstone_signal
+
+#: entity.decoration.ItemFrame
+target_method net.minecraft.world.entity.decoration.ItemFrame getAnalogOutput ()I
+   return redstone_signal
+
+#: inventory.AbstractContainerMenu
 target_method net.minecraft.world.inventory.AbstractContainerMenu getRedstoneSignalFromContainer (Lnet/minecraft/world/Container;)I
+   return redstone_signal
+
+#: level.SignalGetter
+target_method net.minecraft.world.level.SignalGetter getDirectSignal (Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/Direction;)I
+   return redstone_signal
+target_method net.minecraft.world.level.SignalGetter getDirectSignalTo (Lnet/minecraft/core/BlockPos;)I
+   return redstone_signal
+target_method net.minecraft.world.level.SignalGetter getControlInputSignal (Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/Direction;Z)I
+   return redstone_signal
+target_method net.minecraft.world.level.SignalGetter getSignal (Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/Direction;)I
+   return redstone_signal
+target_method net.minecraft.world.level.SignalGetter getBestOwnOrNeighbourSignal (Lnet/minecraft/core/BlockPos;)I
+   return redstone_signal
+target_method net.minecraft.world.level.SignalGetter getBestNeighborSignal (Lnet/minecraft/core/BlockPos;)I
+   return redstone_signal
+
+#: level.block.BasePressurePlateBlock
+target_method net.minecraft.world.level.block.BasePressurePlateBlock getSignalForState (Lnet/minecraft/world/level/block/state/BlockState;)I
+   return redstone_signal
+target_method net.minecraft.world.level.block.BasePressurePlateBlock getSignalStrength (Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;)I
+   return redstone_signal
+target_method net.minecraft.world.level.block.BasePressurePlateBlock setSignalForState (Lnet/minecraft/world/level/block/state/BlockState;I)Lnet/minecraft/world/level/block/state/BlockState;
+   param 1 redstone_signal
+target_method net.minecraft.world.level.block.BasePressurePlateBlock checkPressed (Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;I)V
+   param 4 redstone_signal
+   
+#: level.block.CakeBlock
+target_method net.minecraft.world.level.block.CakeBlock getOutputSignal (I)I
+   return redstone_signal
+   
+#: level.block.DiodeBlock
+target_method net.minecraft.world.level.block.DiodeBlock getInputSignal (Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;)I
+   return redstone_signal
+target_method net.minecraft.world.level.block.DiodeBlock getAlternateSignal (Lnet/minecraft/world/level/SignalGetter;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;)I
+   return redstone_signal
+target_method net.minecraft.world.level.block.DiodeBlock getOutputSignal (Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;)I
+   return redstone_signal
+   
+#: level.block.RedstoneWireBlock
+target_method net.minecraft.world.level.block.RedstoneWireBlock getBlockSignal (Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;)I
+   return redstone_signal
+target_method net.minecraft.world.level.block.RedstoneWireBlock getColorForPower (I)I
+   param 0 redstone_signal
+
+#: level.block.TargetBlock
+target_method net.minecraft.world.level.block.TargetBlock updateRedstoneOutput (Lnet/minecraft/world/level/LevelAccessor;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/phys/BlockHitResult;Lnet/minecraft/world/entity/Entity;)I
+   return redstone_signal
+target_method net.minecraft.world.level.block.TargetBlock getRedstoneStrength (Lnet/minecraft/world/phys/BlockHitResult;Lnet/minecraft/world/phys/Vec3;)I
+   return redstone_signal
+target_method net.minecraft.world.level.block.TargetBlock setOutputPower (Lnet/minecraft/world/level/LevelAccessor;Lnet/minecraft/world/level/block/state/BlockState;ILnet/minecraft/core/BlockPos;I)V
+   param 2 redstone_signal
+   
+#: level.block.entity.CalibratedSculkSensorBlockEntity
+target_method net.minecraft.world.level.block.entity.CalibratedSculkSensorBlockEntity$VibrationUser getBackSignal (Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;)I
+   return redstone_signal
+   
+#: level.block.entity.ComparatorBlockEntity
+group int redstone_signal
+   @scope class net.minecraft.world.level.block.entity.ComparatorBlockEntity
+   net.minecraft.world.level.block.entity.ComparatorBlockEntity.DEFAULT_OUTPUT
+
+target_method net.minecraft.world.level.block.entity.ComparatorBlockEntity getOutputSignal ()I
+   return redstone_signal
+target_method net.minecraft.world.level.block.entity.ComparatorBlockEntity setOutputSignal (I)V
+   param 0 redstone_signal
+target_field net.minecraft.world.level.block.entity.ComparatorBlockEntity output I redstone_signal
+
+#: level.block.entity.CrafterBlockEntity
+target_method net.minecraft.world.level.block.entity.CrafterBlockEntity getRedstoneSignal ()I
+   return redstone_signal
+
+#: level.block.entity.CreakingHeartBlockEntity
+target_method net.minecraft.world.level.block.entity.CreakingHeartBlockEntity getAnalogOutputSignal ()I
+   return redstone_signal
+target_method net.minecraft.world.level.block.entity.CreakingHeartBlockEntity computeAnalogOutputSignal ()I
+   return redstone_signal
+target_field net.minecraft.world.level.block.entity.CreakingHeartBlockEntity outputSignal I redstone_signal
+
+#: level.block.entity.LecternBlockEntity
+target_method net.minecraft.world.level.block.entity.LecternBlockEntity getRedstoneSignal ()I
+   return redstone_signal
+
+#: level.block.state.BlockBehaviour
+target_method net.minecraft.world.level.block.state.BlockBehaviour ownSignal (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;)I
+   return redstone_signal
+target_method net.minecraft.world.level.block.state.BlockBehaviour getSignal (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/Direction;)I
+   return redstone_signal
+target_method net.minecraft.world.level.block.state.BlockBehaviour getAnalogOutputSignal (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/Direction;)I
+   return redstone_signal
+target_method net.minecraft.world.level.block.state.BlockBehaviour getDirectSignal (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/Direction;)I
+   return redstone_signal
+
+#: level.block.state.BlockBehaviour$BlockStateBase
+target_method net.minecraft.world.level.block.state.BlockBehaviour$BlockStateBase getOwnSignal (Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;)I
+   return redstone_signal
+target_method net.minecraft.world.level.block.state.BlockBehaviour$BlockStateBase getSignal (Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/Direction;)I
+   return redstone_signal
+target_method net.minecraft.world.level.block.state.BlockBehaviour$BlockStateBase getAnalogOutputSignal (Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/Direction;)I
+   return redstone_signal
+
+#: level.gameevent.vibrations.VibrationSystem
+target_method net.minecraft.world.level.gameevent.vibrations.VibrationSystem getRedstoneStrengthForDistance (FI)I
+   return redstone_signal
+
+#: level.redstone.DefaultRedstoneWireEvaluator
+target_method net.minecraft.world.level.redstone.DefaultRedstoneWireEvaluator calculateTargetStrength (Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;)I
+   return redstone_signal
+
+#: level.redstone.ExperimentalRedstoneWireEvaluator
+target_method net.minecraft.world.level.redstone.ExperimentalRedstoneWireEvaluator packOrientationAndPower (Lnet/minecraft/world/level/redstone/Orientation;I)I
+   param 1 redstone_signal
+target_method net.minecraft.world.level.redstone.ExperimentalRedstoneWireEvaluator unpackPower (I)I
+   return redstone_signal
+target_method net.minecraft.world.level.redstone.ExperimentalRedstoneWireEvaluator setPower (Lnet/minecraft/core/BlockPos;ILnet/minecraft/world/level/redstone/Orientation;)V
+   param 1 redstone_signal
+target_method net.minecraft.world.level.redstone.ExperimentalRedstoneWireEvaluator propagateChangeToNeighbors (Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;ILnet/minecraft/world/level/redstone/Orientation;Z)V
+   param 2 redstone_signal
+target_method net.minecraft.world.level.redstone.ExperimentalRedstoneWireEvaluator enqueueNeighborWire (Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;ILnet/minecraft/world/level/redstone/Orientation;Z)V
+   param 2 redstone_signal
+
+#: level.redstone.RedstoneWireEvaluator
+target_method net.minecraft.world.level.redstone.RedstoneWireEvaluator getBlockSignal (Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;)I
+   return redstone_signal
+target_method net.minecraft.world.level.redstone.RedstoneWireEvaluator getWireSignal (Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;)I
+   return redstone_signal
+target_method net.minecraft.world.level.redstone.RedstoneWireEvaluator getIncomingWireSignal (Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;)I
    return redstone_signal
