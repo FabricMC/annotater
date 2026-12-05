@@ -1,0 +1,150 @@
+unpick v4
+
+#: Magic start y
+group int box_y
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$StairsDown <init> (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePieceType;IIILnet/minecraft/core/Direction;)V
+   net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces.MAGIC_START_Y
+
+#: ChestCorridor dimensions
+group int box_width
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$ChestCorridor createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$ChestCorridor;
+   net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$ChestCorridor.WIDTH
+
+group int box_height
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$ChestCorridor createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$ChestCorridor;
+   net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$ChestCorridor.HEIGHT
+
+group int box_depth
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$ChestCorridor createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$ChestCorridor;
+   net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$ChestCorridor.DEPTH
+
+#: FiveCrossing dimensions
+group int box_width
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$FiveCrossing createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$FiveCrossing;
+   net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$FiveCrossing.WIDTH
+
+group int box_height
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$FiveCrossing createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$FiveCrossing;
+   net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$FiveCrossing.HEIGHT
+
+group int box_depth
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$FiveCrossing createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$FiveCrossing;
+   net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$FiveCrossing.DEPTH
+
+#: Library dimensions
+group int box_width
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$Library createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$Library;
+   net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$Library.WIDTH
+
+group int box_height
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$Library createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$Library;
+   net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$Library.HEIGHT
+   net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$Library.TALL_HEIGHT
+
+group int box_depth
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$Library createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$Library;
+   net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$Library.DEPTH
+
+#: PortalRoom dimensions
+group int box_width
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$PortalRoom createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$PortalRoom;
+   net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$PortalRoom.WIDTH
+
+group int box_height
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$PortalRoom createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$PortalRoom;
+   net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$PortalRoom.HEIGHT
+
+group int box_depth
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$PortalRoom createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$PortalRoom;
+   net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$PortalRoom.DEPTH
+
+#: PrisonHall dimensions
+group int box_width
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$PrisonHall createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$PrisonHall;
+   net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$PrisonHall.WIDTH
+
+group int box_height
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$PrisonHall createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$PrisonHall;
+   net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$PrisonHall.HEIGHT
+
+group int box_depth
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$PrisonHall createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$PrisonHall;
+   net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$PrisonHall.DEPTH
+
+#: RoomCrossing dimensions
+group int box_width
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$RoomCrossing createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$RoomCrossing;
+   net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$RoomCrossing.WIDTH
+
+group int box_height
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$RoomCrossing createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$RoomCrossing;
+   net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$RoomCrossing.HEIGHT
+
+group int box_depth
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$RoomCrossing createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$RoomCrossing;
+   net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$RoomCrossing.DEPTH
+
+#: StairsDown dimensions
+group int box_width
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$StairsDown <init> (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePieceType;IIILnet/minecraft/core/Direction;)V   
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$StairsDown createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$StairsDown;
+   net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$StairsDown.WIDTH
+
+group int box_height
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$StairsDown <init> (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePieceType;IIILnet/minecraft/core/Direction;)V   
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$StairsDown createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$StairsDown;
+   net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$StairsDown.HEIGHT
+
+group int box_depth
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$StairsDown <init> (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePieceType;IIILnet/minecraft/core/Direction;)V   
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$StairsDown createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$StairsDown;
+   net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$StairsDown.DEPTH
+
+#: Straight dimensions
+group int box_width
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$Straight createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$Straight;
+   net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$Straight.WIDTH
+
+group int box_height
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$Straight createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$Straight;
+   net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$Straight.HEIGHT
+
+group int box_depth
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$Straight createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$Straight;
+   net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$Straight.DEPTH
+
+#: StraightStairsDown dimensions
+group int box_width
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$StraightStairsDown createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$StraightStairsDown;
+   net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$StraightStairsDown.WIDTH
+
+group int box_height
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$StraightStairsDown createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$StraightStairsDown;
+   net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$StraightStairsDown.HEIGHT
+
+group int box_depth
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$StraightStairsDown createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$StraightStairsDown;
+   net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$StraightStairsDown.DEPTH
+
+#: Turn dimensions
+group int box_width
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$LeftTurn createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$LeftTurn;
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$RightTurn createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$RightTurn;
+   net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$Turn.WIDTH
+
+group int box_height
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$LeftTurn createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$LeftTurn;
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$RightTurn createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$RightTurn;
+   net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$Turn.HEIGHT
+
+group int box_depth
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$LeftTurn createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$LeftTurn;
+   @scope method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$RightTurn createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$RightTurn;
+   net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces$Turn.DEPTH
+
+#: Depth
+group int stronghold_depth
+   net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces.MAX_DEPTH
+
+target_method net.minecraft.world.level.levelgen.structure.structures.StrongholdPieces generateAndAddPiece (Lnet/minecraft/world/level/levelgen/structure/structures/StrongholdPieces$StartPiece;Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/StructurePiece;
+   param 7 stronghold_depth
