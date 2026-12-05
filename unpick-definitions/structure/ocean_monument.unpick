@@ -1,0 +1,61 @@
+unpick v4
+
+#: MonumentBuilding dimensions
+group int box_width
+   @scope method net.minecraft.world.level.levelgen.structure.structures.OceanMonumentPieces$MonumentBuilding <init> (Lnet/minecraft/util/RandomSource;IILnet/minecraft/core/Direction;)V
+   net.minecraft.world.level.levelgen.structure.structures.OceanMonumentPieces$MonumentBuilding.WIDTH
+
+group int box_height
+   @scope method net.minecraft.world.level.levelgen.structure.structures.OceanMonumentPieces$MonumentBuilding <init> (Lnet/minecraft/util/RandomSource;IILnet/minecraft/core/Direction;)V
+   net.minecraft.world.level.levelgen.structure.structures.OceanMonumentPieces$MonumentBuilding.HEIGHT
+
+group int box_depth
+   @scope method net.minecraft.world.level.levelgen.structure.structures.OceanMonumentPieces$MonumentBuilding <init> (Lnet/minecraft/util/RandomSource;IILnet/minecraft/core/Direction;)V
+   net.minecraft.world.level.levelgen.structure.structures.OceanMonumentPieces$MonumentBuilding.DEPTH
+
+#: Room dimensions
+group int box_width
+   @scope method net.minecraft.world.level.levelgen.structure.structures.OceanMonumentPieces$OceanMonumentPiece <init> (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePieceType;ILnet/minecraft/core/Direction;Lnet/minecraft/world/level/levelgen/structure/structures/OceanMonumentPieces$RoomDefinition;III)V
+   @scope method net.minecraft.world.level.levelgen.structure.structures.OceanMonumentPieces$OceanMonumentPiece makeBoundingBox (Lnet/minecraft/core/Direction;Lnet/minecraft/world/level/levelgen/structure/structures/OceanMonumentPieces$RoomDefinition;III)Lnet/minecraft/world/level/levelgen/structure/BoundingBox;
+   net.minecraft.world.level.levelgen.structure.structures.OceanMonumentPieces$OceanMonumentPiece.GRIDROOM_WIDTH
+
+group int box_height
+   @scope method net.minecraft.world.level.levelgen.structure.structures.OceanMonumentPieces$OceanMonumentPiece <init> (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePieceType;ILnet/minecraft/core/Direction;Lnet/minecraft/world/level/levelgen/structure/structures/OceanMonumentPieces$RoomDefinition;III)V
+   @scope method net.minecraft.world.level.levelgen.structure.structures.OceanMonumentPieces$OceanMonumentPiece makeBoundingBox (Lnet/minecraft/core/Direction;Lnet/minecraft/world/level/levelgen/structure/structures/OceanMonumentPieces$RoomDefinition;III)Lnet/minecraft/world/level/levelgen/structure/BoundingBox;   
+   net.minecraft.world.level.levelgen.structure.structures.OceanMonumentPieces$OceanMonumentPiece.GRIDROOM_HEIGHT
+
+group int box_depth
+   @scope method net.minecraft.world.level.levelgen.structure.structures.OceanMonumentPieces$OceanMonumentPiece <init> (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePieceType;ILnet/minecraft/core/Direction;Lnet/minecraft/world/level/levelgen/structure/structures/OceanMonumentPieces$RoomDefinition;III)V
+   @scope method net.minecraft.world.level.levelgen.structure.structures.OceanMonumentPieces$OceanMonumentPiece makeBoundingBox (Lnet/minecraft/core/Direction;Lnet/minecraft/world/level/levelgen/structure/structures/OceanMonumentPieces$RoomDefinition;III)Lnet/minecraft/world/level/levelgen/structure/BoundingBox;
+   net.minecraft.world.level.levelgen.structure.structures.OceanMonumentPieces$OceanMonumentPiece.GRIDROOM_DEPTH
+
+target_method net.minecraft.world.level.levelgen.structure.structures.OceanMonumentPieces$OceanMonumentPiece makeBoundingBox (Lnet/minecraft/core/Direction;Lnet/minecraft/world/level/levelgen/structure/structures/OceanMonumentPieces$RoomDefinition;III)Lnet/minecraft/world/level/levelgen/structure/BoundingBox;
+   param 2 box_width
+   param 3 box_height
+   param 4 box_depth
+
+#: Biome range check
+group int biome_range_check
+   @scope method net.minecraft.world.level.levelgen.structure.structures.OceanMonumentStructure findGenerationPoint (Lnet/minecraft/world/level/levelgen/structure/Structure$GenerationContext;)Ljava/util/Optional;
+   net.minecraft.world.level.levelgen.structure.structures.OceanMonumentPieces$MonumentBuilding.BIOME_RANGE_CHECK
+
+target_method net.minecraft.world.level.biome.BiomeResolver getBiomesWithin (IIII)Ljava/util/Set;
+   param 3 biome_range_check
+
+#: Room index
+group int room_definition_index
+   net.minecraft.world.level.levelgen.structure.structures.OceanMonumentPieces$OceanMonumentPiece.LEFTWING_INDEX
+   net.minecraft.world.level.levelgen.structure.structures.OceanMonumentPieces$OceanMonumentPiece.RIGHTWING_INDEX
+   net.minecraft.world.level.levelgen.structure.structures.OceanMonumentPieces$OceanMonumentPiece.PENTHOUSE_INDEX
+
+   net.minecraft.world.level.levelgen.structure.structures.OceanMonumentPieces$OceanMonumentPiece.GRID_FLOOR_COUNT
+   net.minecraft.world.level.levelgen.structure.structures.OceanMonumentPieces$OceanMonumentPiece.GRID_SIZE
+   net.minecraft.world.level.levelgen.structure.structures.OceanMonumentPieces$OceanMonumentPiece.GRID_DEPTH
+
+target_method net.minecraft.world.level.levelgen.structure.structures.OceanMonumentPieces$RoomDefinition <init> (I)V
+   param 0 room_definition_index
+
+target_field net.minecraft.world.level.levelgen.structure.structures.OceanMonumentPieces$RoomDefinition index I room_definition_index
+
+target_method net.minecraft.world.level.levelgen.structure.structures.OceanMonumentPieces$OceanMonumentPiece getRoomIndex (III)I
+   return room_definition_index
