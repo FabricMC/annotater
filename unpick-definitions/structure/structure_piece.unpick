@@ -1,6 +1,17 @@
 unpick v4
 
-#: Used by nether fortress, ocean monument, and stronghold
+#: Populated by stronghold
+group int box_y
+
+#: Populated by nether fortress, ocean monument, and stronghold
+group int box_width
+
+#: Populated by nether fortress, ocean monument, and stronghold
+group int box_height
+
+#: Populated by nether fortress, ocean monument, and stronghold
+group int box_depth
+
 target_method net.minecraft.world.level.levelgen.structure.StructurePiece makeBoundingBox (IIILnet/minecraft/core/Direction;III)Lnet/minecraft/world/level/levelgen/structure/BoundingBox;
    param 1 box_y
    param 4 box_width
