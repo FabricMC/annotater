@@ -1,0 +1,6 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.item.component.ChargedProjectiles
+   @scope class net.minecraft.world.item.component.ChargedProjectiles$Mutable
+   net.minecraft.world.item.component.ChargedProjectiles.MAX_SIZE

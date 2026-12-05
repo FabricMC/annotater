@@ -1,0 +1,16 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.item.component.ItemContainerContents
+   @scope class net.minecraft.world.item.component.ItemContainerContents$Mutable
+   @scope class net.minecraft.world.item.component.ItemContainerContents$Slot
+   net.minecraft.world.item.component.ItemContainerContents.MAX_SIZE
+   net.minecraft.world.item.component.ItemContainerContents.MAX_SIZE - 1
+
+group int slotIndex
+   @scope class net.minecraft.world.item.component.ItemContainerContents
+   @scope class net.minecraft.world.item.component.ItemContainerContents$Mutable
+   net.minecraft.world.item.component.ItemContainerContents.NO_SLOT
+
+target_method net.minecraft.world.item.component.ItemContainerContents findLastNonEmptySlot (Ljava/util/List;)I
+   return slotIndex
