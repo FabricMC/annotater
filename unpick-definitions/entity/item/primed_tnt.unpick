@@ -1,0 +1,15 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.entity.item.PrimedTnt
+   net.minecraft.world.entity.item.PrimedTnt.DEFAULT_FUSE_TIME
+
+group float
+   @scope class net.minecraft.world.entity.item.PrimedTnt
+   net.minecraft.world.entity.item.PrimedTnt.DEFAULT_EXPLOSION_POWER
+
+group String
+   @scope class net.minecraft.world.entity.item.PrimedTnt
+   net.minecraft.world.entity.item.PrimedTnt.TAG_BLOCK_STATE
+   net.minecraft.world.entity.item.PrimedTnt.TAG_FUSE
+   net.minecraft.world.entity.item.PrimedTnt.TAG_EXPLOSION_POWER

@@ -1,0 +1,7 @@
+unpick v4
+
+group double
+   @scope class net.minecraft.world.entity.animal.feline.Ocelot
+   net.minecraft.world.entity.animal.feline.Ocelot.CROUCH_SPEED_MOD
+   net.minecraft.world.entity.animal.feline.Ocelot.WALK_SPEED_MOD
+   net.minecraft.world.entity.animal.feline.Ocelot.SPRINT_SPEED_MOD

@@ -1,0 +1,10 @@
+unpick v4
+
+group int
+   @strict
+   @scope class net.minecraft.world.entity.monster.illager.Pillager
+   net.minecraft.world.entity.monster.illager.Pillager.INVENTORY_SIZE
+
+group int
+   @scope method net.minecraft.world.entity.monster.illager.Pillager getSlot (I)Lnet/minecraft/world/entity/SlotAccess;
+   net.minecraft.world.entity.monster.illager.Pillager.SLOT_OFFSET
