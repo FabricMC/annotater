@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.entity.decoration.BlockAttachedEntity
+   net.minecraft.world.entity.decoration.BlockAttachedEntity.CHECK_INTERVAL

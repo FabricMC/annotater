@@ -1,0 +1,5 @@
+unpick v4
+
+group String
+   @scope class net.minecraft.world.entity.animal.fish.Salmon
+   net.minecraft.world.entity.animal.fish.Salmon.TAG_TYPE

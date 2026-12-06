@@ -1,0 +1,32 @@
+unpick v4
+
+group float
+   @scope method net.minecraft.world.entity.animal.camel.Camel getAgeScale ()F
+   net.minecraft.world.entity.animal.camel.Camel.BABY_SCALE
+group int
+   @scope method net.minecraft.world.entity.animal.camel.Camel executeRidersJump (FLnet/minecraft/world/phys/Vec3;)V
+   net.minecraft.world.entity.animal.camel.Camel.DASH_COOLDOWN_TICKS
+group int
+   @scope method net.minecraft.world.entity.animal.camel.Camel getMaxHeadYRot ()I
+   net.minecraft.world.entity.animal.camel.Camel.MAX_HEAD_Y_ROT
+group float
+   @scope method net.minecraft.world.entity.animal.camel.Camel getRiddenSpeed (Lnet/minecraft/world/entity/player/Player;)F
+   net.minecraft.world.entity.animal.camel.Camel.RUNNING_SPEED_BONUS
+group float
+   @scope method net.minecraft.world.entity.animal.camel.Camel executeRidersJump (FLnet/minecraft/world/phys/Vec3;)V
+   net.minecraft.world.entity.animal.camel.Camel.DASH_VERTICAL_MOMENTUM
+   net.minecraft.world.entity.animal.camel.Camel.DASH_HORIZONTAL_MOMENTUM
+group int
+   @scope method net.minecraft.world.entity.animal.camel.Camel getBodyAnchorAnimationYOffset (ZFLnet/minecraft/world/entity/EntityDimensions;F)D
+   net.minecraft.world.entity.animal.camel.Camel.SITDOWN_DURATION_TICKS
+   net.minecraft.world.entity.animal.camel.Camel.STANDUP_DURATION_TICKS
+group float
+   @scope method net.minecraft.world.entity.animal.camel.Camel getBodyAnchorAnimationYOffset (ZFLnet/minecraft/world/entity/EntityDimensions;F)D
+   net.minecraft.world.entity.animal.camel.Camel.SITTING_HEIGHT_DIFFERENCE
+group float
+   @scope class net.minecraft.world.entity.animal.camel.CamelAi
+   net.minecraft.world.entity.animal.camel.CamelAi.SPEED_MULTIPLIER_WHEN_PANICKING
+   net.minecraft.world.entity.animal.camel.CamelAi.SPEED_MULTIPLIER_WHEN_IDLING
+group float
+   @scope method net.minecraft.world.entity.animal.camel.CamelAi lambda$initIdleActivity$0 (Lnet/minecraft/world/entity/LivingEntity;)Ljava/lang/Float;
+   net.minecraft.world.entity.animal.camel.CamelAi.SPEED_MULTIPLIER_WHEN_FOLLOWING_ADULT

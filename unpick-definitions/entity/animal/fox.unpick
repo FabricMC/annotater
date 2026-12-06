@@ -1,0 +1,14 @@
+unpick v4
+
+group float
+   @scope class net.minecraft.world.entity.animal.fox.Fox
+   net.minecraft.world.entity.animal.fox.Fox.BABY_SCALE
+group int
+   @scope method net.minecraft.world.entity.animal.fox.Fox aiStep ()V
+   net.minecraft.world.entity.animal.fox.Fox.MIN_TICKS_BEFORE_EAT
+group float
+   @scope method net.minecraft.world.entity.animal.fox.Fox tick ()V
+   net.minecraft.world.entity.animal.fox.Fox.MAX_CROUCH_AMOUNT
+group int
+   @scope method net.minecraft.world.entity.animal.fox.Fox$FoxEatBerriesGoal tick ()V
+   net.minecraft.world.entity.animal.fox.Fox$FoxEatBerriesGoal.WAIT_TICKS

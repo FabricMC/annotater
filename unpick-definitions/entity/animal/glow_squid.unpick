@@ -1,0 +1,7 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.entity.animal.squid.GlowSquid defineSynchedData (Lnet/minecraft/network/syncher/SynchedEntityData$Builder;)V
+   @scope method net.minecraft.world.entity.animal.squid.GlowSquid readAdditionalSaveData (Lnet/minecraft/world/level/storage/ValueInput;)V
+   net.minecraft.world.entity.animal.squid.GlowSquid.DEFAULT_DARK_TICKS_REMAINING
+

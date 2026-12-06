@@ -1,0 +1,38 @@
+unpick v4
+
+group float
+   @scope class net.minecraft.world.entity.animal.happyghast.HappyGhast
+   net.minecraft.world.entity.animal.happyghast.HappyGhast.BABY_SCALE
+group int
+   @scope class net.minecraft.world.entity.animal.happyghast.HappyGhast
+   net.minecraft.world.entity.animal.happyghast.HappyGhast.SMALL_RESTRICTION_RADIUS
+   net.minecraft.world.entity.animal.happyghast.HappyGhast.LARGE_RESTRICTION_RADIUS
+   net.minecraft.world.entity.animal.happyghast.HappyGhast.STILL_TIMEOUT_ON_LOAD_GRACE_PERIOD
+group int
+   @scope method net.minecraft.world.entity.animal.happyghast.HappyGhast registerGoals ()V
+   net.minecraft.world.entity.animal.happyghast.HappyGhast.WANDER_GROUND_DISTANCE
+group int
+   @scope method net.minecraft.world.entity.animal.happyghast.HappyGhast checkRestriction ()V
+   net.minecraft.world.entity.animal.happyghast.HappyGhast.RESTRICTION_RADIUS_BUFFER
+group int
+   @scope method net.minecraft.world.entity.animal.happyghast.HappyGhast continuousHeal ()V
+   net.minecraft.world.entity.animal.happyghast.HappyGhast.FAST_HEALING_TICKS
+   net.minecraft.world.entity.animal.happyghast.HappyGhast.SLOW_HEALING_TICKS
+group int
+   @scope method net.minecraft.world.entity.animal.happyghast.HappyGhast canAddPassenger (Lnet/minecraft/world/entity/Entity;)Z
+   net.minecraft.world.entity.animal.happyghast.HappyGhast.MAX_PASSANGERS
+
+group int still_timeout
+   net.minecraft.world.entity.animal.happyghast.HappyGhast.MAX_STILL_TIMEOUT
+
+target_field net.minecraft.world.entity.animal.happyghast.HappyGhast serverStillTimeout I still_timeout
+target_method net.minecraft.world.entity.animal.happyghast.HappyGhast setServerStillTimeout (I)V
+   param 0 still_timeout
+
+group float
+   @scope class net.minecraft.world.entity.animal.happyghast.HappyGhastAi
+   net.minecraft.world.entity.animal.happyghast.HappyGhast.SPEED_MULTIPLIER_WHEN_PANICKING
+   net.minecraft.world.entity.animal.happyghast.HappyGhastAi.SPEED_MULTIPLIER_WHEN_IDLING
+   net.minecraft.world.entity.animal.happyghast.HappyGhastAi.SPEED_MULTIPLIER_WHEN_TEMPTED
+   net.minecraft.world.entity.animal.happyghast.HappyGhastAi.SPEED_MULTIPLIER_WHEN_FOLLOWING_ADULT
+   net.minecraft.world.entity.animal.happyghast.HappyGhastAi.BABY_GHAST_CLOSE_ENOUGH_DIST

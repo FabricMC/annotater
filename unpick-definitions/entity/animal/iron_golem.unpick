@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.entity.animal.golem.IronGolem mobInteract (Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/InteractionHand;)Lnet/minecraft/world/InteractionResult;
+   net.minecraft.world.entity.animal.golem.IronGolem.IRON_INGOT_HEAL_AMOUNT

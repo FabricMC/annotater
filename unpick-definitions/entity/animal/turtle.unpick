@@ -1,0 +1,11 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.entity.animal.turtle.Turtle$TurtleGoToWaterGoal canContinueToUse ()Z
+   net.minecraft.world.entity.animal.turtle.Turtle$TurtleGoToWaterGoal.GIVE_UP_TICKS
+group int
+   @scope method net.minecraft.world.entity.animal.turtle.Turtle$TurtleGoToWaterGoal shouldRecalculatePath ()Z
+   net.minecraft.SharedConstants.TICKS_PER_SECOND * 8
+group float
+   @scope class net.minecraft.world.entity.animal.turtle.Turtle
+   net.minecraft.world.entity.animal.turtle.Turtle.BABY_SCALE
