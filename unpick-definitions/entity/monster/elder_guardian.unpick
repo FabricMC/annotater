@@ -4,6 +4,8 @@ group int
    @scope method net.minecraft.world.entity.monster.ElderGuardian customServerAiStep (Lnet/minecraft/server/level/ServerLevel;)V
    net.minecraft.world.entity.monster.ElderGuardian.EFFECT_INTERVAL
    net.minecraft.world.entity.monster.ElderGuardian.EFFECT_DURATION
+   net.minecraft.world.entity.monster.ElderGuardian.EFFECT_RADIUS
+   net.minecraft.world.entity.monster.ElderGuardian.EFFECT_AMPLIFIER
 group int elder_guardian_effect_display_limit
    @scope method net.minecraft.world.entity.monster.ElderGuardian customServerAiStep (Lnet/minecraft/server/level/ServerLevel;)V
    net.minecraft.world.entity.monster.ElderGuardian.EFFECT_DISPLAY_LIMIT

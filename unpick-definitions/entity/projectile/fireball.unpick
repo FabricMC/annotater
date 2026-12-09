@@ -1,0 +1,5 @@
+unpick v4
+
+group float
+   @scope method net.minecraft.world.entity.projectile.hurtingprojectile.Fireball shouldRenderAtSqrDistance (D)Z
+   net.minecraft.world.entity.projectile.hurtingprojectile.Fireball.MIN_CAMERA_DISTANCE_SQUARED

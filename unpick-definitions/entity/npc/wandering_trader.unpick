@@ -1,0 +1,6 @@
+unpick v4
+
+group int wandering_trader_despawn_delay
+   net.minecraft.world.entity.npc.wanderingtrader.WanderingTrader.DEFAULT_DESPAWN_DELAY
+
+target_field net.minecraft.world.entity.npc.wanderingtrader.WanderingTrader despawnDelay I wandering_trader_despawn_delay
