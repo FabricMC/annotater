@@ -1,0 +1,17 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.item.component.SuspiciousStewEffects
+   @scope class net.minecraft.world.item.component.SuspiciousStewEffects$Entry
+   net.minecraft.world.item.component.SuspiciousStewEffects.DEFAULT_DURATION
+
+group int duration
+   net.minecraft.world.item.component.SuspiciousStewEffects.DEFAULT_DURATION
+
+target_method net.minecraft.world.item.component.SuspiciousStewEffects$Entry <init> (Lnet/minecraft/core/Holder;I)V
+   param 1 duration
+
+target_method net.minecraft.world.item.component.SuspiciousStewEffects$Entry duration ()I
+   return duration
+
+target_field net.minecraft.world.item.component.SuspiciousStewEffects$Entry duration I duration

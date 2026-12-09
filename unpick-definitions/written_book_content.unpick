@@ -1,0 +1,8 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.item.component.WrittenBookContent
+   net.minecraft.world.item.component.WrittenBookContent.PAGE_LENGTH
+   net.minecraft.world.item.component.WrittenBookContent.TITLE_LENGTH
+   net.minecraft.world.item.component.WrittenBookContent.TITLE_MAX_LENGTH
+   net.minecraft.world.item.component.WrittenBookContent.MAX_GENERATION
