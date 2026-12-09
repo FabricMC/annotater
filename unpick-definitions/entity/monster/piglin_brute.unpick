@@ -1,0 +1,27 @@
+unpick v4
+
+group float
+   @scope method net.minecraft.world.entity.monster.piglin.PiglinBrute createAttributes ()Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder;
+   net.minecraft.world.entity.monster.piglin.PiglinBrute.MAX_HEALTH
+   net.minecraft.world.entity.monster.piglin.PiglinBrute.MOVEMENT_SPEED_WHEN_FIGHTING
+   net.minecraft.world.entity.monster.piglin.PiglinBrute.ATTACK_DAMAGE
+   net.minecraft.world.entity.monster.piglin.PiglinBrute.TARGETING_RANGE
+
+group int
+   @scope class net.minecraft.world.entity.monster.piglin.PiglinBruteAi
+   net.minecraft.world.entity.monster.piglin.PiglinBruteAi.ANGER_DURATION
+   net.minecraft.world.entity.monster.piglin.PiglinBruteAi.MELEE_ATTACK_COOLDOWN
+   net.minecraft.world.entity.monster.piglin.PiglinBruteAi.HOME_TOO_FAR_DISTANCE
+   net.minecraft.world.entity.monster.piglin.PiglinBruteAi.HOME_STROLL_AROUND_DISTANCE
+group int
+   @scope method net.minecraft.world.entity.monster.piglin.PiglinBruteAi createIdleLookBehaviors ()Lnet/minecraft/world/entity/ai/behavior/RunOne;
+   net.minecraft.world.entity.monster.piglin.PiglinBruteAi.MAX_LOOK_DIST
+group int
+   @scope method net.minecraft.world.entity.monster.piglin.PiglinBruteAi createIdleMovementBehaviors ()Lnet/minecraft/world/entity/ai/behavior/RunOne;
+   net.minecraft.world.entity.monster.piglin.PiglinBruteAi.INTERACTION_RANGE
+group float
+   @scope class net.minecraft.world.entity.monster.piglin.PiglinBruteAi
+   net.minecraft.world.entity.monster.piglin.PiglinBruteAi.SPEED_MULTIPLIER_WHEN_IDLING
+group double
+   @scope class net.minecraft.world.entity.monster.piglin.PiglinBruteAi
+   net.minecraft.world.entity.monster.piglin.PiglinBruteAi.ACTIVITY_SOUND_LIKELIHOOD_PER_TICK
