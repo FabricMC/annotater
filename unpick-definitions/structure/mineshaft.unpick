@@ -1,0 +1,19 @@
+unpick v4
+
+#: Pillar and chain height
+group int
+   @scope method net.minecraft.world.level.levelgen.structure.structures.MineshaftPieces$MineShaftCorridor fillPillarDownOrChainUp (Lnet/minecraft/world/level/WorldGenLevel;Lnet/minecraft/world/level/block/state/BlockState;IIILnet/minecraft/world/level/levelgen/structure/BoundingBox;)V
+   net.minecraft.world.level.levelgen.structure.structures.MineshaftPieces.MAX_PILLAR_HEIGHT
+   net.minecraft.world.level.levelgen.structure.structures.MineshaftPieces.MAX_CHAIN_HEIGHT
+
+#: Depth
+group int mineshaft_depth
+   net.minecraft.world.level.levelgen.structure.structures.MineshaftPieces.MAX_DEPTH
+
+target_method net.minecraft.world.level.levelgen.structure.structures.MineshaftPieces generateAndAddPiece (Lnet/minecraft/world/level/levelgen/structure/StructurePiece;Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/MineshaftPieces$MineShaftPiece;
+   param 7 mineshaft_depth
+
+#: Magic start Y
+group int
+   @scope method net.minecraft.world.level.levelgen.structure.structures.MineshaftStructure findGenerationPoint (Lnet/minecraft/world/level/levelgen/structure/Structure$GenerationContext;)Ljava/util/Optional;
+   net.minecraft.world.level.levelgen.structure.structures.MineshaftPieces.MAGIC_START_Y
