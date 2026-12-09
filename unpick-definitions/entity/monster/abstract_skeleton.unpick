@@ -1,0 +1,12 @@
+unpick v4
+
+group int skeleton_attack_interval
+   net.minecraft.world.entity.monster.skeleton.AbstractSkeleton.HARD_ATTACK_INTERVAL
+   net.minecraft.world.entity.monster.skeleton.AbstractSkeleton.NORMAL_ATTACK_INTERVAL
+   net.minecraft.world.entity.monster.skeleton.AbstractSkeleton.INCREASED_HARD_ATTACK_INTERVAL
+   net.minecraft.world.entity.monster.skeleton.AbstractSkeleton.INCREASED_NORMAL_ATTACK_INTERVAL
+
+target_method net.minecraft.world.entity.monster.skeleton.AbstractSkeleton getHardAttackInterval ()I
+   return skeleton_attack_interval
+target_method net.minecraft.world.entity.monster.skeleton.AbstractSkeleton getAttackInterval ()I
+   return skeleton_attack_interval
