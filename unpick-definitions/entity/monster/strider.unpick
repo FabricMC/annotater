@@ -1,0 +1,5 @@
+unpick v4
+
+group float
+   net.minecraft.world.entity.monster.Strider.SUFFOCATE_STEERING_MODIFIER
+   net.minecraft.world.entity.monster.Strider.STEERING_MODIFIER

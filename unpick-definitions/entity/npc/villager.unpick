@@ -1,0 +1,19 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.entity.npc.villager.Villager hungry ()Z
+   @scope method net.minecraft.world.entity.npc.villager.Villager eatAndDigestFood ()V
+   @scope method net.minecraft.world.entity.npc.villager.Villager wantsMoreFood ()Z
+   net.minecraft.world.entity.npc.villager.Villager.BREEDING_FOOD_THRESHOLD
+group int
+   @scope method net.minecraft.world.entity.npc.villager.Villager gossip (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/entity/npc/villager/Villager;J)V
+   net.minecraft.world.entity.npc.villager.Villager.MAX_GOSSIP_TOPICS
+   net.minecraft.world.entity.npc.villager.Villager.GOSSIP_COOLDOWN
+   net.minecraft.world.entity.npc.villager.Villager.GOSSIP_DECAY_INTERVAL
+group int
+   @scope method net.minecraft.world.entity.npc.villager.Villager spawnGolemIfNeeded (Lnet/minecraft/server/level/ServerLevel;JI)V
+   net.minecraft.world.entity.npc.villager.Villager.HOW_FAR_AWAY_TO_TALK_TO_OTHER_VILLAGERS_ABOUT_GOLEMS
+   net.minecraft.world.entity.npc.villager.Villager.HOW_MANY_VILLAGERS_NEED_TO_AGREE_TO_SPAWN_A_GOLEM
+group int
+   @scope method net.minecraft.world.entity.npc.villager.Villager golemSpawnConditionsMet (J)Z
+   net.minecraft.world.entity.npc.villager.Villager.TIME_SINCE_SLEEPING_FOR_GOLEM_SPAWNING

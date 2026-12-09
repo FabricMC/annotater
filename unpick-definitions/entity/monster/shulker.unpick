@@ -1,0 +1,24 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.entity.monster.Shulker getRenderPosition (F)Lnet/minecraft/world/phys/Vec3;
+   net.minecraft.world.entity.monster.Shulker.TELEPORT_STEPS
+group int
+   @scope method net.minecraft.world.entity.monster.Shulker defineSynchedData (Lnet/minecraft/network/syncher/SynchedEntityData$Builder;)V
+   @scope method net.minecraft.world.entity.monster.Shulker readAdditionalSaveData (Lnet/minecraft/world/level/storage/ValueInput;)V
+   @scope method net.minecraft.world.entity.monster.Shulker setVariant (Ljava/util/Optional;)V
+   net.minecraft.world.entity.monster.Shulker.DEFAULT_COLOR
+group int
+   @scope method net.minecraft.world.entity.monster.Shulker teleportSomewhere ()Z
+   net.minecraft.world.entity.monster.Shulker.MAX_TELEPORT_DISTANCE
+   -net.minecraft.world.entity.monster.Shulker.MAX_TELEPORT_DISTANCE
+group int
+   @scope method net.minecraft.world.entity.monster.Shulker hitByShulkerBullet ()V
+   net.minecraft.world.entity.monster.Shulker.OTHER_SHULKER_SCAN_RADIUS
+   net.minecraft.world.entity.monster.Shulker.OTHER_SHULKER_LIMIT
+group int
+   @scope method net.minecraft.world.entity.monster.Shulker updatePeekAmount ()Z
+   net.minecraft.world.entity.monster.Shulker.PEEK_PER_TICK
+group float
+   @scope method net.minecraft.world.entity.monster.Shulker sanitizeScale (F)F
+   net.minecraft.world.entity.monster.Shulker.MAX_SCALE

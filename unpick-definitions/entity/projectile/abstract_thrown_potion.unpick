@@ -1,0 +1,6 @@
+unpick v4
+
+group double
+   @scope class net.minecraft.world.entity.projectile.throwableitemprojectile.AbstractThrownPotion
+   net.minecraft.world.entity.projectile.throwableitemprojectile.AbstractThrownPotion.SPLASH_RANGE
+   net.minecraft.world.entity.projectile.throwableitemprojectile.AbstractThrownPotion.SPLASH_RANGE_SQ
