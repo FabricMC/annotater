@@ -1,0 +1,78 @@
+CLASS net/minecraft/server/MinecraftServer
+	COMMENT Represents a logical Minecraft server.
+	COMMENT
+	COMMENT Since Minecraft uses a Client-Server architecture for the game, the server processes all logical game functions.
+	COMMENT A few of the actions a Minecraft server will handle includes processing player actions, handling damage to entities, advancing the world time and executing commands.
+	COMMENT
+	COMMENT There are two primary implementations for a Minecraft server: a dedicated and an integrated server.
+	COMMENT
+	COMMENT A dedicated server is a Minecraft server not attached to a Minecraft game client and may be run remotely from any connected players.
+	COMMENT A dedicated server has a few exclusive features such as a whitelist/blacklist, remote rcon connections, and a terminal to input commands.
+	COMMENT
+	COMMENT An integrated server is functionally equivalent to a dedicated server except that is hosted by a Minecraft game client and is typically used in a singleplayer world. An integrated server differs from a dedicated server by allowing connections within the local area network (LAN) and the host client.
+	COMMENT
+	COMMENT Generally, you will always want to treat connection to an integrated server like you would to a dedicated server since the concept of an integrated server is an implementation detail in Minecraft.
+	COMMENT
+	COMMENT @see net.minecraft.server.dedicated.DedicatedServer
+	COMMENT @see net.minecraft.client.server.IntegratedServer
+	METHOD enforceGameTypeForPlayers (Lnet/minecraft/world/level/GameType;)I
+		COMMENT Sets the [net.minecraft.world.level.GameType] for all players.
+		COMMENT
+		COMMENT If `gameType` is `null`, this method has no effect.
+		COMMENT
+		COMMENT @return the number of players whose `GameType` was changed, or `0` if `gameType` is `null`
+	METHOD halt (Z)V
+		COMMENT Instructs the server to begin shutting down.
+		COMMENT
+		COMMENT @apiNote
+		COMMENT Pass `true` to `wait` to wait until the server shuts down.
+		COMMENT Note that this must be `false` if called from the server thread, otherwise it deadlocks.
+		COMMENT
+		COMMENT @param wait whether to wait for the server to shut down, if called outside the server thread
+	METHOD initServer ()Z
+		COMMENT Initializes the server.
+		COMMENT
+		COMMENT Performs all necessary startup work, including the loading the [net.minecraft.world.level.Level], and prepares the server to start accepting players.
+		COMMENT
+		COMMENT @return whether the initialization succeeded
+	METHOD publishServer (Lnet/minecraft/server/MinecraftServer$MultiplayerScope;ZI)Z
+		COMMENT Publishes an integrated server so other players can join.
+		COMMENT
+		COMMENT This method always returns `false` on a dedicated server.
+		COMMENT
+		COMMENT @return whether the server was successfully published, or `false` on a dedicated server
+		COMMENT @see net.minecraft.server.commands.PublishCommand
+	METHOD saveAllChunks (ZZZ)Z
+		COMMENT Saves all chunks.
+		COMMENT
+		COMMENT @apiNote
+		COMMENT To save player data as well, use [#saveEverything(boolean, boolean, boolean)]
+		COMMENT
+		COMMENT @param silent skips log messages
+		COMMENT @param flush immediately write saved data to the storage device
+		COMMENT @param force save even if [net.minecraft.server.level.ServerLevel#noSave] is true
+		COMMENT @return whether the save succeeded
+	METHOD saveEverything (ZZZ)Z
+		COMMENT Saves all server files.
+		COMMENT
+		COMMENT This includes all chunks, player data, and any other data the may need saved. This method will also warn server administrators if the server is running low in disk space.
+		COMMENT
+		COMMENT @param silent skips log messages
+		COMMENT @param flush immediately write saved data to the storage device
+		COMMENT @param force save even if [net.minecraft.server.level.ServerLevel#noSave] is true
+		COMMENT @return whether the save succeeded
+	METHOD spin (Ljava/util/function/Function;)Lnet/minecraft/server/MinecraftServer;
+		COMMENT Spins up a Minecraft server.
+		COMMENT
+		COMMENT Starts a new thread and uses the provided `factory` to construct a server to run on that thread, then starts that server.
+		COMMENT
+		COMMENT @param factory a function to create the server
+		COMMENT @return the server that was created
+	METHOD unpublishServer ()Z
+		COMMENT Unpublishes an integrated server.
+		COMMENT
+		COMMENT Kicks all visitors, and stops accepting new players.
+		COMMENT
+		COMMENT This method always returns `false` on a dedicated server.
+		COMMENT
+		COMMENT @return whether the server was successfully unpublished, or `false` on a dedicated server or if this server isn't published
