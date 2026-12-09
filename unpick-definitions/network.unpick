@@ -1,0 +1,24 @@
+unpick v4
+
+group int max_string_length
+   net.minecraft.network.FriendlyByteBuf.MAX_STRING_LENGTH
+   net.minecraft.network.FriendlyByteBuf.MAX_COMPONENT_STRING_LENGTH
+
+target_method net.minecraft.network.FriendlyByteBuf readUtf (I)Ljava/lang/String;
+   param 0 max_string_length
+target_method net.minecraft.network.FriendlyByteBuf writeUtf (Ljava/lang/String;I)Lnet/minecraft/network/FriendlyByteBuf;
+   param 1 max_string_length
+
+group int
+   @scope class net.minecraft.network.VarInt
+   net.minecraft.network.VarInt.MAX_VARINT_SIZE
+   net.minecraft.network.VarInt.DATA_BITS_MASK
+   net.minecraft.network.VarInt.CONTINUATION_BIT_MASK
+   net.minecraft.network.VarInt.DATA_BITS_PER_BYTE
+
+group int
+   @scope class net.minecraft.network.VarLong
+   net.minecraft.network.VarLong.MAX_VARLONG_SIZE
+   net.minecraft.network.VarLong.DATA_BITS_MASK
+   net.minecraft.network.VarLong.CONTINUATION_BIT_MASK
+   net.minecraft.network.VarLong.DATA_BITS_PER_BYTE
