@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.entity.animal.equine.Llama setStrength (I)V
+   net.minecraft.world.entity.animal.equine.Llama.MAX_STRENGTH

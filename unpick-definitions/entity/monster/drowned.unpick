@@ -1,0 +1,6 @@
+unpick v4
+
+group float
+   @scope class net.minecraft.world.entity.monster.zombie.Drowned
+   net.minecraft.world.entity.monster.zombie.Drowned.NAUTILUS_SHELL_CHANCE
+   net.minecraft.world.entity.monster.zombie.Drowned.ZOMBIE_NAUTILUS_JOCKEY_CHANCE

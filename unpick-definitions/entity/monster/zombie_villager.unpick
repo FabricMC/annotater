@@ -1,0 +1,13 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.entity.monster.zombie.ZombieVillager mobInteract (Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/InteractionHand;)Lnet/minecraft/world/InteractionResult;
+   net.minecraft.world.entity.monster.zombie.ZombieVillager.VILLAGER_CONVERSION_WAIT_MIN
+   net.minecraft.world.entity.monster.zombie.ZombieVillager.VILLAGER_CONVERSION_WAIT_MAX - net.minecraft.world.entity.monster.zombie.ZombieVillager.VILLAGER_CONVERSION_WAIT_MIN + 1
+group int
+   @scope method net.minecraft.world.entity.monster.zombie.ZombieVillager getConversionProgress ()I
+   net.minecraft.world.entity.monster.zombie.ZombieVillager.MAX_SPECIAL_BLOCKS_COUNT
+group int
+   @scope method net.minecraft.world.entity.monster.zombie.ZombieVillager addAdditionalSaveData (Lnet/minecraft/world/level/storage/ValueOutput;)V
+   @scope method net.minecraft.world.entity.monster.zombie.ZombieVillager readAdditionalSaveData (Lnet/minecraft/world/level/storage/ValueInput;)V
+   net.minecraft.world.entity.monster.zombie.ZombieVillager.NOT_CONVERTING

@@ -1,0 +1,74 @@
+unpick v4
+
+group int piglin_time_in_overworld
+   net.minecraft.world.entity.monster.piglin.AbstractPiglin.CONVERSION_TIME
+   net.minecraft.world.entity.monster.piglin.AbstractPiglin.DEFAULT_TIME_IN_OVERWORLD
+target_field net.minecraft.world.entity.monster.piglin.AbstractPiglin timeInOverworld I piglin_time_in_overworld
+
+group float
+   @scope method net.minecraft.world.entity.monster.piglin.Piglin createAttributes ()Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder;
+   net.minecraft.world.entity.monster.piglin.Piglin.MAX_HEALTH
+   net.minecraft.world.entity.monster.piglin.Piglin.MOVEMENT_SPEED_WHEN_FIGHTING
+   net.minecraft.world.entity.monster.piglin.Piglin.ATTACK_DAMAGE
+group float
+   @scope class net.minecraft.world.entity.monster.piglin.Piglin
+   net.minecraft.world.entity.monster.piglin.Piglin.CHANCE_OF_WEARING_EACH_ARMOUR_ITEM
+   net.minecraft.world.entity.monster.piglin.Piglin.PROBABILITY_OF_SPAWNING_WITH_CROSSBOW_INSTEAD_OF_SWORD
+group int
+   @scope class net.minecraft.world.entity.monster.piglin.Piglin
+   net.minecraft.world.entity.monster.piglin.Piglin.MAX_PASSENGERS_ON_ONE_HOGLIN
+   net.minecraft.world.entity.monster.piglin.Piglin.INVENTORY_SIZE
+   net.minecraft.world.entity.monster.piglin.Piglin.INVENTORY_SLOT_OFFSET
+group float
+   @scope method net.minecraft.world.entity.monster.piglin.Piglin finalizeSpawn (Lnet/minecraft/world/level/ServerLevelAccessor;Lnet/minecraft/world/DifficultyInstance;Lnet/minecraft/world/entity/EntitySpawnReason;Lnet/minecraft/world/entity/SpawnGroupData;)Lnet/minecraft/world/entity/SpawnGroupData;
+   net.minecraft.world.entity.monster.piglin.Piglin.PROBABILITY_OF_SPAWNING_AS_BABY
+
+group int
+   @scope class net.minecraft.world.entity.monster.piglin.PiglinAi
+   net.minecraft.world.entity.monster.piglin.PiglinAi.PLAYER_ANGER_RANGE
+   net.minecraft.world.entity.monster.piglin.PiglinAi.ANGER_DURATION
+   net.minecraft.world.entity.monster.piglin.PiglinAi.ADMIRE_DURATION
+   net.minecraft.world.entity.monster.piglin.PiglinAi.MAX_DISTANCE_TO_WALK_TO_ITEM
+   net.minecraft.world.entity.monster.piglin.PiglinAi.CELEBRATION_TIME
+   net.minecraft.world.entity.monster.piglin.PiglinAi.MAX_TIME_BETWEEN_HUNTS
+   net.minecraft.world.entity.monster.piglin.PiglinAi.BABY_FLEE_DURATION_AFTER_GETTING_HIT
+   net.minecraft.world.entity.monster.piglin.PiglinAi.HIT_BY_PLAYER_MEMORY_TIMEOUT
+   net.minecraft.world.entity.monster.piglin.PiglinAi.DESIRED_DISTANCE_FROM_ENTITY_WHEN_AVOIDING
+   net.minecraft.world.entity.monster.piglin.PiglinAi.MAX_LOOK_DIST_FOR_PLAYER_HOLDING_LOVED_ITEM
+   net.minecraft.world.entity.monster.piglin.PiglinAi.DESIRED_DISTANCE_FROM_ZOMBIFIED
+group float
+   @scope class net.minecraft.world.entity.monster.piglin.PiglinAi
+   net.minecraft.world.entity.monster.piglin.PiglinAi.SPEED_WHEN_STRAFING_BACK_FROM_TARGET
+   net.minecraft.world.entity.monster.piglin.PiglinAi.PROBABILITY_OF_CELEBRATION_DANCE
+group int
+   @scope method net.minecraft.world.entity.monster.piglin.PiglinAi initFightActivity (Lnet/minecraft/world/entity/monster/piglin/Piglin;)Lnet/minecraft/world/entity/ai/ActivityData;
+   net.minecraft.world.entity.monster.piglin.PiglinAi.MELEE_ATTACK_COOLDOWN
+   net.minecraft.world.entity.monster.piglin.PiglinAi.MIN_DESIRED_DIST_FROM_TARGET_WHEN_HOLDING_CROSSBOW
+group int
+   @scope method net.minecraft.world.entity.monster.piglin.PiglinAi eat (Lnet/minecraft/world/entity/monster/piglin/Piglin;)V
+   net.minecraft.world.entity.monster.piglin.PiglinAi.EAT_COOLDOWN
+group float
+   @strict
+   @scope method net.minecraft.world.entity.monster.piglin.PiglinAi initRideHoglinActivity ()Lnet/minecraft/world/entity/ai/ActivityData;
+   @scope method net.minecraft.world.entity.monster.piglin.PiglinAi createLookBehaviors ()Lcom/google/common/collect/ImmutableList;
+   net.minecraft.world.entity.monster.piglin.PiglinAi.MAX_LOOK_DIST
+group float
+   @scope method net.minecraft.world.entity.monster.piglin.PiglinAi avoidRepellent ()Lnet/minecraft/world/entity/ai/behavior/BehaviorControl;
+   @scope method net.minecraft.world.entity.monster.piglin.PiglinAi initRetreatActivity ()Lnet/minecraft/world/entity/ai/ActivityData;
+   net.minecraft.world.entity.monster.piglin.PiglinAi.SPEED_MULTIPLIER_WHEN_AVOIDING
+group float
+   @scope method net.minecraft.world.entity.monster.piglin.PiglinAi initRideHoglinActivity ()Lnet/minecraft/world/entity/ai/ActivityData;
+   net.minecraft.world.entity.monster.piglin.PiglinAi.SPEED_MULTIPLIER_WHEN_MOUNTING
+group float
+   @scope method net.minecraft.world.entity.monster.piglin.PiglinAi initAdmireItemActivity ()Lnet/minecraft/world/entity/ai/ActivityData;
+   net.minecraft.world.entity.monster.piglin.PiglinAi.SPEED_MULTIPLIER_WHEN_GOING_TO_WANTED_ITEM
+group float
+   @scope method net.minecraft.world.entity.monster.piglin.PiglinAi createIdleMovementBehaviors ()Lnet/minecraft/world/entity/ai/behavior/RunOne;
+   net.minecraft.world.entity.monster.piglin.PiglinAi.INTERACTION_RANGE
+group float
+   @scope method net.minecraft.world.entity.monster.piglin.PiglinAi initCelebrateActivity ()Lnet/minecraft/world/entity/ai/ActivityData;
+   net.minecraft.world.entity.monster.piglin.PiglinAi.SPEED_MULTIPLIER_WHEN_GOING_TO_CELEBRATE_LOCATION
+group float
+   @scope method net.minecraft.world.entity.monster.piglin.PiglinAi createIdleMovementBehaviors ()Lnet/minecraft/world/entity/ai/behavior/RunOne;
+   net.minecraft.world.entity.monster.piglin.PiglinAi.SPEED_MULTIPLIER_WHEN_IDLING
+

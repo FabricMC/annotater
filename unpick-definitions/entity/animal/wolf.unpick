@@ -1,0 +1,11 @@
+unpick v4
+
+group float
+   @scope method net.minecraft.world.entity.animal.wolf.Wolf applyTamingSideEffects ()V
+   net.minecraft.world.entity.animal.wolf.Wolf.START_HEALTH
+   net.minecraft.world.entity.animal.wolf.Wolf.TAME_HEALTH
+
+group float
+   @scope class net.minecraft.world.entity.animal.wolf.Wolf
+   net.minecraft.world.entity.animal.wolf.Wolf.ARMOR_REPAIR_UNIT
+   net.minecraft.world.entity.animal.wolf.Wolf.DEFAULT_TAIL_ANGLE

@@ -1,0 +1,41 @@
+unpick v4
+
+group float
+   @scope method net.minecraft.world.entity.monster.hoglin.Hoglin createAttributes ()Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder;
+   net.minecraft.world.entity.monster.hoglin.Hoglin.MAX_HEALTH
+   net.minecraft.world.entity.monster.hoglin.Hoglin.MOVEMENT_SPEED_WHEN_FIGHTING
+   net.minecraft.world.entity.monster.hoglin.Hoglin.KNOCKBACK_RESISTANCE
+   net.minecraft.world.entity.monster.hoglin.Hoglin.ATTACK_KNOCKBACK
+   net.minecraft.world.entity.monster.hoglin.Hoglin.ATTACK_DAMAGE
+group float
+   @scope method net.minecraft.world.entity.monster.hoglin.Hoglin ageBoundaryReached ()V
+   net.minecraft.world.entity.monster.hoglin.Hoglin.BABY_ATTACK_DAMAGE
+   net.minecraft.world.entity.monster.hoglin.Hoglin.ATTACK_DAMAGE
+group int hoglin_time_in_overworld
+   net.minecraft.world.entity.monster.hoglin.Hoglin.DEFAULT_TIME_IN_OVERWORLD
+   net.minecraft.world.entity.monster.hoglin.Hoglin.CONVERSION_TIME
+target_field net.minecraft.world.entity.monster.hoglin.Hoglin timeInOverworld I hoglin_time_in_overworld
+target_method net.minecraft.world.entity.monster.hoglin.Hoglin setTimeInOverworld (I)V
+   param 0 hoglin_time_in_overworld
+
+group float
+   @scope method net.minecraft.world.entity.monster.hoglin.HoglinAi initIdleActivity ()Lnet/minecraft/world/entity/ai/ActivityData;
+   net.minecraft.world.entity.monster.hoglin.HoglinAi.SPEED_MULTIPLIER_WHEN_AVOIDING_REPELLENT
+group float
+   @scope class net.minecraft.world.entity.monster.hoglin.HoglinAi
+   net.minecraft.world.entity.monster.hoglin.HoglinAi.SPEED_MULTIPLIER_WHEN_RETREATING
+   net.minecraft.world.entity.monster.hoglin.HoglinAi.SPEED_MULTIPLIER_WHEN_IDLING
+group float
+   @scope method net.minecraft.world.entity.monster.hoglin.HoglinAi initFightActivity ()Lnet/minecraft/world/entity/ai/ActivityData;
+   net.minecraft.world.entity.monster.hoglin.HoglinAi.SPEED_MULTIPLIER_WHEN_MAKING_LOVE
+group int
+   @scope method net.minecraft.world.entity.monster.hoglin.HoglinAi initFightActivity ()Lnet/minecraft/world/entity/ai/ActivityData;
+   @scope method net.minecraft.world.entity.monster.hoglin.HoglinAi initIdleActivity ()Lnet/minecraft/world/entity/ai/ActivityData;
+   net.minecraft.world.entity.monster.hoglin.HoglinAi.REPELLENT_PACIFY_TIME
+group int
+   @scope method net.minecraft.world.entity.monster.hoglin.HoglinAi initFightActivity ()Lnet/minecraft/world/entity/ai/ActivityData;
+   net.minecraft.world.entity.monster.hoglin.HoglinAi.ATTACK_INTERVAL
+   net.minecraft.world.entity.monster.hoglin.HoglinAi.BABY_ATTACK_INTERVAL
+group int
+   @scope method net.minecraft.world.entity.monster.hoglin.HoglinAi initRetreatActivity ()Lnet/minecraft/world/entity/ai/ActivityData;
+   net.minecraft.world.entity.monster.hoglin.HoglinAi.DESIRED_DISTANCE_FROM_PIGLIN_WHEN_RETREATING

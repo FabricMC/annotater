@@ -1,0 +1,5 @@
+unpick v4
+
+group float
+   @scope method net.minecraft.world.entity.projectile.ThrowableProjectile shouldRenderAtSqrDistance (D)Z
+   net.minecraft.world.entity.projectile.ThrowableProjectile.MIN_CAMERA_DISTANCE_SQUARED

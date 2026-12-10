@@ -1,0 +1,7 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.entity.monster.Creeper <init> (Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)V
+   @scope method net.minecraft.world.entity.monster.Creeper readAdditionalSaveData (Lnet/minecraft/world/level/storage/ValueInput;)V
+   net.minecraft.world.entity.monster.Creeper.DEFAULT_MAX_SWELL
+   net.minecraft.world.entity.monster.Creeper.DEFAULT_EXPLOSION_RADIUS

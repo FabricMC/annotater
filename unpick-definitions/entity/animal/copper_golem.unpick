@@ -1,0 +1,34 @@
+unpick v4
+
+group int copper_golem_weathering_tick
+   net.minecraft.world.entity.animal.golem.CopperGolem.IGNORE_WEATHERING_TICK
+   net.minecraft.world.entity.animal.golem.CopperGolem.UNSET_WEATHERING_TICK
+
+target_field net.minecraft.world.entity.animal.golem.CopperGolem nextWeatheringTick J copper_golem_weathering_tick
+
+group int
+   @scope method net.minecraft.world.entity.animal.golem.CopperGolem updateWeathering (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/util/RandomSource;J)V
+   net.minecraft.world.entity.animal.golem.CopperGolem.WEATHERING_TICK_FROM
+   net.minecraft.world.entity.animal.golem.CopperGolem.WEATHERING_TICK_TO
+group int
+   @scope method net.minecraft.world.entity.animal.golem.CopperGolem setupAnimationStates ()V
+   net.minecraft.world.entity.animal.golem.CopperGolem.SPIN_ANIMATION_MIN_COOLDOWN
+   net.minecraft.world.entity.animal.golem.CopperGolem.SPIN_ANIMATION_MAX_COOLDOWN
+group float
+   @scope method net.minecraft.world.entity.animal.golem.CopperGolem setupAnimationStates ()V
+   net.minecraft.world.entity.animal.golem.CopperGolem.SPIN_SOUND_TIME_INTERVAL_OFFSET
+group int
+   @scope method net.minecraft.world.entity.animal.golem.CopperGolem <init> (Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)V
+   net.minecraft.world.entity.animal.golem.CopperGolem.SPAWN_COOLDOWN_MIN
+   net.minecraft.world.entity.animal.golem.CopperGolem.SPAWN_COOLDOWN_MAX
+group float
+   @scope method net.minecraft.world.entity.animal.golem.CopperGolem canTurnToStatue (Lnet/minecraft/world/level/Level;)Z
+   net.minecraft.world.entity.animal.golem.CopperGolem.TURN_TO_STATUE_CHANCE
+group float
+   @scope class net.minecraft.world.entity.animal.golem.CopperGolemAi
+   net.minecraft.world.entity.animal.golem.CopperGolemAi.SPEED_MULTIPLIER_WHEN_IDLING
+   net.minecraft.world.entity.animal.golem.CopperGolemAi.SPEED_MULTIPLIER_WHEN_PANICKING
+group int
+   @scope class net.minecraft.world.entity.animal.golem.CopperGolemAi
+   net.minecraft.world.entity.animal.golem.CopperGolemAi.TRANSPORT_ITEM_HORIZONTAL_SEARCH_RADIUS
+   net.minecraft.world.entity.animal.golem.CopperGolemAi.TRANSPORT_ITEM_VERTICAL_SEARCH_RADIUS

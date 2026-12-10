@@ -1,0 +1,11 @@
+unpick v4
+
+group int firework_life
+   net.minecraft.world.entity.projectile.FireworkRocketEntity.DEFAULT_LIFE
+
+group int firework_life_time
+   net.minecraft.world.entity.projectile.FireworkRocketEntity.DEFAULT_LIFE_TIME
+
+target_field net.minecraft.world.entity.projectile.FireworkRocketEntity life I firework_life
+
+target_field net.minecraft.world.entity.projectile.FireworkRocketEntity lifetime I firework_life_time

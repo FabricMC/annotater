@@ -1,0 +1,10 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.entity.projectile.EvokerFangs getAnimationProgress (F)F
+   net.minecraft.world.entity.projectile.EvokerFangs.ATTACK_DURATION
+   net.minecraft.world.entity.projectile.EvokerFangs.LIFE_OFFSET
+
+group int
+   @scope method net.minecraft.world.entity.projectile.EvokerFangs tick ()V
+   net.minecraft.world.entity.projectile.EvokerFangs.ATTACK_TRIGGER_TICKS

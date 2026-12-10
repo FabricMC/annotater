@@ -1,0 +1,9 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.entity.AgeableMob setAgeLockedData ()V
+   net.minecraft.world.entity.AgeableMob.FORCED_AGE_PARTICLE_TICKS
+
+group int
+   @scope method net.minecraft.world.entity.AgeableMob ageUp (IZ)V
+   net.minecraft.world.entity.AgeableMob.AGE_LOCK_COOLDOWN_TICKS

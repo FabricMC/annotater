@@ -1,0 +1,89 @@
+unpick v4
+
+group String
+   @scope class net.minecraft.world.entity.LivingEntity
+   net.minecraft.world.entity.LivingEntity.TAG_ACTIVE_EFFECTS
+   net.minecraft.world.entity.LivingEntity.TAG_ATTRIBUTES
+   net.minecraft.world.entity.LivingEntity.TAG_SLEEPING_POS
+   net.minecraft.world.entity.LivingEntity.TAG_EQUIPMENT
+   net.minecraft.world.entity.LivingEntity.TAG_BRAIN
+   net.minecraft.world.entity.LivingEntity.TAG_FALL_FLYING
+   net.minecraft.world.entity.LivingEntity.TAG_HURT_TIME
+   net.minecraft.world.entity.LivingEntity.TAG_DEATH_TIME
+   net.minecraft.world.entity.LivingEntity.TAG_HEALTH
+group float
+   @scope class net.minecraft.world.entity.LivingEntity
+   net.minecraft.world.entity.LivingEntity.MIN_MOVEMENT_DISTANCE
+group int
+   @scope method net.minecraft.world.entity.LivingEntity getEquipmentSlot (I)Lnet/minecraft/world/entity/EquipmentSlot;
+   net.minecraft.world.entity.LivingEntity.ARMOR_SLOT_OFFSET
+   net.minecraft.world.entity.LivingEntity.BODY_ARMOR_OFFSET
+   net.minecraft.world.entity.LivingEntity.SADDLE_OFFSET
+group int
+   @scope method net.minecraft.world.entity.LivingEntity getLastDamageSource ()Lnet/minecraft/world/damagesource/DamageSource;
+   net.minecraft.world.entity.LivingEntity.DAMAGE_SOURCE_TIMEOUT
+group int
+   @scope method net.minecraft.world.entity.LivingEntity tickDeath ()V
+   net.minecraft.world.entity.LivingEntity.DEATH_DURATION
+group float
+   @scope method net.minecraft.world.entity.LivingEntity applyInput ()V
+   net.minecraft.world.entity.LivingEntity.INPUT_FRICTION
+group int
+   @scope method net.minecraft.world.entity.LivingEntity updateFallFlying ()V
+   net.minecraft.world.entity.LivingEntity.TICKS_PER_ELYTRA_FREE_FALL_EVENT
+   net.minecraft.world.entity.LivingEntity.FREE_FALL_EVENTS_PER_ELYTRA_BREAK
+group float
+   @scope method net.minecraft.world.entity.LivingEntity dealDefaultKnockback (Lnet/minecraft/world/damagesource/DamageSource;FZ)V
+   net.minecraft.world.entity.LivingEntity.DEFAULT_KNOCKBACK
+group int damage_cooldown
+   net.minecraft.world.entity.LivingEntity.DAMAGE_COOLDOWN_DURATION
+target_field net.minecraft.world.entity.LivingEntity damageCooldownTime I damage_cooldown
+group int hurt_duration
+   net.minecraft.world.entity.LivingEntity.HURT_DURATION_TICKS
+target_field net.minecraft.world.entity.LivingEntity hurtDuration I hurt_duration
+group float
+   @scope method net.minecraft.world.entity.LivingEntity updateSwimAmount ()V
+   net.minecraft.world.entity.LivingEntity.SWIM_AMOUNT_PER_TICK
+group double
+   @scope method net.minecraft.world.entity.LivingEntity hasLineOfSight (Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/level/ClipContext$Block;Lnet/minecraft/world/level/ClipContext$Fluid;D)Z
+   net.minecraft.world.entity.LivingEntity.MAX_LINE_OF_SIGHT_TEST_RANGE
+group int
+   @scope method net.minecraft.world.entity.LivingEntity tickEffects ()V
+   net.minecraft.world.entity.LivingEntity.PARTICLE_FREQUENCY_WHEN_INVISIBLE
+group float
+   @scope method net.minecraft.world.entity.LivingEntity getAgeScale ()F
+   net.minecraft.world.entity.LivingEntity.DEFAULT_BABY_SCALE
+group float
+   @scope method net.minecraft.world.entity.LivingEntity goDownInWater ()V
+   @scope method net.minecraft.world.entity.LivingEntity jumpInLiquid (Lnet/minecraft/tags/TagKey;)V
+   net.minecraft.world.entity.LivingEntity.SWIMMING_VERTICAL_SPEED
+   -net.minecraft.world.entity.LivingEntity.SWIMMING_VERTICAL_SPEED
+group int
+   @scope method net.minecraft.world.entity.LivingEntity setIgnoreFallDamageFromCurrentImpulse (ZLnet/minecraft/world/phys/Vec3;)V
+   net.minecraft.world.entity.LivingEntity.CURRENT_IMPULSE_CONTEXT_RESET_GRACE_TIME_TICKS
+group float
+   @scope method net.minecraft.world.entity.LivingEntity travelInAir (Lnet/minecraft/world/phys/Vec3;)V
+   @scope method net.minecraft.world.entity.LivingEntity getAirDrag ()F
+   net.minecraft.world.entity.LivingEntity.BASE_HORIZONTAL_AIR_DRAG
+   net.minecraft.world.entity.LivingEntity.BASE_VERTICAL_AIR_DRAG
+group float
+   @scope method net.minecraft.world.entity.LivingEntity getWaterSlowDown ()F
+   net.minecraft.world.entity.LivingEntity.WATER_DRAG
+group float
+   @scope method net.minecraft.world.entity.LivingEntity travelInWater (Lnet/minecraft/world/phys/Vec3;DZD)V
+   net.minecraft.world.entity.LivingEntity.SPRINTING_WATER_DRAG
+   net.minecraft.world.entity.LivingEntity.DOLPHINS_GRACE_WATER_DRAG
+   net.minecraft.world.entity.LivingEntity.BASE_SWIM_SPEED
+group float
+   @scope method net.minecraft.world.entity.LivingEntity travelInLava (Lnet/minecraft/world/phys/Vec3;DZD)V
+   net.minecraft.world.entity.LivingEntity.LAVA_DRAG
+   net.minecraft.world.entity.LivingEntity.LAVA_SHALLOW_VERTICAL_DRAG
+group float
+   @scope method net.minecraft.world.entity.LivingEntity travelFlying (Lnet/minecraft/world/phys/Vec3;FFF)V
+   net.minecraft.world.entity.LivingEntity.FLYING_WATER_DRAG
+   net.minecraft.world.entity.LivingEntity.FLYING_LAVA_DRAG
+   net.minecraft.world.entity.LivingEntity.FLYING_AIR_DRAG
+group float
+   @scope method net.minecraft.world.entity.LivingEntity updateFallFlyingMovement (Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;
+   net.minecraft.world.entity.LivingEntity.ELYTRA_HORIZONTAL_AIR_DRAG
+   net.minecraft.world.entity.LivingEntity.ELYTRA_VERTICAL_AIR_DRAG
