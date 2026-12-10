@@ -19,13 +19,13 @@ CLASS net/minecraft/world/level/Level
 		COMMENT
 		COMMENT @see #explode(net.minecraft.world.entity.Entity, net.minecraft.world.damagesource.DamageSource, net.minecraft.world.level.ExplosionDamageCalculator, double, double, double, float, boolean, net.minecraft.world.level.Level.ExplosionInteraction, net.minecraft.core.particles.ParticleOptions, net.minecraft.core.particles.ParticleOptions, net.minecraft.util.random.WeightedList, net.minecraft.core.Holder)
 	METHOD explode (Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/damagesource/DamageSource;Lnet/minecraft/world/level/ExplosionDamageCalculator;DDDFZLnet/minecraft/world/level/Level$ExplosionInteraction;Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/util/random/WeightedList;Lnet/minecraft/core/Holder;)V
-		COMMENT  Creates an explosion.
+		COMMENT Creates an explosion.
 		COMMENT
-		COMMENT  @param source the entity that exploded (like TNT) or `null` to indicate no entity exploded
-		COMMENT  @param damageSource the custom damage source or `null` to use the default [net.minecraft.world.damagesource.DamageSources#explosion(net.minecraft.world.level.Explosion)]
-		COMMENT  @param r the radius, or power, of the explosion
-		COMMENT  @param fire whether the explosion should create fire
-		COMMENT  @param interactionType the [net.minecraft.world.level.Level.ExplosionInteraction], which indicates how it should interact with the level
+		COMMENT @param source the entity that exploded (like TNT) or `null` to indicate no entity exploded
+		COMMENT @param damageSource the custom damage source or `null` to use the default [net.minecraft.world.damagesource.DamageSources#explosion(net.minecraft.world.level.Explosion)]
+		COMMENT @param r the radius, or power, of the explosion
+		COMMENT @param fire whether the explosion should create fire
+		COMMENT @param interactionType the [net.minecraft.world.level.Level.ExplosionInteraction], which indicates how it should interact with the level
 	METHOD explode (Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/damagesource/DamageSource;Lnet/minecraft/world/level/ExplosionDamageCalculator;Lnet/minecraft/world/phys/Vec3;FZLnet/minecraft/world/level/Level$ExplosionInteraction;)V
 		COMMENT Creates an explosion.
 		COMMENT
@@ -70,7 +70,7 @@ CLASS net/minecraft/world/level/Level
 	METHOD isInSpawnableBounds (Lnet/minecraft/core/BlockPos;)Z
 		COMMENT {@return whether the `pos` is in spawnable bounds}
 		COMMENT
-		COMMENT @implNote 
+		COMMENT @implNote
 		COMMENT A position is considered to be inside spawnable bounds if its X and Z
 		COMMENT coordinates are greater than or equal to -[#MAX_LEVEL_SIZE] and less
 		COMMENT than [#MAX_LEVEL_SIZE], and its Y coordinate is greater than or equal
