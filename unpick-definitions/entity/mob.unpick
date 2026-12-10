@@ -1,0 +1,26 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.entity.Mob <clinit> ()V
+   net.minecraft.world.entity.Mob.PICKUP_REACH
+group float
+   @scope method net.minecraft.world.entity.Mob populateDefaultEquipmentSlots (Lnet/minecraft/util/RandomSource;Lnet/minecraft/world/DifficultyInstance;)V
+   net.minecraft.world.entity.Mob.MAX_WEARING_ARMOR_CHANCE
+   net.minecraft.world.entity.Mob.WEARING_ARMOR_UPGRADE_MATERIAL_CHANCE
+   net.minecraft.world.entity.Mob.WEARING_ARMOR_UPGRADE_MATERIAL_ATTEMPTS
+group float
+   @scope method net.minecraft.world.entity.Mob enchantSpawnedArmor (Lnet/minecraft/world/level/ServerLevelAccessor;Lnet/minecraft/util/RandomSource;Lnet/minecraft/world/entity/EquipmentSlot;Lnet/minecraft/world/DifficultyInstance;)V
+   net.minecraft.world.entity.Mob.MAX_ENCHANTED_ARMOR_CHANCE
+group float
+   @scope method net.minecraft.world.entity.Mob enchantSpawnedWeapon (Lnet/minecraft/world/level/ServerLevelAccessor;Lnet/minecraft/util/RandomSource;Lnet/minecraft/world/DifficultyInstance;)V
+   net.minecraft.world.entity.Mob.MAX_ENCHANTED_WEAPON_CHANCE
+group int
+   @scope method net.minecraft.world.entity.Mob serverAiStep ()V
+   net.minecraft.world.entity.Mob.UPDATE_GOAL_SELECTOR_EVERY_N_TICKS
+group String
+   @scope class net.minecraft.world.entity.Mob
+   net.minecraft.world.entity.Mob.TAG_DROP_CHANCES
+   net.minecraft.world.entity.Mob.TAG_LEFT_HANDED
+   net.minecraft.world.entity.Mob.TAG_CAN_PICK_UP_LOOT
+   net.minecraft.world.entity.Mob.TAG_NO_AI
+   net.minecraft.world.entity.Mob.TAG_PERSISTENCE_REQUIRED

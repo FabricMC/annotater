@@ -1,0 +1,11 @@
+unpick v4
+
+group int lightning_life
+   net.minecraft.world.entity.LightningBolt.START_LIFE
+
+target_field net.minecraft.world.entity.LightningBolt life I lightning_life
+
+group double
+   @scope class net.minecraft.world.entity.LightningBolt
+   net.minecraft.world.entity.LightningBolt.DAMAGE_RADIUS
+   net.minecraft.world.entity.LightningBolt.DETECTION_RADIUS
