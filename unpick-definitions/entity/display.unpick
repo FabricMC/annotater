@@ -1,0 +1,55 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.entity.Display setBrightnessOverride (Lnet/minecraft/util/Brightness;)V
+   @scope method net.minecraft.world.entity.Display getBrightnessOverride ()Lnet/minecraft/util/Brightness;
+   net.minecraft.world.entity.Display.NO_BRIGHTNESS_OVERRIDE
+group int glow_color_override
+   net.minecraft.world.entity.Display.NO_GLOW_COLOR_OVERRIDE
+target_method net.minecraft.world.entity.Display getGlowColorOverride ()I
+   return glow_color_override
+target_method net.minecraft.world.entity.Display setGlowColorOverride (I)V
+   param 0 glow_color_override
+group int
+   @scope method net.minecraft.world.entity.Display readAdditionalSaveData (Lnet/minecraft/world/level/storage/ValueInput;)V
+group String
+   @scope class net.minecraft.world.entity.Display
+   net.minecraft.world.entity.Display.TAG_POS_ROT_INTERPOLATION_DURATION
+   net.minecraft.world.entity.Display.TAG_TRANSFORMATION_INTERPOLATION_DURATION
+   net.minecraft.world.entity.Display.TAG_TRANSFORMATION_START_INTERPOLATION
+   net.minecraft.world.entity.Display.TAG_TRANSFORMATION
+   net.minecraft.world.entity.Display.TAG_BILLBOARD
+   net.minecraft.world.entity.Display.TAG_BRIGHTNESS
+   net.minecraft.world.entity.Display.TAG_VIEW_RANGE
+   net.minecraft.world.entity.Display.TAG_SHADOW_RADIUS
+   net.minecraft.world.entity.Display.TAG_SHADOW_STRENGTH
+   net.minecraft.world.entity.Display.TAG_WIDTH
+   net.minecraft.world.entity.Display.TAG_HEIGHT
+   net.minecraft.world.entity.Display.TAG_GLOW_COLOR_OVERRIDE
+
+group String
+   @scope class net.minecraft.world.entity.Display$BlockDisplay
+   net.minecraft.world.entity.Display$BlockDisplay.TAG_BLOCK_STATE
+
+group String
+   @scope class net.minecraft.world.entity.Display$ItemDisplay
+   net.minecraft.world.entity.Display$ItemDisplay.TAG_ITEM
+   net.minecraft.world.entity.Display$ItemDisplay.TAG_ITEM_DISPLAY
+
+group String
+   @scope class net.minecraft.world.entity.Display$TextDisplay
+   net.minecraft.world.entity.Display$TextDisplay.TAG_TEXT
+   net.minecraft.world.entity.Display$TextDisplay.TAG_LINE_WIDTH
+   net.minecraft.world.entity.Display$TextDisplay.TAG_TEXT_OPACITY
+   net.minecraft.world.entity.Display$TextDisplay.TAG_BACKGROUND_COLOR
+   net.minecraft.world.entity.Display$TextDisplay.TAG_SHADOW
+   net.minecraft.world.entity.Display$TextDisplay.TAG_SEE_THROUGH
+   net.minecraft.world.entity.Display$TextDisplay.TAG_USE_DEFAULT_BACKGROUND
+   net.minecraft.world.entity.Display$TextDisplay.TAG_ALIGNMENT
+
+group int
+   @scope method net.minecraft.world.entity.Display$TextDisplay defineSynchedData (Lnet/minecraft/network/syncher/SynchedEntityData$Builder;)V
+   @scope method net.minecraft.world.entity.Display$TextDisplay readAdditionalSaveData (Lnet/minecraft/world/level/storage/ValueInput;)V
+   net.minecraft.world.entity.Display$TextDisplay.INITIAL_TEXT_OPACITY
+   net.minecraft.world.entity.Display$TextDisplay.INITIAL_BACKGROUND
+   net.minecraft.world.entity.Display$TextDisplay.INITIAL_LINE_WIDTH

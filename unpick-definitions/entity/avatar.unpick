@@ -1,0 +1,5 @@
+unpick v4
+
+group float
+   @scope class net.minecraft.world.entity.Avatar
+   net.minecraft.world.entity.Avatar.DEFAULT_EYE_HEIGHT

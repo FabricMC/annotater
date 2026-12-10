@@ -1,0 +1,8 @@
+unpick v4
+
+group String
+   @scope class net.minecraft.world.entity.Interaction
+   net.minecraft.world.entity.Interaction.TAG_WIDTH
+   net.minecraft.world.entity.Interaction.TAG_HEIGHT
+   net.minecraft.world.entity.Interaction.TAG_ATTACK
+   net.minecraft.world.entity.Interaction.TAG_RESPONSE
