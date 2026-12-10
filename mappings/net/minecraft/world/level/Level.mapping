@@ -158,7 +158,7 @@ CLASS net/minecraft/world/level/Level
 	METHOD sendPacketToServer (Lnet/minecraft/network/protocol/Packet;)V
 		COMMENT Sends a packet to the server.
 		COMMENT
-		COMMENT @throws UnsupportedOperationException if called on the server
+		COMMENT @throws java.lang.UnsupportedOperationException if called on the server
 	CLASS ExplosionInteraction
 		COMMENT Controls how an explosion interacts with the level.
 		FIELD BLOCK Lnet/minecraft/world/level/Level$ExplosionInteraction;
