@@ -5,4 +5,5 @@ group String
    net.minecraft.world.entity.Interaction.TAG_WIDTH
    net.minecraft.world.entity.Interaction.TAG_HEIGHT
    net.minecraft.world.entity.Interaction.TAG_ATTACK
+   net.minecraft.world.entity.Interaction.TAG_INTERACTION
    net.minecraft.world.entity.Interaction.TAG_RESPONSE
