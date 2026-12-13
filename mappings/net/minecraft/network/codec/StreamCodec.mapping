@@ -16,6 +16,10 @@ CLASS net/minecraft/network/codec/StreamCodec
 	COMMENT @param <V> the value to be encoded/decoded
 	METHOD apply (Lnet/minecraft/network/codec/StreamCodec$CodecOperation;)Lnet/minecraft/network/codec/StreamCodec;
 		COMMENT Creates a new stream codec by applying the given `operation` to this stream codec.
+	METHOD cast ()Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT {@return the same codec, casted to work with buffers of type `S`}
+		COMMENT
+		COMMENT For example, [net.minecraft.core.BlockPos#STREAM_CODEC] is defines as `StreamCodec<ByteBuf, BlockPos>` to use this codec where [net.minecraft.network.FriendlyByteBuf] is expected, you can use this method for easy casting.
 	METHOD dispatch (Ljava/util/function/Function;Ljava/util/function/Function;)Lnet/minecraft/network/codec/StreamCodec;
 		COMMENT Creates a stream codec that dispatches to one of the subcodecs based on the `type`.
 		COMMENT
@@ -38,10 +42,16 @@ CLASS net/minecraft/network/codec/StreamCodec
 		COMMENT
 		COMMENT @apiNote
 		COMMENT This method is for `encoder` is an instance method. If `encoder` is a static method or a lambda, use [#of(net.minecraft.network.codec.StreamEncoder, net.minecraft.network.codec.StreamDecoder)] instead.
+	METHOD recursive (Ljava/util/function/UnaryOperator;)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Creates a stream codec that references itself during its creation.
+		COMMENT
+		COMMENT For example, [net.minecraft.world.effect.MobEffectInstance]s have a hidden effect, which is itself a `MobEffectInstance`. This method can be used to create codecs for such patterns.
+		COMMENT
+		COMMENT @param factory the factory to create the codec, typically a lambda whose parameter represents the codec under construction
 	METHOD unit (Ljava/lang/Object;)Lnet/minecraft/network/codec/StreamCodec;
 		COMMENT Creates a stream codec that always decodes to `instance`.
 		COMMENT
-		COMMENT The resulting codec will throw [java.lang.IllegalStateException] when attempting to encode a value that does not equal (as if by [java.lang.Object#equals]) `instance`.
+		COMMENT The resulting codec will throw an [java.lang.IllegalStateException] when attempting to encode a value that does not equal (as if by [java.lang.Object#equals]) `instance`.
 		COMMENT
 		COMMENT @implNote
 		COMMENT A unit codec encodes to nothing and always decodes to `instance`.
