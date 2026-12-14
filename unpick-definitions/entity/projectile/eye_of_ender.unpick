@@ -1,0 +1,10 @@
+unpick v4
+
+group double
+   @scope method net.minecraft.world.entity.projectile.EyeOfEnder shouldRenderAtSqrDistance (D)Z
+   net.minecraft.world.entity.projectile.EyeOfEnder.MIN_CAMERA_DISTANCE_SQUARED
+
+group double
+   @scope method net.minecraft.world.entity.projectile.EyeOfEnder signalTo (Lnet/minecraft/world/phys/Vec3;)V
+   net.minecraft.world.entity.projectile.EyeOfEnder.TOO_FAR_DISTANCE
+   net.minecraft.world.entity.projectile.EyeOfEnder.TOO_FAR_SIGNAL_HEIGHT

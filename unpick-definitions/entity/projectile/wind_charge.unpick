@@ -1,0 +1,13 @@
+unpick v4
+
+group double
+   @scope method net.minecraft.world.entity.projectile.hurtingprojectile.windcharge.AbstractWindCharge onHitBlock (Lnet/minecraft/world/phys/BlockHitResult;)V
+   net.minecraft.world.entity.projectile.hurtingprojectile.windcharge.AbstractWindCharge.JUMP_SCALE
+
+group float
+   @scope class net.minecraft.world.entity.projectile.hurtingprojectile.windcharge.BreezeWindCharge
+   net.minecraft.world.entity.projectile.hurtingprojectile.windcharge.BreezeWindCharge.RADIUS
+
+group float
+   @scope class net.minecraft.world.entity.projectile.hurtingprojectile.windcharge.WindCharge
+   net.minecraft.world.entity.projectile.hurtingprojectile.windcharge.WindCharge.RADIUS

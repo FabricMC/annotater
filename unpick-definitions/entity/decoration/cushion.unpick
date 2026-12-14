@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.entity.decoration.Cushion
+   net.minecraft.world.entity.decoration.Cushion.LIGHTNING_DROP_INVULNERABLE_TICKS

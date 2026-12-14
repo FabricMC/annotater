@@ -1,0 +1,30 @@
+unpick v4
+
+group float
+   @scope method net.minecraft.world.entity.vehicle.minecart.AbstractMinecart applyNaturalSlowdown (Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;
+   net.minecraft.world.entity.vehicle.minecart.AbstractMinecart.WATER_SLOWDOWN_FACTOR
+
+group int
+   @scope method net.minecraft.world.entity.vehicle.minecart.MinecartCommandBlock activateMinecart (Lnet/minecraft/server/level/ServerLevel;IIIZ)V
+   net.minecraft.world.entity.vehicle.minecart.MinecartCommandBlock.ACTIVATION_DELAY
+
+group int
+   @scope method net.minecraft.world.entity.vehicle.minecart.MinecartFurnace addFuel (Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/item/ItemStack;)Z
+   net.minecraft.world.entity.vehicle.minecart.MinecartFurnace.FUEL_TICKS_PER_ITEM
+   net.minecraft.world.entity.vehicle.minecart.MinecartFurnace.MAX_FUEL_TICKS
+group int
+   @strict
+   @scope method net.minecraft.world.entity.vehicle.minecart.MinecartFurnace <init> (Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)V
+   @scope method net.minecraft.world.entity.vehicle.minecart.MinecartFurnace readAdditionalSaveData (Lnet/minecraft/world/level/storage/ValueInput;)V
+   net.minecraft.world.entity.vehicle.minecart.MinecartFurnace.DEFAULT_FUEL
+
+group String
+   @scope class net.minecraft.world.entity.vehicle.minecart.MinecartTNT
+   net.minecraft.world.entity.vehicle.minecart.MinecartTNT.TAG_EXPLOSION_POWER
+   net.minecraft.world.entity.vehicle.minecart.MinecartTNT.TAG_EXPLOSION_SPEED_FACTOR
+group float
+   @scope method net.minecraft.world.entity.vehicle.minecart.MinecartTNT <init> (Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)V
+   @scope method net.minecraft.world.entity.vehicle.minecart.MinecartTNT readAdditionalSaveData (Lnet/minecraft/world/level/storage/ValueInput;)V
+   @scope method net.minecraft.world.entity.vehicle.minecart.MinecartTNT addAdditionalSaveData (Lnet/minecraft/world/level/storage/ValueOutput;)V
+   net.minecraft.world.entity.vehicle.minecart.MinecartTNT.DEFAULT_EXPLOSION_POWER_BASE
+   net.minecraft.world.entity.vehicle.minecart.MinecartTNT.DEFAULT_EXPLOSION_SPEED_FACTOR

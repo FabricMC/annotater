@@ -1,0 +1,5 @@
+unpick v4
+
+group double
+   @scope class net.minecraft.world.entity.decoration.LeashFenceKnotEntity
+   net.minecraft.world.entity.decoration.LeashFenceKnotEntity.OFFSET_Y

@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.entity.projectile.hurtingprojectile.LargeFireball
+   net.minecraft.world.entity.projectile.hurtingprojectile.LargeFireball.DEFAULT_EXPLOSION_POWER

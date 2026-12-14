@@ -1,0 +1,5 @@
+unpick v4
+
+group float
+   @scope class net.minecraft.world.entity.decoration.painting.Painting
+   net.minecraft.world.entity.decoration.painting.Painting.DEPTH

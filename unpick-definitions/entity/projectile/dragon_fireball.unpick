@@ -1,0 +1,5 @@
+unpick v4
+
+group float
+   @scope class net.minecraft.world.entity.projectile.hurtingprojectile.DragonFireball
+   net.minecraft.world.entity.projectile.hurtingprojectile.DragonFireball.SPLASH_RANGE
