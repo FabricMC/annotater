@@ -5,7 +5,7 @@ CLASS net/minecraft/network/codec/ByteBufCodecs
 		COMMENT
 		COMMENT The resulting codec throws when attempting to read or write an array bigger than `maxSize` elements.
 		COMMENT
-		COMMENT @param maxSize the maximum array size this codec is expected to handle
+		COMMENT @param maxSize the maximum array size the resulting codec is expected to handle
 		COMMENT
 		COMMENT @see #BYTE_ARRAY
 		COMMENT @see net.minecraft.network.FriendlyByteBuf#readByteArray()
@@ -152,6 +152,14 @@ CLASS net/minecraft/network/codec/ByteBufCodecs
 		COMMENT [Direct holder sets][net.minecraft.core.HolderSet.Direct] are encoded by first encoding `size + 1` as a VarInt and then encoding each holder with [#holderRegistry]. [Named holder sets][net.minecraft.core.HolderSet.Named] are encoded by first encoding a `0` byte and then encoding the set's ID.
 	METHOD idMapper (Ljava/util/function/IntFunction;Ljava/util/function/ToIntFunction;)Lnet/minecraft/network/codec/StreamCodec;
 		COMMENT Creates a stream codec that encodes elements by first mapping them to an ID and then encoding that.
+	METHOD lenientJson (I)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Creates a stream codec for a [com.google.gson.JsonElement].
+		COMMENT
+		COMMENT The resulting codec will throw when attempting to read or write JSON if its string form is longer than `maxStringLength` characters.
+		COMMENT
+		COMMENT JSON is parsed using the [net.minecraft.util.LenientJsonParser].
+		COMMENT
+		COMMENT @param maxStringLength The maximum length (in characters) of the string form of the JSON the resulting codec is expected to handle
 	METHOD list ()Lnet/minecraft/network/codec/StreamCodec$CodecOperation;
 		COMMENT Wraps a stream codec for some type into a stream codec for a [java.util.List] of that type.
 		COMMENT
@@ -200,7 +208,7 @@ CLASS net/minecraft/network/codec/ByteBufCodecs
 		COMMENT @implNote
 		COMMENT The absence of a tag is represented by an [net.minecraft.nbt.EndTag] in the encoded data.
 		COMMENT
-		COMMENT @param accounter a supplier than returns an [net.minecraft.nbt.NbtAccounter] for checking size constraints.
+		COMMENT @param accounter a supplier that returns an [net.minecraft.nbt.NbtAccounter] for checking size constraints
 	METHOD registry (Lnet/minecraft/resources/ResourceKey;)Lnet/minecraft/network/codec/StreamCodec;
 		COMMENT Creates a stream codec for a registry object.
 		COMMENT
@@ -221,7 +229,7 @@ CLASS net/minecraft/network/codec/ByteBufCodecs
 		COMMENT
 		COMMENT The resulting codec throws when attempting to read or write a string larger than `maxStringLength` elements.
 		COMMENT
-		COMMENT @param maxStringLength the maximum string size (in characters) this codec is expected to handle
+		COMMENT @param maxStringLength the maximum string size (in characters) the resulting codec is expected to handle
 		COMMENT
 		COMMENT @see #STRING_UTF8
 		COMMENT @see net.minecraft.network.Utf8String#read(io.netty.buffer.ByteBuf, int)
@@ -229,4 +237,9 @@ CLASS net/minecraft/network/codec/ByteBufCodecs
 	METHOD tagCodec (Ljava/util/function/Supplier;)Lnet/minecraft/network/codec/StreamCodec;
 		COMMENT Creates a stream codec for an NBT tag.
 		COMMENT
-		COMMENT @param accounter a supplier that returns an [net.minecraft.nbt.NbtAccounter] for checking size constraints.
+		COMMENT @param accounter a supplier that returns an [net.minecraft.nbt.NbtAccounter] for checking size constraints
+		COMMENT
+		COMMENT @see #TAG
+		COMMENT @see #TRUSTED_TAG
+		COMMENT @see net.minecraft.network.FriendlyByteBuf#readNbt()
+		COMMENT @see net.minecraft.network.FriendlyByteBuf#writeNbt(net.minecraft.nbt.Tag)
