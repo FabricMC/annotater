@@ -1,0 +1,46 @@
+unpick v4
+
+# SECOND_LEVEL_BIN_LOG2
+group int
+   @scope method com.mojang.blaze3d.vertex.TlsfAllocator getLevelIndex (J)Lcom/mojang/blaze3d/vertex/TlsfAllocator$IndexPair;
+   @scope method com.mojang.blaze3d.vertex.TlsfAllocator mappingSearch (J)Lcom/mojang/blaze3d/vertex/TlsfAllocator$IndexPair;
+   com.mojang.blaze3d.vertex.TlsfAllocator.SECOND_LEVEL_BIN_LOG2
+
+# SECOND_LEVEL_BIN_COUNT
+group int
+   @scope method com.mojang.blaze3d.vertex.TlsfAllocator getBlockFromFreeList (II)Lcom/mojang/blaze3d/vertex/TlsfAllocator$Block;
+   @scope method com.mojang.blaze3d.vertex.TlsfAllocator setBlockFreeList (IILcom/mojang/blaze3d/vertex/TlsfAllocator$Block;)V
+   @scope method com.mojang.blaze3d.vertex.TlsfAllocator printAllocatorStatistics (Ljava/lang/String;)V
+   com.mojang.blaze3d.vertex.TlsfAllocator.SECOND_LEVEL_BIN_COUNT
+
+# FIRST_LEVEL_INDEX_SHIFT
+group int
+   @scope method com.mojang.blaze3d.vertex.TlsfAllocator getLevelIndex (J)Lcom/mojang/blaze3d/vertex/TlsfAllocator$IndexPair;
+   com.mojang.blaze3d.vertex.TlsfAllocator.FIRST_LEVEL_INDEX_SHIFT
+
+# FIRST_LEVEL_BIN_COUNT
+group int
+   @scope method com.mojang.blaze3d.vertex.TlsfAllocator printAllocatorStatistics (Ljava/lang/String;)V
+   com.mojang.blaze3d.vertex.TlsfAllocator.FIRST_LEVEL_BIN_COUNT
+
+# SMALL_BLOCK_SIZE
+group int
+   @scope class com.mojang.blaze3d.vertex.TlsfAllocator
+   com.mojang.blaze3d.vertex.TlsfAllocator.SMALL_BLOCK_SIZE
+
+# MAX_ALLOCATION_SIZE
+group long
+   @scope class com.mojang.blaze3d.vertex.TlsfAllocator
+   com.mojang.blaze3d.vertex.TlsfAllocator.MAX_ALLOCATION_SIZE
+
+# ALIGN_SIZE
+group int
+   @scope method com.mojang.blaze3d.vertex.TlsfAllocator <init> (Lcom/mojang/blaze3d/vertex/TlsfAllocator$Heap;)V
+   @scope method com.mojang.blaze3d.vertex.TlsfAllocator getLevelIndex (J)Lcom/mojang/blaze3d/vertex/TlsfAllocator$IndexPair;
+   com.mojang.blaze3d.vertex.TlsfAllocator.ALIGN_SIZE
+
+# TlsfAllocator$Block.BLOCK_HEADER_FREE_BIT
+group int
+   @scope class com.mojang.blaze3d.vertex.TlsfAllocator$Block
+   com.mojang.blaze3d.vertex.TlsfAllocator$Block.BLOCK_HEADER_FREE_BIT
+   ~com.mojang.blaze3d.vertex.TlsfAllocator$Block.BLOCK_HEADER_FREE_BIT
