@@ -1,0 +1,7 @@
+unpick v4
+
+group int
+   @scope class com.mojang.realmsclient.util.RealmsUtil
+   com.mojang.realmsclient.util.RealmsUtil.MINUTES
+   com.mojang.realmsclient.util.RealmsUtil.HOURS
+   com.mojang.realmsclient.util.RealmsUtil.DAYS
