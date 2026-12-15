@@ -1,0 +1,14 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.server.dedicated.DedicatedServer convertOldUsers ()Z
+   net.minecraft.server.dedicated.DedicatedServer.CONVERSION_RETRIES
+group int
+   @scope method net.minecraft.server.dedicated.DedicatedServer waitForRetry ()V
+   net.minecraft.server.dedicated.DedicatedServer.CONVERSION_RETRY_DELAY_MS
+
+group String
+   @scope class net.minecraft.server.dedicated.DedicatedServerProperties
+   net.minecraft.server.dedicated.DedicatedServerProperties.MANAGEMENT_SERVER_TLS_ENABLED_KEY
+   net.minecraft.server.dedicated.DedicatedServerProperties.MANAGEMENT_SERVER_TLS_KEYSTORE_KEY
+   net.minecraft.server.dedicated.DedicatedServerProperties.MANAGEMENT_SERVER_TLS_KEYSTORE_PASSWORD_KEY
