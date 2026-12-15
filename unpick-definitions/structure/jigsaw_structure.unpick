@@ -12,7 +12,3 @@ group int jigsaw_structure_depth_min
 group int jigsaw_structure_depth_max
    @scope class net.minecraft.world.level.levelgen.structure.structures.JigsawStructure
    net.minecraft.world.level.levelgen.structure.structures.JigsawStructure.MAX_DEPTH
-
-target_method com.mojang.serialization.Codec intRange (II)Lcom/mojang/serialization/Codec;
-   param 0 jigsaw_structure_depth_min
-   param 1 jigsaw_structure_depth_max
