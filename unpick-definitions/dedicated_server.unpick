@@ -7,6 +7,11 @@ group int
    @scope method net.minecraft.server.dedicated.DedicatedServer waitForRetry ()V
    net.minecraft.server.dedicated.DedicatedServer.CONVERSION_RETRY_DELAY_MS
 
+group int
+   @scope class net.minecraft.server.dedicated.DedicatedServerProperties
+   net.minecraft.server.MinecraftServer.ABSOLUTE_MAX_WORLD_SIZE
+   net.minecraft.SharedConstants.MAX_CHAINED_NEIGHBOR_UPDATES
+   
 group String
    @scope class net.minecraft.server.dedicated.DedicatedServerProperties
    net.minecraft.server.dedicated.DedicatedServerProperties.MANAGEMENT_SERVER_TLS_ENABLED_KEY
