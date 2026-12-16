@@ -36,3 +36,7 @@ target_method io.netty.channel.ChannelPipeline replace (Ljava/lang/String;Ljava/
    param 1 handler_name
 target_method io.netty.channel.ChannelPipeline replace (Ljava/lang/Class;Ljava/lang/String;Lio/netty/channel/ChannelHandler;)Lio/netty/channel/ChannelHandler;
    param 1 handler_name
+target_method net.minecraft.network.Connection outboundHandlerName (Z)Ljava/lang/String;
+   return handler_name
+target_method net.minecraft.network.Connection inboundHandlerName (Z)Ljava/lang/String;
+   return handler_name
