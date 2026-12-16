@@ -17,6 +17,9 @@
   "license": "CC0-1.0",
   "author": "The Fabric Annotater Team and contributors",
   "type": "module",
+  "scripts": {
+    "test": "node --test test/markdownlint.test.mjs"
+  },
   "devDependencies": {
     "@actions/core": "3.0.1",
     "@types/node": "22.20.7",

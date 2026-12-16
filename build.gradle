@@ -51,6 +51,16 @@ tasks.withType(AbstractArchiveTask).configureEach {
 	reproducibleFileOrder = true
 }
 
+tasks.register('testMarkdownlint', Exec) {
+	group = 'annotater'
+	description = 'Runs the tests for the markdownlint configuration.'
+	commandLine 'node', '--test', 'test/markdownlint.test.mjs'
+}
+
+tasks.named('check') {
+	dependsOn 'testMarkdownlint'
+}
+
 publishing {
 	publications {
 		register("maven", MavenPublication) {

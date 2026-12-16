@@ -1,5 +1,5 @@
 import * as github from "@actions/core";
-import type { Configuration, MicromarkToken, Rule } from "markdownlint";
+import type { Configuration, LintError, MicromarkToken, Rule } from "markdownlint";
 import * as markdownlint from "markdownlint/promise";
 import * as process from "node:process";
 import * as consumers from "node:stream/consumers";
@@ -24,6 +24,23 @@ const config: Configuration = {
 const REFERENCE = /^(?:(?![0-9])[\w$]+(?:[.](?![0-9])[\w$]+)*)?(?:#(?![0-9])[\w$]+(?:\(.*\))?)?$/;
 const QUALIFIED_NAME = /^(?:[a-z_][\w$]*\.)+[A-Z_$][\w$]*(?:\.[A-Z_$][\w$]*)*$/;
 const TAG_WITH_REFERENCE = /^\s*@(?:see|throws)\s+([^\s(]+(?:\([^)]*\))?)/;
+const TYPE_PARAM_TAG = /^(\s*@param\s*)(<[A-Za-z_$][\w$]*>)/;
+
+// Javadocs document type parameters with a tag like `@param <T>`, where `<T>` is not HTML.
+// The inline HTML rule only needs to be suppressed for that one tag, not for the whole line.
+const isTypeParamTag = (comment: string, error: LintError): boolean => {
+  if (!error.ruleNames.includes("MD033") || !error.errorRange) {
+    return false;
+  }
+
+  const line = comment.split(/\r\n?|\n/)[error.lineNumber - 1] ?? "";
+  const match = TYPE_PARAM_TAG.exec(line);
+  const [startColumn, length] = error.errorRange;
+
+  return match !== null
+    && startColumn === match[1]!.length + 1
+    && length === match[2]!.length;
+};
 
 const findTokens = (tokens: MicromarkToken[], ...types: string[]): MicromarkToken[] =>
   tokens.flatMap((t) => [
@@ -96,16 +113,18 @@ const customRules: Rule[] = [
   },
 ];
 
+const comments = (await consumers.json(process.stdin)) as Record<string, string>;
 const results = await markdownlint.lint({
-  strings: (await consumers.json(process.stdin)) as Record<string, string>,
+  strings: comments,
   frontMatter: null,
   config,
   customRules,
 });
 
 let errorCount = 0;
-for (const [name, errors] of Object.entries(results)) {
+for (const [name, allErrors] of Object.entries(results)) {
   const file = `mappings/${name.split(".")[0]!.split("$")[0]!}.mapping`;
+  const errors = allErrors.filter((e) => !isTypeParamTag(comments[name] ?? "", e));
 
   for (const e of errors) {
     const title = e.ruleNames.join("/");
