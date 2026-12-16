@@ -1,0 +1,26 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.item.component.OminousBottleAmplifier
+   net.minecraft.world.item.component.OminousBottleAmplifier.EFFECT_DURATION
+
+group int amplifierScoped
+   @scope class net.minecraft.world.item.component.OminousBottleAmplifier
+   net.minecraft.world.item.component.OminousBottleAmplifier.MIN_AMPLIFIER
+   net.minecraft.world.item.component.OminousBottleAmplifier.MAX_AMPLIFIER
+
+group int amplifier
+   net.minecraft.world.item.component.OminousBottleAmplifier.MIN_AMPLIFIER
+   net.minecraft.world.item.component.OminousBottleAmplifier.MAX_AMPLIFIER
+
+target_method net.minecraft.util.ExtraCodecs intRange (II)Lcom/mojang/serialization/Codec;
+   param 0 amplifierScoped
+   param 1 amplifierScoped
+
+target_method net.minecraft.world.item.component.OminousBottleAmplifier <init> (I)V
+   param 0 amplifier
+
+target_method net.minecraft.world.item.component.OminousBottleAmplifier value ()I
+   return amplifier
+
+target_field net.minecraft.world.item.component.OminousBottleAmplifier value I amplifier

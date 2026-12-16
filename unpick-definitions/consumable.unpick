@@ -1,0 +1,28 @@
+unpick v4
+
+group float
+   @scope class net.minecraft.world.item.component.Consumable
+   @scope class net.minecraft.world.item.component.Consumable$Builder
+   net.minecraft.world.item.component.Consumable.DEFAULT_CONSUME_SECONDS
+   net.minecraft.world.item.component.Consumable.CONSUME_EFFECTS_START_FRACTION
+
+group int
+   @scope class net.minecraft.world.item.component.Consumable
+   @scope class net.minecraft.world.item.component.Consumable$Builder
+   net.minecraft.world.item.component.Consumable.CONSUME_EFFECTS_INTERVAL
+
+group float consumeSeconds
+   net.minecraft.world.item.component.Consumable.DEFAULT_CONSUME_SECONDS
+   net.minecraft.world.item.component.Consumable.DEFAULT_CONSUME_SECONDS / 2
+   net.minecraft.world.item.component.Consumable.DEFAULT_CONSUME_SECONDS * 1.25f
+
+target_method net.minecraft.world.item.component.Consumable$Builder consumeSeconds (F)Lnet/minecraft/world/item/component/Consumable$Builder;
+   param 0 consumeSeconds
+
+target_method net.minecraft.world.item.component.Consumable <init> (FLnet/minecraft/world/item/ItemUseAnimation;Lnet/minecraft/core/Holder;ZLjava/util/List;)V
+   param 0 consumeSeconds
+
+target_method net.minecraft.world.item.component.Consumable consumeSeconds ()F
+   return consumeSeconds
+
+target_field net.minecraft.world.item.component.Consumable consumeSeconds F consumeSeconds

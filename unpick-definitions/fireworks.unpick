@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.item.component.Fireworks
+   net.minecraft.world.item.component.Fireworks.MAX_EXPLOSIONS

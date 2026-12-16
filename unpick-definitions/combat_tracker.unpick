@@ -1,0 +1,6 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.damagesource.CombatTracker
+   net.minecraft.world.damagesource.CombatTracker.RESET_DAMAGE_STATUS_TIME
+   net.minecraft.world.damagesource.CombatTracker.RESET_COMBAT_STATUS_TIME

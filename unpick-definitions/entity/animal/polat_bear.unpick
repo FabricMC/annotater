@@ -1,0 +1,7 @@
+unpick v4
+
+group float
+   @scope method net.minecraft.world.entity.animal.polarbear.PolarBear tick ()V
+   @scope method net.minecraft.world.entity.animal.polarbear.PolarBear getDefaultDimensions (Lnet/minecraft/world/entity/Pose;)Lnet/minecraft/world/entity/EntityDimensions;
+   @scope method net.minecraft.world.entity.animal.polarbear.PolarBear getStandingAnimationScale (F)F
+   net.minecraft.world.entity.animal.polarbear.PolarBear.STAND_ANIMATION_TICKS

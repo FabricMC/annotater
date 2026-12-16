@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.entity.projectile.ShulkerBullet selectNextMoveDirection (Lnet/minecraft/core/Direction$Axis;Lnet/minecraft/world/entity/Entity;)V
+   net.minecraft.world.entity.projectile.ShulkerBullet.SPEED

@@ -1,0 +1,10 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.effect.MobEffectInstance isInfiniteDuration ()Z
+   net.minecraft.world.effect.MobEffectInstance.INFINITE_DURATION
+
+group int
+   @scope method net.minecraft.world.effect.MobEffectInstance <init> (Lnet/minecraft/core/Holder;IIZZZLnet/minecraft/world/effect/MobEffectInstance;)V
+   net.minecraft.world.effect.MobEffectInstance.MAX_AMPLIFIER
+   net.minecraft.world.effect.MobEffectInstance.MIN_AMPLIFIER

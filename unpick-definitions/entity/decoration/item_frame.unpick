@@ -1,0 +1,10 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.entity.decoration.ItemFrame
+   net.minecraft.world.entity.decoration.ItemFrame.NUM_ROTATIONS
+
+# WIDTH and HEIGHT are the same value so no way to differentiate them
+group float
+   @scope class net.minecraft.world.entity.decoration.ItemFrame
+   net.minecraft.world.entity.decoration.ItemFrame.DEPTH

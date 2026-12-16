@@ -1,0 +1,5 @@
+unpick v4
+
+group float
+   @scope class net.minecraft.world.entity.monster.Phantom
+   net.minecraft.world.entity.monster.Phantom.FLAP_DEGREES_PER_TICK

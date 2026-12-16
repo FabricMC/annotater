@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.entity.monster.zombie.ZombifiedPiglin alertOthers ()V
+   net.minecraft.world.entity.monster.zombie.ZombifiedPiglin.ALERT_RANGE_Y

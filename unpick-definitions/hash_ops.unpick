@@ -1,0 +1,33 @@
+unpick v4
+
+group int hash_ops_tags
+   @scope class net.minecraft.util.HashOps
+   @scope class net.minecraft.util.HashOps$ListHashBuilder
+   net.minecraft.util.HashOps.*
+
+target_method com.google.common.hash.Hasher putByte (B)Lcom/google/common/hash/Hasher;
+   param 0 hash_ops_tags
+
+group int
+   @scope method net.minecraft.util.HashOps createByte (B)Lcom/google/common/hash/HashCode;
+   java.lang.Byte.BYTES + java.lang.Byte.BYTES
+
+group int
+   @scope method net.minecraft.util.HashOps createShort (S)Lcom/google/common/hash/HashCode;
+   java.lang.Byte.BYTES + java.lang.Short.BYTES
+
+group int
+   @scope method net.minecraft.util.HashOps createInt (I)Lcom/google/common/hash/HashCode;
+   java.lang.Byte.BYTES + java.lang.Integer.BYTES
+
+group int
+   @scope method net.minecraft.util.HashOps createLong (J)Lcom/google/common/hash/HashCode;
+   java.lang.Byte.BYTES + java.lang.Long.BYTES
+
+group int
+   @scope method net.minecraft.util.HashOps createFloat (F)Lcom/google/common/hash/HashCode;
+   java.lang.Byte.BYTES + java.lang.Float.BYTES
+
+group int
+   @scope method net.minecraft.util.HashOps createDouble (D)Lcom/google/common/hash/HashCode;
+   java.lang.Byte.BYTES + java.lang.Double.BYTES

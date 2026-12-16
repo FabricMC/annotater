@@ -1,0 +1,10 @@
+unpick v4
+
+group int cursor_3d_type
+   net.minecraft.core.Cursor3D.TYPE_INSIDE
+   net.minecraft.core.Cursor3D.TYPE_FACE
+   net.minecraft.core.Cursor3D.TYPE_EDGE
+   net.minecraft.core.Cursor3D.TYPE_CORNER
+
+target_method net.minecraft.core.Cursor3D getNextType ()I
+   return cursor_3d_type

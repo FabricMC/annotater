@@ -1,0 +1,8 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.entity.monster.Enderman
+   net.minecraft.world.entity.monster.Enderman.MAX_TELEPORT_RADIUS
+   net.minecraft.world.entity.monster.Enderman.MAX_TELEPORT_DIAMETER
+   net.minecraft.world.entity.monster.Enderman.DELAY_BETWEEN_CREEPY_STARE_SOUND
+   net.minecraft.world.entity.monster.Enderman.MIN_DEAGGRESSION_TIME

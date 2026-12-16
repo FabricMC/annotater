@@ -1,0 +1,50 @@
+unpick v4
+
+group String
+   @scope method com.mojang.blaze3d.vertex.BufferBuilder <clinit> ()V
+   com.mojang.blaze3d.vertex.DefaultVertexFormat.POSITION_SEMANTIC_NAME
+   com.mojang.blaze3d.vertex.DefaultVertexFormat.COLOR_SEMANTIC_NAME
+   com.mojang.blaze3d.vertex.DefaultVertexFormat.UV0_SEMANTIC_NAME
+   com.mojang.blaze3d.vertex.DefaultVertexFormat.UV1_SEMANTIC_NAME
+   com.mojang.blaze3d.vertex.DefaultVertexFormat.UV2_SEMANTIC_NAME
+   com.mojang.blaze3d.vertex.DefaultVertexFormat.UV3_SEMANTIC_NAME
+   com.mojang.blaze3d.vertex.DefaultVertexFormat.NORMAL_SEMANTIC_NAME
+   com.mojang.blaze3d.vertex.DefaultVertexFormat.LINE_WIDTH_SEMANTIC_NAME
+   com.mojang.blaze3d.vertex.DefaultVertexFormat.CHUNK_POSITION_SEMANTIC_NAME
+   com.mojang.blaze3d.vertex.DefaultVertexFormat.CHUNK_VISIBILITY_SEMANTIC_NAME
+
+group String vertex_format_names
+   com.mojang.blaze3d.vertex.DefaultVertexFormat.POSITION_SEMANTIC_NAME
+   com.mojang.blaze3d.vertex.DefaultVertexFormat.COLOR_SEMANTIC_NAME
+   com.mojang.blaze3d.vertex.DefaultVertexFormat.UV0_SEMANTIC_NAME
+   com.mojang.blaze3d.vertex.DefaultVertexFormat.UV1_SEMANTIC_NAME
+   com.mojang.blaze3d.vertex.DefaultVertexFormat.UV2_SEMANTIC_NAME
+   com.mojang.blaze3d.vertex.DefaultVertexFormat.UV3_SEMANTIC_NAME
+   com.mojang.blaze3d.vertex.DefaultVertexFormat.NORMAL_SEMANTIC_NAME
+   com.mojang.blaze3d.vertex.DefaultVertexFormat.LINE_WIDTH_SEMANTIC_NAME
+   com.mojang.blaze3d.vertex.DefaultVertexFormat.CHUNK_POSITION_SEMANTIC_NAME
+   com.mojang.blaze3d.vertex.DefaultVertexFormat.CHUNK_VISIBILITY_SEMANTIC_NAME
+
+# VertexFormat
+target_method com.mojang.renderpearl.api.vertex.VertexFormat contains (Ljava/lang/String;)Z
+   param 0 vertex_format_names
+target_method com.mojang.renderpearl.api.vertex.VertexFormat getElement (Ljava/lang/String;)Lcom/mojang/renderpearl/api/vertex/VertexFormatElement;
+   param 0 vertex_format_names
+
+# VertexFormat$Builder
+target_method com.mojang.renderpearl.api.vertex.VertexFormat$Builder createAttribute (Ljava/lang/String;ILcom/mojang/renderpearl/api/GpuFormat;)V
+   param 0 vertex_format_names
+target_method com.mojang.renderpearl.api.vertex.VertexFormat$Builder validateUniqueName (Ljava/lang/String;)V
+   param 0 vertex_format_names
+target_method com.mojang.renderpearl.api.vertex.VertexFormat$Builder addAttribute (Ljava/lang/String;Lcom/mojang/renderpearl/api/GpuFormat;)Lcom/mojang/renderpearl/api/vertex/VertexFormat$Builder;
+   param 0 vertex_format_names
+target_method com.mojang.renderpearl.api.vertex.VertexFormat$Builder addAttribute (Ljava/lang/String;ILcom/mojang/renderpearl/api/GpuFormat;)Lcom/mojang/renderpearl/api/vertex/VertexFormat$Builder;
+   param 0 vertex_format_names
+target_method com.mojang.renderpearl.api.vertex.VertexFormat$Builder addAttribute (Ljava/lang/String;Lcom/mojang/renderpearl/api/GpuFormat;I)Lcom/mojang/renderpearl/api/vertex/VertexFormat$Builder;
+   param 0 vertex_format_names
+target_method com.mojang.renderpearl.api.vertex.VertexFormat$Builder addAttribute (Ljava/lang/String;IILcom/mojang/renderpearl/api/GpuFormat;I)Lcom/mojang/renderpearl/api/vertex/VertexFormat$Builder;
+   param 0 vertex_format_names
+
+# VertexFormatElement
+target_method com.mojang.renderpearl.api.vertex.VertexFormatElement <init> (Ljava/lang/String;ILcom/mojang/renderpearl/api/GpuFormat;)V
+   param 0 vertex_format_names

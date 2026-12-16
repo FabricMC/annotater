@@ -1,0 +1,22 @@
+unpick v4
+
+group int useDuration
+   net.minecraft.world.item.Item.APPROXIMATELY_INFINITE_USE_DURATION
+
+group int useDuration
+   @scope class net.minecraft.world.item.BrushItem
+   net.minecraft.world.item.BrushItem.USE_DURATION
+
+group int useDuration
+   @scope class net.minecraft.world.item.BundleItem
+   net.minecraft.world.item.BundleItem.TICKS_MAX_THROW_DURATION
+
+group int useDuration
+   @scope class net.minecraft.world.item.SpyglassItem
+   net.minecraft.world.item.SpyglassItem.USE_DURATION
+
+target_method net.minecraft.world.item.Item getUseDuration (Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/entity/LivingEntity;)I
+   return useDuration
+
+target_method net.minecraft.world.item.ItemStack getUseDuration (Lnet/minecraft/world/entity/LivingEntity;)I
+   return useDuration

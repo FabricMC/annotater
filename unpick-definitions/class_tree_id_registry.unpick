@@ -1,0 +1,11 @@
+unpick v4
+
+group int class_tree_id
+   net.minecraft.util.ClassTreeIdRegistry.NO_ID_VALUE
+
+target_method net.minecraft.util.ClassTreeIdRegistry getLastIdFor (Ljava/lang/Class;)I
+   return class_tree_id
+
+group int
+   @scope class net.minecraft.util.ClassTreeIdRegistry
+   net.minecraft.util.ClassTreeIdRegistry.NO_ID_VALUE

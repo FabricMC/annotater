@@ -1,0 +1,6 @@
+unpick v4
+
+group String
+   net.minecraft.util.CommonLinks.INTENTIONAL_GAME_DESIGN_BUG_ID
+   "https://bugs.mojang.com/browse/" + net.minecraft.util.CommonLinks.INTENTIONAL_GAME_DESIGN_BUG_ID
+

@@ -1,0 +1,11 @@
+unpick v4
+
+group String
+   @scope class net.minecraft.world.entity.decoration.Mannequin
+   net.minecraft.world.entity.decoration.Mannequin.PROFILE_FIELD
+   net.minecraft.world.entity.decoration.Mannequin.HIDDEN_LAYERS_FIELD
+   net.minecraft.world.entity.decoration.Mannequin.MAIN_HAND_FIELD
+   net.minecraft.world.entity.decoration.Mannequin.POSE_FIELD
+   net.minecraft.world.entity.decoration.Mannequin.IMMOVABLE_FIELD
+   net.minecraft.world.entity.decoration.Mannequin.DESCRIPTION_FIELD
+   net.minecraft.world.entity.decoration.Mannequin.HIDE_DESCRIPTION_FIELD

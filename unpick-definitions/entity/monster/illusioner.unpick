@@ -1,0 +1,11 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.entity.monster.illager.Illusioner <init> (Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)V
+   net.minecraft.world.entity.monster.illager.Illusioner.NUM_ILLUSIONS
+group int
+   @scope method net.minecraft.world.entity.monster.illager.Illusioner aiStep ()V
+   net.minecraft.world.entity.monster.illager.Illusioner.ILLUSION_TRANSITION_TICKS
+group int
+   @scope method net.minecraft.world.entity.monster.illager.Illusioner getIllusionOffsets (F)[Lnet/minecraft/world/phys/Vec3;
+   net.minecraft.world.entity.monster.illager.Illusioner.ILLUSION_SPREAD

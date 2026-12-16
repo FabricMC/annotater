@@ -1,0 +1,9 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.entity.animal.dolphin.Dolphin
+   net.minecraft.world.entity.animal.dolphin.Dolphin.TOTAL_AIR_SUPPLY
+   net.minecraft.world.entity.animal.dolphin.Dolphin.TOTAL_MOISTNESS_LEVEL
+group float
+   @scope class net.minecraft.world.entity.animal.dolphin.Dolphin
+   net.minecraft.world.entity.animal.dolphin.Dolphin.BABY_SCALE
