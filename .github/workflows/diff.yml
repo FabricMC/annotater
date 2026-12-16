@@ -1,0 +1,126 @@
+name: Generate diff
+on:
+  pull_request_target:
+    types:
+      - labeled
+
+permissions: {}
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number }}
+
+jobs:
+  diff: ## RUNS UNTRUSTED CODE, DO NOT USE ANY SECRETS
+    name: Generate diff
+    runs-on: ubuntu-latest
+    if: github.event.label.name == 'needs diff'
+    steps:
+      - name: Setup Java
+        uses: actions/setup-java@v6
+        with:
+          java-version: '25'
+          distribution: 'microsoft'
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          allow-unsafe-pr-checkout: true
+      - name: Fetch base
+        run: git fetch origin ${{ github.event.pull_request.base.sha  }}
+      - name: Setup Gradle
+        uses: gradle/actions/wrapper-validation@v6
+      - name: Decompile with new unpicks
+        run: ./gradlew decompileVineflower --output=output-b
+      - name: Checkout old unpicks
+        run: git checkout ${{ github.event.pull_request.base.sha  }}
+      - name: Decompile with old unpicks
+        run: ./gradlew decompileVineflower --output=output-a
+      - name: Generate diff
+        run: mkdir changes && git diff --no-index output-a output-b > changes/changes.diff || true
+      - name: Upload diff
+        uses: actions/upload-artifact@v7
+        with:
+          name: changes
+          path: changes/
+          if-no-files-found: error
+
+  submit: # RUNS WITH PULL REQUESTS PERMISSIONS, DO NOT RUN UNTRUSTED CODE
+    name: Submit diff
+    needs: diff
+    permissions:
+      pull-requests: write
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download diff
+        uses: actions/download-artifact@v8
+        with:
+          path: changes/
+          name: changes
+      - name: Find old diff comment
+        run: |
+          QUERY='[.[] | select(.user.id == 41898282 and (.body | contains("<!-- GENERATED DIFF -->"))) | .id][0]' 
+          COMMENT="$(gh api "repos/$GITHUB_REPOSITORY/issues/$ISSUE/comments" --jq "$QUERY")"
+          echo "comment=$COMMENT" >> "$GITHUB_OUTPUT"
+        env:
+          ISSUE: ${{ github.event.pull_request.number }}
+          GH_TOKEN: ${{ github.token }}
+        id: get-comment
+      - name: Upload gist
+        run: |
+          GIST="$(gh gist create -f "unpick-changes-$HASH.diff" -d "Unpick diff for $PR_WEB commit $HASH" changes/changes.diff)/raw/changes.diff"
+          RAW_GIST="$(echo "$GIST" | sed 's/^https:\/\/gist.github.com/https:\/\/gist.githubusercontent.com/')"
+          echo "gist=$GIST" >> "$GITHUB_OUTPUT"
+          echo "raw-gist=$RAW_GIST" >> "$GITHUB_OUTPUT"
+        id: upload-gist
+        env:
+          GH_TOKEN: ${{ secrets.GIST_TOKEN }}
+          HASH: ${{ github.event.pull_request.head.sha }}
+          PR_WEB: ${{ github.event.pull_request.html_url }}
+      - name: Generate comment body
+        run: |
+          FANCY_DIFF="$(jq -rn --arg gist "$RAW_GIST" '"https://diffs.dev/?patch_url=" + ($gist | @uri)')"
+          SIZE="$(wc -c changes/changes.diff | cut -d' ' -f1)"
+          if [ "$SIZE" -lt 40960 ]
+          then
+            DIFF_SECTION="$(
+              echo '<details>' &&
+              echo '<summary>Applied unpick diff</summary>' &&
+              echo &&
+              echo '```diff' &&
+              cat changes/changes.diff &&
+              echo &&
+              echo '```' &&
+              echo &&
+              echo '</details>'
+            )"
+          else
+            DIFF_SECTION="$(echo "Diff too large, inline diff unavailable")"
+          fi
+          CONTENT="$(
+            echo "$DIFF_SECTION" &&
+            echo
+            echo "Available [as a gist]($GIST), and [as a fancy diff]($FANCY_DIFF)"
+          )"
+          PREAMBLE='<!-- GENERATED DIFF -->'
+          printf '%s\n%s' "$PREAMBLE" "$CONTENT" > body.txt
+        id: generate-body
+        env:
+          GIST: ${{ steps.upload-gist.outputs.gist }}
+          RAW_GIST: ${{ steps.upload-gist.outputs.raw-gist }}
+      - name: Update old diff comment
+        if: steps.get-comment.outputs.comment != null
+        run: gh api "repos/$GITHUB_REPOSITORY/issues/comments/$COMMENT" -X PATCH -F body=@body.txt
+        env:
+          COMMENT: ${{ steps.get-comment.outputs.comment }}
+          GH_TOKEN: ${{ github.token }}
+      - name: Submit new diff comment
+        if: steps.get-comment.outputs.comment == null
+        run: gh issue comment -R "$GITHUB_REPOSITORY" "$ISSUE" -F body.txt
+        env:
+          ISSUE: ${{ github.event.pull_request.number }}
+          GH_TOKEN: ${{ github.token }}
+      - name: Remove label
+        run: gh issue edit -R "$GITHUB_REPOSITORY" "$ISSUE" --remove-label 'needs diff'
+        env:
+          ISSUE: ${{ github.event.pull_request.number }}
+          GH_TOKEN: ${{ github.token }}
