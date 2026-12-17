@@ -1,0 +1,6 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.gui.screens.inventory.AbstractContainerScreen
+   net.minecraft.client.gui.screens.inventory.AbstractContainerScreen.DEFAULT_IMAGE_WIDTH
+   net.minecraft.client.gui.screens.inventory.AbstractContainerScreen.DEFAULT_IMAGE_HEIGHT

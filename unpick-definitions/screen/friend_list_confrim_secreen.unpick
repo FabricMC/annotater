@@ -1,0 +1,8 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.gui.screens.friends.FriendsListConfirmScreen
+   net.minecraft.client.gui.screens.friends.FriendsListConfirmScreen.PANEL_PADDING
+   net.minecraft.client.gui.screens.friends.FriendsListConfirmScreen.BG_BORDER_WIDTH
+   net.minecraft.client.gui.screens.friends.FriendsListConfirmScreen.BG_BORDER_WIDTH * 2
+   

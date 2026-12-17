@@ -1,0 +1,11 @@
+unpick v4
+
+group float
+   @scope class net.minecraft.client.gui.screens.inventory.SignEditScreen
+   net.minecraft.client.gui.screens.inventory.SignEditScreen.MAGIC_BACKGROUND_SCALE
+   net.minecraft.client.gui.screens.inventory.SignEditScreen.MAGIC_TEXT_SCALE
+group int
+   @scope class net.minecraft.client.gui.screens.inventory.SignEditScreen
+   net.minecraft.client.gui.screens.inventory.SignEditScreen.TEXTURE_WIDTH
+   net.minecraft.client.gui.screens.inventory.SignEditScreen.TEXTURE_HEIGHT
+   net.minecraft.client.gui.screens.inventory.SignEditScreen.TEXTURE_HEIGHT - net.minecraft.client.gui.screens.inventory.SignEditScreen.POST_HEIGHT

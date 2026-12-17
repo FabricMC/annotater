@@ -1,0 +1,29 @@
+unpick v4
+
+
+group int
+   @scope method net.minecraft.client.gui.screens.inventory.LoomScreen totalRowCount ()I
+   net.minecraft.client.gui.screens.inventory.LoomScreen.PATTERN_COLUMNS
+group int
+   @scope method net.minecraft.client.gui.screens.inventory.LoomScreen mouseDragged (Lnet/minecraft/client/input/MouseButtonEvent;DD)Z
+   @scope method net.minecraft.client.gui.screens.inventory.LoomScreen mouseScrolled (DDDD)Z
+   net.minecraft.client.gui.screens.inventory.LoomScreen.PATTERN_ROWS
+group int
+   @scope method net.minecraft.client.gui.screens.inventory.LoomScreen containerChanged ()V
+   net.minecraft.world.level.block.entity.BannerBlockEntity.MAX_PATTERNS
+group int
+   @scope class net.minecraft.client.gui.screens.inventory.LoomScreen
+   net.minecraft.client.gui.screens.inventory.LoomScreen.SCROLLER_WIDTH
+   net.minecraft.client.gui.screens.inventory.LoomScreen.SCROLLER_HEIGHT
+   net.minecraft.client.gui.screens.inventory.LoomScreen.PATTERN_IMAGE_SIZE
+   net.minecraft.client.gui.screens.inventory.LoomScreen.SCROLLER_FULL_HEIGHT
+   net.minecraft.client.gui.screens.inventory.LoomScreen.PATTERNS_X
+   net.minecraft.client.gui.screens.inventory.LoomScreen.PATTERNS_Y
+group float
+   @scope class net.minecraft.client.gui.screens.inventory.LoomScreen
+   net.minecraft.client.gui.screens.inventory.LoomScreen.BANNER_PATTERN_TEXTURE_SIZE
+   net.minecraft.client.gui.screens.inventory.LoomScreen.BANNER_PATTERN_WIDTH
+   net.minecraft.client.gui.screens.inventory.LoomScreen.BANNER_PATTERN_HEIGHT
+group int scroller_full_height
+   net.minecraft.client.gui.screens.inventory.LoomScreen.PATTERN_IMAGE_SIZE * net.minecraft.client.gui.screens.inventory.LoomScreen.PATTERN_ROWS
+target_field net.minecraft.client.gui.screens.inventory.LoomScreen SCROLLER_FULL_HEIGHT I scroller_full_height

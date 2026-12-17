@@ -1,0 +1,12 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.gui.screens.inventory.BookEditScreen
+   net.minecraft.client.gui.screens.inventory.BookEditScreen.TEXT_WIDTH
+   net.minecraft.client.gui.screens.inventory.BookEditScreen.TEXT_HEIGHT
+   net.minecraft.client.gui.screens.inventory.BookEditScreen.MENU_BUTTON_SIZE
+   net.minecraft.client.gui.screens.inventory.BookEditScreen.PAGE_BUTTON_Y
+   net.minecraft.client.gui.screens.inventory.BookEditScreen.PAGE_BACK_BUTTON_X
+   net.minecraft.client.gui.screens.inventory.BookEditScreen.PAGE_FORWARD_BUTTON_X
+   net.minecraft.client.gui.screens.inventory.BookEditScreen.PAGE_INDICATOR_TEXT_Y_OFFSET
+   net.minecraft.client.gui.screens.inventory.BookEditScreen.PAGE_INDICATOR_X_OFFSET

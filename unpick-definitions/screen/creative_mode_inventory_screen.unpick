@@ -1,0 +1,11 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.gui.screens.inventory.CreativeModeInventoryScreen
+   @scope class net.minecraft.client.gui.screens.inventory.CreativeModeInventoryScreen$ItemPickerMenu
+   net.minecraft.client.gui.screens.inventory.CreativeModeInventoryScreen.NUM_ROWS * net.minecraft.client.gui.screens.inventory.CreativeModeInventoryScreen.NUM_COLS
+
+group int
+   @scope class net.minecraft.client.gui.screens.inventory.CreativeModeInventoryScreen$ItemPickerMenu
+   net.minecraft.client.gui.screens.inventory.CreativeModeInventoryScreen.NUM_ROWS
+   net.minecraft.client.gui.screens.inventory.CreativeModeInventoryScreen.NUM_COLS

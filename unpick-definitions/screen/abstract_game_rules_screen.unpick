@@ -1,0 +1,6 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.gui.screens.worldselection.AbstractGameRulesScreen
+   net.minecraft.client.gui.screens.worldselection.AbstractGameRulesScreen.SEARCH_BOX_HEIGHT
+   net.minecraft.client.gui.layouts.HeaderAndFooterLayout.DEFAULT_HEADER_AND_FOOTER_HEIGHT

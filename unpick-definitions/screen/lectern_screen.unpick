@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.gui.screens.inventory.LecternScreen
+   net.minecraft.client.gui.screens.inventory.LecternScreen.MENU_BUTTON_SIZE
