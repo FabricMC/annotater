@@ -1,0 +1,21 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.client.gui.screens.worldselection.CreateWorldScreen lambda$init$2 (Lnet/minecraft/client/gui/components/AbstractWidget;)V
+   net.minecraft.client.gui.screens.worldselection.CreateWorldScreen.GROUP_BOTTOM
+group int
+   @scope class net.minecraft.client.gui.screens.worldselection.CreateWorldScreen$GameTab
+   @scope class net.minecraft.client.gui.screens.worldselection.CreateWorldScreen$MoreTab
+   net.minecraft.client.gui.screens.worldselection.CreateWorldScreen.TAB_COLUMN_WIDTH
+group String
+   @scope class net.minecraft.client.gui.screens.worldselection.CreateWorldScreen
+   net.minecraft.client.gui.screens.worldselection.CreateWorldScreen.TEMP_WORLD_PREFIX
+group int
+   @scope method net.minecraft.client.gui.screens.worldselection.CreateWorldScreen$WorldTab <init> (Lnet/minecraft/client/gui/screens/worldselection/CreateWorldScreen;)V
+   net.minecraft.client.gui.screens.worldselection.CreateWorldScreen.HORIZONTAL_BUTTON_SPACING
+group int
+   @scope class net.minecraft.client.gui.screens.worldselection.CreateWorldScreen
+   @scope class net.minecraft.client.gui.screens.worldselection.CreateWorldScreen$GameTab
+   @scope class net.minecraft.client.gui.screens.worldselection.CreateWorldScreen$MoreTab
+   @scope class net.minecraft.client.gui.screens.worldselection.CreateWorldScreen$WorldTab
+   net.minecraft.client.gui.screens.worldselection.CreateWorldScreen.VERTICAL_BUTTON_SPACING
