@@ -1,0 +1,21 @@
+unpick v4
+
+# DEFAULT_MAX_CAPACITY
+group long
+   @scope method com.mojang.blaze3d.vertex.ByteBufferBuilder <init> (I)V
+   com.mojang.blaze3d.vertex.ByteBufferBuilder.DEFAULT_MAX_CAPACITY
+
+# BUFFER_FREED_GENERATION
+group int
+   @scope method com.mojang.blaze3d.vertex.ByteBufferBuilder close ()V
+   com.mojang.blaze3d.vertex.ByteBufferBuilder.BUFFER_FREED_GENERATION
+
+# MAX_GROWTH_SIZE
+group int
+   @scope method com.mojang.blaze3d.vertex.ByteBufferBuilder ensureCapacity (J)V
+   com.mojang.blaze3d.vertex.ByteBufferBuilder.MAX_GROWTH_SIZE
+
+# Integer.MAX_VALUE
+group int
+   @scope method com.mojang.blaze3d.vertex.ByteBufferBuilder resize (J)V
+   java.lang.Integer.MAX_VALUE
