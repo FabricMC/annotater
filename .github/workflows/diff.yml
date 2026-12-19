@@ -20,21 +20,32 @@ jobs:
         with:
           java-version: '25'
           distribution: 'microsoft'
-      - name: Checkout repository
+      - name: Checkout build system
+        uses: actions/checkout@v7
+      - name: Checkout old unpicks
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          allow-unsafe-pr-checkout: true
+          path: base
+      - name: Checkout new unpicks
         uses: actions/checkout@v7
         with:
           ref: ${{ github.event.pull_request.head.sha }}
           allow-unsafe-pr-checkout: true
+          path: head
       - name: Fetch base
         run: git fetch origin ${{ github.event.pull_request.base.sha  }}
       - name: Setup Gradle
         uses: gradle/actions/wrapper-validation@v6
+      - name: Copy new unpicks
+        run: mv -fT head/unpick-definitions unpick-definitions
       - name: Decompile with new unpicks
-        run: ./gradlew decompileVineflower --output=output-b
-      - name: Checkout old unpicks
-        run: git checkout ${{ github.event.pull_request.base.sha  }}
-      - name: Decompile with old unpicks
         run: ./gradlew decompileVineflower --output=output-a
+      - name: Copy old unpicks
+        run: mv -fT base/unpick-definitions unpick-definitions
+      - name: Decompile with old unpicks
+        run: ./gradlew decompileVineflower --output=output-b
       - name: Generate diff
         run: mkdir changes && git diff --no-index output-a output-b > changes/changes.diff || true
       - name: Upload diff
