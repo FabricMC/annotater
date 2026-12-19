@@ -1,0 +1,6 @@
+unpick v4
+
+group String
+   @scope class net.minecraft.nbt.SnbtOperations$3
+   net.minecraft.nbt.SnbtOperations.BUILTIN_TRUE
+   net.minecraft.nbt.SnbtOperations.BUILTIN_FALSE
