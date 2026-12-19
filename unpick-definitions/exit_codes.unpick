@@ -2,6 +2,9 @@ unpick v4
 
 group int exit_code
    net.minecraft.ExitCodes.*
+   net.minecraft.server.dedicated.ServerWatchdog.SHUTDOWN_STATUS
 
 target_method java.lang.System exit (I)V
+   param 0 exit_code
+target_method java.lang.Runtime halt (I)V
    param 0 exit_code
