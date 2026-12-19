@@ -39,11 +39,11 @@ jobs:
       - name: Setup Gradle
         uses: gradle/actions/wrapper-validation@v6
       - name: Copy new unpicks
-        run: mv -fT head/unpick-definitions unpick-definitions
+        run: rm -rf unpick-definitions && cp -r head/unpick-definitions unpick-definitions
       - name: Decompile with new unpicks
         run: ./gradlew decompileVineflower --output=output-a
       - name: Copy old unpicks
-        run: mv -fT base/unpick-definitions unpick-definitions
+        run: rm -rf unpick-definitions && cp -r base/unpick-definitions unpick-definitions
       - name: Decompile with old unpicks
         run: ./gradlew decompileVineflower --output=output-b
       - name: Generate diff
