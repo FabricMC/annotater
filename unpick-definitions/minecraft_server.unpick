@@ -1,0 +1,33 @@
+unpick v4
+
+group String
+   @scope method net.minecraft.server.MinecraftServer getServerModName ()Ljava/lang/String;
+   @scope method net.minecraft.server.MinecraftServer getModdedStatus ()Lnet/minecraft/util/ModCheck;
+   net.minecraft.server.MinecraftServer.VANILLA_BRAND
+group float
+   @scope method net.minecraft.server.MinecraftServer tickServer (Ljava/util/function/BooleanSupplier;)V
+   net.minecraft.server.MinecraftServer.AVERAGE_TICK_TIME_SMOOTHING
+group int
+   @scope method net.minecraft.server.MinecraftServer tickServer (Ljava/util/function/BooleanSupplier;)V
+   net.minecraft.server.MinecraftServer.TICK_STATS_SPAN
+   net.minecraft.SharedConstants.TICKS_PER_SECOND
+group int
+   @scope method net.minecraft.server.MinecraftServer buildPlayerStatus ()Lnet/minecraft/network/protocol/status/ServerStatus$Players;
+   net.minecraft.server.MinecraftServer.MAX_STATUS_PLAYER_SAMPLE
+group int
+   @scope method net.minecraft.server.MinecraftServer setInitialSpawn (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/level/storage/ServerLevelData;ZZLnet/minecraft/server/level/progress/LevelLoadListener;)V
+   net.minecraft.server.MinecraftServer.SPAWN_POSITION_SEARCH_RADIUS
+   -net.minecraft.server.MinecraftServer.SPAWN_POSITION_SEARCH_RADIUS
+group int
+   @scope method net.minecraft.server.MinecraftServer <init> (Ljava/lang/Thread;Lnet/minecraft/world/level/storage/LevelStorageSource$LevelStorageAccess;Lnet/minecraft/server/packs/repository/PackRepository;Lnet/minecraft/server/WorldStem;Ljava/util/Optional;Ljava/net/Proxy;Lcom/mojang/datafixers/DataFixer;Lnet/minecraft/server/Services;Lnet/minecraft/server/level/progress/LevelLoadListener;ZLnet/minecraft/server/notifications/NotificationManager;)V
+   net.minecraft.server.MinecraftServer.SERVER_ACTIVITY_MONITOR_SECONDS_BETWEEN_NOTIFICATIONS
+   net.minecraft.server.MinecraftServer.AUTOSAVE_INTERVAL
+group int
+   @scope method net.minecraft.server.MinecraftServer computeNextAutosaveInterval ()I
+   net.minecraft.server.MinecraftServer.MIMINUM_AUTOSAVE_TICKS
+group int
+   @scope method net.minecraft.server.MinecraftServer shouldRun (Lnet/minecraft/server/TickTask;)Z
+   net.minecraft.server.MinecraftServer.MAX_TICK_LATENCY
+group int
+   @scope method net.minecraft.server.MinecraftServer getAbsoluteMaxWorldSize ()I
+   net.minecraft.server.MinecraftServer.ABSOLUTE_MAX_WORLD_SIZE
