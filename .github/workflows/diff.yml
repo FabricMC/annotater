@@ -78,10 +78,14 @@ jobs:
         id: get-comment
       - name: Upload gist
         run: |
-          GIST="$(gh gist create -f "unpick-changes-$HASH.diff" -d "Unpick diff for $PR_WEB commit $HASH" changes/changes.diff)/raw/changes.diff"
-          RAW_GIST="$(echo "$GIST" | sed 's/^https:\/\/gist.github.com/https:\/\/gist.githubusercontent.com/')"
-          echo "gist=$GIST" >> "$GITHUB_OUTPUT"
-          echo "raw-gist=$RAW_GIST" >> "$GITHUB_OUTPUT"
+          SIZE="$(wc -c changes/changes.diff | cut -d' ' -f1)"
+          if ! [ "$SIZE" -eq 0 ]
+          then
+            GIST="$(gh gist create -f "unpick-changes-$HASH.diff" -d "Unpick diff for $PR_WEB commit $HASH" changes/changes.diff)/raw/changes.diff"
+            RAW_GIST="$(echo "$GIST" | sed 's/^https:\/\/gist.github.com/https:\/\/gist.githubusercontent.com/')"
+            echo "gist=$GIST" >> "$GITHUB_OUTPUT"
+            echo "raw-gist=$RAW_GIST" >> "$GITHUB_OUTPUT"
+          fi
         id: upload-gist
         env:
           GH_TOKEN: ${{ secrets.GIST_TOKEN }}
@@ -89,29 +93,35 @@ jobs:
           PR_WEB: ${{ github.event.pull_request.html_url }}
       - name: Generate comment body
         run: |
-          FANCY_DIFF="$(jq -rn --arg gist "$RAW_GIST" '"https://diffs.dev/?patch_url=" + ($gist | @uri)')"
           SIZE="$(wc -c changes/changes.diff | cut -d' ' -f1)"
-          if [ "$SIZE" -lt 40960 ]
+          if [ "$SIZE" -eq 0 ]
           then
-            DIFF_SECTION="$(
-              echo '<details>' &&
-              echo '<summary>Applied unpick diff</summary>' &&
-              echo &&
-              echo '```diff' &&
-              cat changes/changes.diff &&
-              echo &&
-              echo '```' &&
-              echo &&
-              echo '</details>'
-            )"
+            CONTENT="$(echo "Empty diff generated, no changes detected.")"
           else
-            DIFF_SECTION="$(echo "Diff too large, inline diff unavailable")"
+            FANCY_DIFF="$(jq -rn --arg gist "$RAW_GIST" '"https://diffs.dev/?patch_url=" + ($gist | @uri)')"
+            if [ "$SIZE" -lt 40960 ]
+            then
+              DIFF_SECTION="$(
+                echo '<details>' &&
+                echo '<summary>Applied unpick diff</summary>' &&
+                echo &&
+                echo '```diff' &&
+                cat changes/changes.diff &&
+                echo &&
+                echo '```' &&
+                echo &&
+                echo '</details>'
+              )"
+            else
+              DIFF_SECTION="$(echo "Diff too large, inline diff unavailable")"
+            fi
+            CONTENT="$(
+              echo "$DIFF_SECTION" &&
+              echo
+              echo "Available [as a gist]($GIST), and [as a fancy diff]($FANCY_DIFF)"
+            )"
           fi
-          CONTENT="$(
-            echo "$DIFF_SECTION" &&
-            echo
-            echo "Available [as a gist]($GIST), and [as a fancy diff]($FANCY_DIFF)"
-          )"
+          
           PREAMBLE='<!-- GENERATED DIFF -->'
           printf '%s\n%s' "$PREAMBLE" "$CONTENT" > body.txt
         id: generate-body
