@@ -83,8 +83,8 @@ jobs:
           SIZE="$(wc -c changes/changes.diff | cut -d' ' -f1)"
           if ! [ "$SIZE" -eq 0 ]
           then
-            GIST="$(gh gist create -f "unpick-changes-$HASH.diff" -d "Unpick diff for $PR_WEB commit $HASH" changes/changes.diff)/raw/changes.diff"
-            RAW_GIST="$(echo "$GIST" | sed 's/^https:\/\/gist.github.com/https:\/\/gist.githubusercontent.com/')"
+            GIST="$(gh gist create -f "unpick-changes-$HASH.diff" -d "Unpick diff for $PR_WEB commit $HASH" changes/changes.diff)"
+            RAW_GIST="$(echo "$GIST/raw/changes.diff" | sed 's/^https:\/\/gist.github.com/https:\/\/gist.githubusercontent.com/')"
             echo "gist=$GIST" >> "$GITHUB_OUTPUT"
             echo "raw-gist=$RAW_GIST" >> "$GITHUB_OUTPUT"
           fi
