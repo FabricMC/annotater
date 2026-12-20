@@ -49,7 +49,7 @@ jobs:
       - name: Decompile with old unpicks
         run: ./gradlew decompileVineflower --output=output-b
       - name: Generate diff
-        run: mkdir changes && git diff --no-index output-a output-b > changes/changes.diff || true
+        run: mkdir changes && git diff --no-index output-b output-a > changes/changes.diff || true
       - name: Upload diff
         uses: actions/upload-artifact@v7
         with:
