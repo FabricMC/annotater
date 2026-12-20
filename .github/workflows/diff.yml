@@ -10,7 +10,7 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.event.pull_request.number }}
 
 jobs:
-  diff: ## RUNS UNTRUSTED CODE, DO NOT USE ANY SECRETS
+  diff: ## HANDLES UNTRUSTED DATA, DO NOT USE ANY SECRETS
     name: Generate diff
     runs-on: ubuntu-latest
     if: github.event.label.name == 'needs diff'
