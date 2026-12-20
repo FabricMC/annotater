@@ -1,0 +1,6 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.level.levelgen.structure.structures.IglooPieces$IglooPiece postProcess (Lnet/minecraft/world/level/WorldGenLevel;Lnet/minecraft/world/level/StructureManager;Lnet/minecraft/world/level/chunk/ChunkGenerator;Lnet/minecraft/util/RandomSource;Lnet/minecraft/world/level/levelgen/structure/BoundingBox;Lnet/minecraft/world/level/ChunkPos;Lnet/minecraft/core/BlockPos;)V
+   @scope method net.minecraft.world.level.levelgen.structure.structures.IglooStructure generatePieces (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/world/level/levelgen/structure/Structure$GenerationContext;)V
+   net.minecraft.world.level.levelgen.structure.structures.IglooPieces.GENERATION_HEIGHT
