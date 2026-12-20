@@ -43,13 +43,13 @@ jobs:
       - name: Copy new unpicks
         run: rm -rf unpick-definitions && cp -r head/unpick-definitions unpick-definitions
       - name: Decompile with new unpicks
-        run: ./gradlew decompileVineflower --output=output-a
+        run: ./gradlew decompileVineflower --output=b
       - name: Copy old unpicks
         run: rm -rf unpick-definitions && cp -r base/unpick-definitions unpick-definitions
       - name: Decompile with old unpicks
-        run: ./gradlew decompileVineflower --output=output-b
+        run: ./gradlew decompileVineflower --output=a
       - name: Generate diff
-        run: mkdir changes && git diff --no-index output-b output-a > changes/changes.diff || true
+        run: mkdir changes && git diff --no-prefix --no-index a b > changes/changes.diff || true
       - name: Upload diff
         uses: actions/upload-artifact@v7
         with:
