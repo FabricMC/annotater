@@ -5,7 +5,7 @@ group int
    net.minecraft.world.item.component.OminousBottleAmplifier.EFFECT_DURATION
 
 group int
-   @scope class net.minecraft.world.item.component.OminousBottleAmplifier
+   @scope method net.minecraft.world.item.component.OminousBottleAmplifier <clinit> ()V
    net.minecraft.world.item.component.OminousBottleAmplifier.MIN_AMPLIFIER
    net.minecraft.world.item.component.OminousBottleAmplifier.MAX_AMPLIFIER
 
