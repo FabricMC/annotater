@@ -1,0 +1,12 @@
+unpick v4
+
+group int test_position_range
+   net.minecraft.server.MinecraftServer.ABSOLUTE_MAX_WORLD_SIZE / 2
+
+target_field net.minecraft.gametest.framework.GameTestServer TEST_POSITION_RANGE I test_position_range
+
+group int
+   @scope class net.minecraft.gametest.framework.GameTestServer
+   net.minecraft.gametest.framework.GameTestServer.PROGRESS_REPORT_INTERVAL
+   net.minecraft.gametest.framework.GameTestServer.TEST_POSITION_RANGE
+   -net.minecraft.gametest.framework.GameTestServer.TEST_POSITION_RANGE
