@@ -3,3 +3,8 @@ unpick v4
 group long
    @scope class net.minecraft.server.dedicated.ServerWatchdog
    net.minecraft.server.dedicated.ServerWatchdog.MAX_SHUTDOWN_TIME
+
+group int
+   @scope class net.minecraft.server.dedicated.ServerWatchdog
+   @scope class net.minecraft.server.dedicated.ServerWatchdog$1
+   net.minecraft.server.dedicated.ServerWatchdog.SHUTDOWN_STATUS
