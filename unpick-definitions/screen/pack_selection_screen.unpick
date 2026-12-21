@@ -1,0 +1,11 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.gui.screens.packs.PackSelectionScreen
+   net.minecraft.client.gui.screens.packs.PackSelectionScreen.LIST_WIDTH
+   net.minecraft.client.gui.screens.packs.PackSelectionScreen.HEADER_ELEMENT_SPACING
+   net.minecraft.client.gui.screens.packs.PackSelectionScreen.RELOAD_COOLDOWN
+
+group int
+   @scope method net.minecraft.client.gui.screens.packs.PackSelectionScreen init ()V
+   net.minecraft.client.gui.screens.packs.PackSelectionScreen.SEARCH_BOX_HEIGHT

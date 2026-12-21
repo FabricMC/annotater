@@ -1,0 +1,11 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.gui.screens.options.LanguageSelectScreen
+   @scope class net.minecraft.client.gui.screens.options.LanguageSelectScreen$LanguageSelectionList
+   net.minecraft.client.gui.screens.options.LanguageSelectScreen.FOOTER_HEIGHT
+   net.minecraft.client.gui.screens.options.LanguageSelectScreen.SEARCH_BOX_HEIGHT
+
+group int
+   @scope method net.minecraft.client.gui.screens.options.LanguageSelectScreen$LanguageSelectionList$Entry extractContent (Lnet/minecraft/client/gui/GuiGraphicsExtractor;IIZF)V
+   net.minecraft.client.gui.Font.lineHeight:instance

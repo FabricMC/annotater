@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.client.gui.screens.packs.TransferableSelectionList$HeaderEntry extractContent (Lnet/minecraft/client/gui/GuiGraphicsExtractor;IIZF)V
+   net.minecraft.client.gui.Font.lineHeight:instance

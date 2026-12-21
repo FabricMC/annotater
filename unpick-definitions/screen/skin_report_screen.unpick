@@ -1,0 +1,7 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.gui.screens.reporting.SkinReportScreen
+   net.minecraft.client.gui.screens.reporting.SkinReportScreen.SKIN_WIDTH
+   net.minecraft.client.gui.screens.reporting.SkinReportScreen.FORM_WIDTH
+   net.minecraft.client.gui.Font.lineHeight:instance

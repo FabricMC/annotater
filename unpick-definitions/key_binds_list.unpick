@@ -1,0 +1,10 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.gui.screens.options.controls.KeyBindsList
+   net.minecraft.client.gui.screens.options.controls.KeyBindsList.ITEM_HEIGHT
+
+group int
+   @scope class net.minecraft.client.gui.screens.options.controls.KeyBindsList$KeyEntry
+   net.minecraft.client.gui.screens.options.controls.KeyBindsList$KeyEntry.PADDING
+   net.minecraft.client.gui.Font.lineHeight:instance

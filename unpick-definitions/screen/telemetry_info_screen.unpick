@@ -1,0 +1,10 @@
+unpick v4
+
+group int   
+   @scope class net.minecraft.client.gui.screens.telemetry.TelemetryEventWidget$ContentBuilder
+   net.minecraft.client.gui.screens.telemetry.TelemetryEventWidget.HEADER_HORIZONTAL_PADDING
+   net.minecraft.client.gui.screens.telemetry.TelemetryEventWidget.HEADER_HORIZONTAL_PADDING * 2
+
+group int
+   @scope class net.minecraft.client.gui.screens.telemetry.TelemetryInfoScreen
+   net.minecraft.client.gui.screens.telemetry.TelemetryInfoScreen.SPACING

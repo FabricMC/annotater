@@ -1,0 +1,6 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.gui.screens.options.UnsupportedGraphicsWarningScreen
+   net.minecraft.client.gui.screens.options.UnsupportedGraphicsWarningScreen.BUTTON_MARGIN
+   net.minecraft.client.gui.Font.lineHeight:instance

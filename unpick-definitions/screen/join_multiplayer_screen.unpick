@@ -1,0 +1,6 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.gui.screens.multiplayer.JoinMultiplayerScreen
+   net.minecraft.client.gui.screens.multiplayer.JoinMultiplayerScreen.TOP_ROW_BUTTON_WIDTH
+   net.minecraft.client.gui.screens.multiplayer.JoinMultiplayerScreen.LOWER_ROW_BUTTON_WIDTH

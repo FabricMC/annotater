@@ -1,0 +1,18 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.gui.screens.inventory.StonecutterScreen
+   net.minecraft.client.gui.screens.inventory.StonecutterScreen.SCROLLER_HEIGHT
+   net.minecraft.client.gui.screens.inventory.StonecutterScreen.RECIPES_COLUMNS
+   net.minecraft.client.gui.screens.inventory.StonecutterScreen.RECIPES_ROWS
+   net.minecraft.client.gui.screens.inventory.StonecutterScreen.RECIPES_IMAGE_SIZE_WIDTH
+   net.minecraft.client.gui.screens.inventory.StonecutterScreen.RECIPES_IMAGE_SIZE_HEIGHT
+   net.minecraft.client.gui.screens.inventory.StonecutterScreen.SCROLLER_FULL_HEIGHT
+   net.minecraft.client.gui.screens.inventory.StonecutterScreen.RECIPES_X
+   net.minecraft.client.gui.screens.inventory.StonecutterScreen.RECIPES_Y
+group int
+   @scope method net.minecraft.client.gui.screens.inventory.StonecutterScreen isScrollBarActive ()Z
+   net.minecraft.client.gui.screens.inventory.StonecutterScreen.RECIPES_ROWS * net.minecraft.client.gui.screens.inventory.StonecutterScreen.RECIPES_COLUMNS
+group int scroller_full_height
+   net.minecraft.client.gui.screens.inventory.StonecutterScreen.RECIPES_IMAGE_SIZE_HEIGHT * net.minecraft.client.gui.screens.inventory.StonecutterScreen.RECIPES_ROWS
+target_field net.minecraft.client.gui.screens.inventory.StonecutterScreen SCROLLER_FULL_HEIGHT I scroller_full_height

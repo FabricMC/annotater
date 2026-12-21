@@ -4,6 +4,7 @@ group int
    @scope class net.minecraft.client.gui.screens.advancements.AdvancementWidget
    net.minecraft.client.gui.screens.advancements.AdvancementWidget.BOX_WIDTH
    net.minecraft.client.gui.screens.advancements.AdvancementWidget.TITLE_X
+   net.minecraft.client.gui.Font.lineHeight:instance
 group int
    @scope method net.minecraft.client.gui.screens.advancements.AdvancementWidget extractRenderState (Lnet/minecraft/client/gui/GuiGraphicsExtractor;II)V
    net.minecraft.client.gui.screens.advancements.AdvancementWidget.ICON_X
