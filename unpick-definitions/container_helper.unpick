@@ -1,0 +1,5 @@
+unpick v4
+
+group String
+    @scope class net.minecraft.world.ContainerHelper
+    target_field net.minecraft.world.ContainerHelper TAG_ITEMS Ljava/lang/String;
