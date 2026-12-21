@@ -1,0 +1,6 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.gametest.framework.StructureGridSpawner
+   net.minecraft.gametest.framework.StructureGridSpawner.SPACE_BETWEEN_COLUMNS
+   net.minecraft.gametest.framework.StructureGridSpawner.SPACE_BETWEEN_ROWS
