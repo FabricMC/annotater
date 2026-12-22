@@ -1,0 +1,685 @@
+CLASS net/minecraft/client/gui/GuiGraphicsExtractor
+	COMMENT Extracts 2D GUI elements, text, textures, items, tooltips, and picture-in-picture
+	COMMENT render states into a [net.minecraft.client.renderer.state.gui.GuiRenderState] for the current frame.
+	COMMENT
+	COMMENT Coordinates are in GUI-scaled pixels with the origin `(0, 0)` at the top-left corner
+	COMMENT of the screen, transformed by the current [#pose()] matrix stack and clipped by the
+	COMMENT active scissor stack. Colors are packed 32-bit ARGB integers (`0xAARRGGBB`).
+	METHOD <init> (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/renderer/state/gui/GuiRenderState;II)V
+		COMMENT Creates a new graphics extractor with a default 16-deep [org.joml.Matrix3x2fStack].
+		COMMENT
+		COMMENT @param minecraft the Minecraft client instance.
+		COMMENT @param guiRenderState the target render state to populate.
+		COMMENT @param mouseX the current mouse X coordinate in GUI-scaled pixels.
+		COMMENT @param mouseY the current mouse Y coordinate in GUI-scaled pixels.
+	METHOD applyCursor (Lcom/mojang/blaze3d/platform/Window;)V
+		COMMENT Applies the pending cursor requested via [#requestCursor] to the given window.
+		COMMENT
+		COMMENT @param window the window to update.
+	METHOD bannerPattern (Lnet/minecraft/client/model/object/banner/BannerFlagModel;Lnet/minecraft/world/item/DyeColor;Lnet/minecraft/world/level/block/entity/BannerPatternLayers;IIII)V
+		COMMENT Extracts a banner preview with its base color and pattern layers for picture-in-picture GUI rendering.
+		COMMENT
+		COMMENT @param flag the banner flag model.
+		COMMENT @param baseColor the base dye color of the banner.
+		COMMENT @param resultBannerPatterns the layered banner patterns to apply.
+		COMMENT @param x0 the left X coordinate of the viewport.
+		COMMENT @param y0 the top Y coordinate of the viewport.
+		COMMENT @param x1 the right X coordinate of the viewport.
+		COMMENT @param y1 the bottom Y coordinate of the viewport.
+	METHOD blit (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/resources/Identifier;IIFFIIII)V
+		COMMENT Blits a 1:1 region of a texture without tinting (i.e. `0xFFFFFFFF`).
+		COMMENT
+		COMMENT @param renderPipeline the render pipeline to use.
+		COMMENT @param texture the texture identifier.
+		COMMENT @param x the destination left X coordinate.
+		COMMENT @param y the destination top Y coordinate.
+		COMMENT @param u the source region left X coordinate in texture pixels.
+		COMMENT @param v the source region top Y coordinate in texture pixels.
+		COMMENT @param width the width to draw (and sample) in pixels.
+		COMMENT @param height the height to draw (and sample) in pixels.
+		COMMENT @param textureWidth the total width of the texture in pixels.
+		COMMENT @param textureHeight the total height of the texture in pixels.
+	METHOD blit (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/resources/Identifier;IIFFIIIII)V
+		COMMENT Blits a 1:1 region of a texture with a tint color.
+		COMMENT
+		COMMENT @param renderPipeline the render pipeline to use.
+		COMMENT @param texture the texture identifier.
+		COMMENT @param x the destination left X coordinate.
+		COMMENT @param y the destination top Y coordinate.
+		COMMENT @param u the source region left X coordinate in texture pixels.
+		COMMENT @param v the source region top Y coordinate in texture pixels.
+		COMMENT @param width the width to draw (and sample) in pixels.
+		COMMENT @param height the height to draw (and sample) in pixels.
+		COMMENT @param textureWidth the total width of the texture in pixels.
+		COMMENT @param textureHeight the total height of the texture in pixels.
+		COMMENT @param color the tint color.
+	METHOD blit (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/resources/Identifier;IIFFIIIIII)V
+		COMMENT Blits a scaled region of a texture without tinting (i.e. `0xFFFFFFFF`).
+		COMMENT
+		COMMENT @param renderPipeline the render pipeline to use.
+		COMMENT @param texture the texture identifier.
+		COMMENT @param x the destination left X coordinate.
+		COMMENT @param y the destination top Y coordinate.
+		COMMENT @param u the source region left X coordinate in texture pixels.
+		COMMENT @param v the source region top Y coordinate in texture pixels.
+		COMMENT @param width the destination width in pixels.
+		COMMENT @param height the destination height in pixels.
+		COMMENT @param srcWidth the source region width in texture pixels.
+		COMMENT @param srcHeight the source region height in texture pixels.
+		COMMENT @param textureWidth the total width of the texture in pixels.
+		COMMENT @param textureHeight the total height of the texture in pixels.
+	METHOD blit (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/resources/Identifier;IIFFIIIIIII)V
+		COMMENT Blits a scaled region of a texture with a tint color.
+		COMMENT
+		COMMENT @param renderPipeline the render pipeline to use.
+		COMMENT @param texture the texture identifier.
+		COMMENT @param x the destination left X coordinate.
+		COMMENT @param y the destination top Y coordinate.
+		COMMENT @param u the source region left X coordinate in texture pixels.
+		COMMENT @param v the source region top Y coordinate in texture pixels.
+		COMMENT @param width the destination width in pixels.
+		COMMENT @param height the destination height in pixels.
+		COMMENT @param srcWidth the source region width in texture pixels.
+		COMMENT @param srcHeight the source region height in texture pixels.
+		COMMENT @param textureWidth the total width of the texture in pixels.
+		COMMENT @param textureHeight the total height of the texture in pixels.
+		COMMENT @param color the tint color.
+	METHOD blit (Lcom/mojang/renderpearl/api/textures/GpuTextureView;Lcom/mojang/renderpearl/api/textures/GpuSampler;IIIIFFFF)V
+		COMMENT Blits a raw [com.mojang.renderpearl.api.textures.GpuTextureView] using normalized UV coordinates (`[0.0, 1.0]`) and [net.minecraft.client.renderer.RenderPipelines#GUI_TEXTURED].
+		COMMENT
+		COMMENT @param textureView the GPU texture view to sample.
+		COMMENT @param sampler the GPU sampler to use.
+		COMMENT @param x0 the left X coordinate.
+		COMMENT @param y0 the top Y coordinate.
+		COMMENT @param x1 the right X coordinate.
+		COMMENT @param y1 the bottom Y coordinate.
+		COMMENT @param u0 the left normalized U coordinate.
+		COMMENT @param u1 the right normalized U coordinate.
+		COMMENT @param v0 the top normalized V coordinate.
+		COMMENT @param v1 the bottom normalized V coordinate.
+	METHOD blit (Lnet/minecraft/resources/Identifier;IIIIFFFF)V
+		COMMENT Blits a texture using normalized UV coordinates (`[0.0, 1.0]`) and [net.minecraft.client.renderer.RenderPipelines#GUI_TEXTURED].
+		COMMENT
+		COMMENT @param location the texture identifier.
+		COMMENT @param x0 the left X coordinate.
+		COMMENT @param y0 the top Y coordinate.
+		COMMENT @param x1 the right X coordinate.
+		COMMENT @param y1 the bottom Y coordinate.
+		COMMENT @param u0 the left normalized U coordinate.
+		COMMENT @param u1 the right normalized U coordinate.
+		COMMENT @param v0 the top normalized V coordinate.
+		COMMENT @param v1 the bottom normalized V coordinate.
+	METHOD blitSprite (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;IIII)V
+		COMMENT Blits a [net.minecraft.client.renderer.texture.TextureAtlasSprite] stretched to the given dimensions without tinting (i.e. `0xFFFFFFFF`).
+		COMMENT
+		COMMENT @param renderPipeline the render pipeline to use.
+		COMMENT @param sprite the atlas sprite to draw.
+		COMMENT @param x the destination left X coordinate.
+		COMMENT @param y the destination top Y coordinate.
+		COMMENT @param width the destination width in pixels.
+		COMMENT @param height the destination height in pixels.
+	METHOD blitSprite (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;IIIII)V
+		COMMENT Blits a [net.minecraft.client.renderer.texture.TextureAtlasSprite] stretched to the given dimensions with a tint color.
+		COMMENT
+		COMMENT @param renderPipeline the render pipeline to use.
+		COMMENT @param sprite the atlas sprite to draw.
+		COMMENT @param x the destination left X coordinate.
+		COMMENT @param y the destination top Y coordinate.
+		COMMENT @param width the destination width in pixels.
+		COMMENT @param height the destination height in pixels.
+		COMMENT  @param color the tint color.
+	METHOD blitSprite (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/resources/Identifier;IIII)V
+		COMMENT Blits a GUI atlas sprite using its configured [net.minecraft.client.resources.metadata.gui.GuiSpriteScaling] metadata (stretch, tile, or nine-slice).
+		COMMENT
+		COMMENT @param renderPipeline the render pipeline to use.
+		COMMENT @param location the sprite identifier in the GUI atlas.
+		COMMENT @param x the destination left X coordinate.
+		COMMENT @param y the destination top Y coordinate.
+		COMMENT @param width the destination width in pixels.
+		COMMENT @param height the destination height in pixels.
+	METHOD blitSprite (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/resources/Identifier;IIIIF)V
+		COMMENT Blits a GUI atlas sprite with the given opacity using its configured [net.minecraft.client.resources.metadata.gui.GuiSpriteScaling] metadata.
+		COMMENT
+		COMMENT @param renderPipeline the render pipeline to use.
+		COMMENT @param location the sprite identifier in the GUI atlas.
+		COMMENT @param x the destination left X coordinate.
+		COMMENT @param y the destination top Y coordinate.
+		COMMENT @param width the destination width in pixels.
+		COMMENT @param height the destination height in pixels.
+		COMMENT @param alpha the opacity in `[0.0, 1.0]`.
+	METHOD blitSprite (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/resources/Identifier;IIIII)V
+		COMMENT Blits a GUI atlas sprite with a tint color using its configured [net.minecraft.client.resources.metadata.gui.GuiSpriteScaling] metadata.
+		COMMENT
+		COMMENT @param renderPipeline the render pipeline to use.
+		COMMENT @param location the sprite identifier in the GUI atlas.
+		COMMENT @param x the destination left X coordinate.
+		COMMENT @param y the destination top Y coordinate.
+		COMMENT @param width the destination width in pixels.
+		COMMENT @param height the destination height in pixels.
+		COMMENT @param color the tint color.
+	METHOD blitSprite (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/resources/Identifier;IIIIIIII)V
+		COMMENT Blits a sub-region of a GUI atlas sprite without tinting (i.e. `0xFFFFFFFF`).
+		COMMENT
+		COMMENT For non-stretching sprites (tiled or nine-sliced), this clips the full sprite to the
+		COMMENT requested sub-region using the scissor stack.
+		COMMENT
+		COMMENT @param renderPipeline the render pipeline to use.
+		COMMENT @param location the sprite identifier in the GUI atlas.
+		COMMENT @param spriteWidth the logical width of the full sprite.
+		COMMENT @param spriteHeight the logical height of the full sprite.
+		COMMENT @param textureX the X offset within the sprite to start sampling.
+		COMMENT @param textureY the Y offset within the sprite to start sampling.
+		COMMENT @param x the destination left X coordinate.
+		COMMENT @param y the destination top Y coordinate.
+		COMMENT    @param width the width of the sub-region to draw.
+		COMMENT @param height the height of the sub-region to draw.
+	METHOD blitSprite (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/resources/Identifier;IIIIIIIII)V
+		COMMENT Blits a sub-region of a GUI atlas sprite with an ARGB tint color.
+		COMMENT
+		COMMENT For non-stretching sprites (tiled or nine-sliced), this clips the full sprite to the
+		COMMENT requested sub-region using the scissor stack.
+		COMMENT
+		COMMENT @param renderPipeline the render pipeline to use.
+		COMMENT @param location the sprite identifier in the GUI atlas.
+		COMMENT @param spriteWidth the logical width of the full sprite.
+		COMMENT @param spriteHeight the logical height of the full sprite.
+		COMMENT @param textureX the X offset within the sprite to start sampling.
+		COMMENT @param textureY the Y offset within the sprite to start sampling.
+		COMMENT @param x the destination left X coordinate.
+		COMMENT @param y the destination top Y coordinate.
+		COMMENT @param width the width of the sub-region to draw.
+		COMMENT @param height the height of the sub-region to draw.
+		COMMENT @param color the tint color.
+	METHOD blurBeforeThisStratum ()V
+		COMMENT Marks the current rendering stratum to apply a background blur pass before rendering.
+	METHOD book (Lnet/minecraft/client/model/object/book/BookModel;Lnet/minecraft/resources/Identifier;FFFIIII)V
+		COMMENT Extracts an animated [net.minecraft.client.model.object.book.BookModel] for picture-in-picture GUI rendering.
+		COMMENT
+		COMMENT @param bookModel the book model to render.
+		COMMENT @param texture the book texture identifier.
+		COMMENT @param scale the model scale factor.
+		COMMENT @param open the book open amount.
+		COMMENT @param flip the page flip progress.
+		COMMENT @param x0 the left X coordinate of the viewport.
+		COMMENT @param y0 the top Y coordinate of the viewport.
+		COMMENT @param x1 the right X coordinate of the viewport.
+		COMMENT @param y1 the bottom Y coordinate of the viewport.
+	METHOD centeredText (Lnet/minecraft/client/gui/Font;Ljava/lang/String;III)V
+		COMMENT Draws a horizontally centered string with a drop shadow.
+		COMMENT
+		COMMENT @param font the font to render with.
+		COMMENT @param str the string to draw.
+		COMMENT @param x the horizontal center X coordinate.
+		COMMENT @param y the top Y coordinate.
+		COMMENT @param color the ARGB text color.
+	METHOD centeredText (Lnet/minecraft/client/gui/Font;Lnet/minecraft/network/chat/Component;III)V
+		COMMENT Draws a horizontally centered [net.minecraft.network.chat.Component] with a drop shadow.
+		COMMENT
+		COMMENT @param font the font to render with.
+		COMMENT @param text the text component to draw.
+		COMMENT @param x the horizontal center X coordinate.
+		COMMENT @param y the top Y coordinate.
+		COMMENT @param color the ARGB text color.
+	METHOD centeredText (Lnet/minecraft/client/gui/Font;Lnet/minecraft/util/FormattedCharSequence;III)V
+		COMMENT Draws a horizontally centered [net.minecraft.util.FormattedCharSequence] with a drop shadow.
+		COMMENT
+		COMMENT @param font the font to render with.
+		COMMENT @param text the text sequence to draw.
+		COMMENT @param x the horizontal center X coordinate.
+		COMMENT @param y the top Y coordinate.
+		COMMENT @param color the ARGB text color.
+	METHOD containsPointInScissor (II)Z
+		COMMENT Checks whether the given point lies within the currently active scissor rectangle.
+		COMMENT
+		COMMENT Returns `true` if no scissor rectangle is active.
+		COMMENT
+		COMMENT @param x the X coordinate in GUI-scaled pixels.
+		COMMENT @param y the Y coordinate in GUI-scaled pixels.
+		COMMENT @return `true` if the point is inside the active scissor region.
+	METHOD disableScissor ()V
+		COMMENT Pops the top scissor rectangle from the scissor stack.
+		COMMENT
+		COMMENT @throws java.lang.IllegalStateException if the scissor stack is empty.
+	METHOD enableScissor (IIII)V
+		COMMENT Pushes an axis-aligned scissor rectangle onto the scissor stack, intersected with
+		COMMENT the current scissor region (or the full screen if the stack is empty).
+		COMMENT
+		COMMENT The bounds are transformed by the current [#pose()] before intersection.
+		COMMENT
+		COMMENT @param x0 the left X coordinate (inclusive).
+		COMMENT @param y0 the top Y coordinate (inclusive).
+		COMMENT @param x1 the right X coordinate (exclusive).
+		COMMENT @param y1 the bottom Y coordinate (exclusive).
+	METHOD entity (Lnet/minecraft/client/renderer/entity/state/EntityRenderState;FLorg/joml/Vector3fc;Lorg/joml/Quaternionfc;Lorg/joml/Quaternionfc;IIII)V
+		COMMENT Extracts an entity for picture-in-picture GUI rendering at fullbright lighting (`15728880`).
+		COMMENT
+		COMMENT @param renderState the entity render state.
+		COMMENT @param scale the model scale factor.
+		COMMENT @param translation the 3D translation offset.
+		COMMENT @param rotation the entity rotation quaternion.
+		COMMENT @param overrideCameraAngle optional camera orientation override, or `null`.
+		COMMENT @param x0 the left X coordinate of the viewport.
+		COMMENT @param y0 the top Y coordinate of the viewport.
+		COMMENT @param x1 the right X coordinate of the viewport.
+		COMMENT @param y1 the bottom Y coordinate of the viewport.
+	METHOD extractDeferredElements (IIF)V
+		COMMENT Extracts all deferred GUI elements for the current frame, including hovered text effects,
+		COMMENT clickable text cursor requests, the preedit overlay, and any scheduled tooltip.
+		COMMENT
+		COMMENT @param mouseX the current mouse X coordinate in GUI-scaled pixels.
+		COMMENT @param mouseY the current mouse Y coordinate in GUI-scaled pixels.
+		COMMENT @param a the partial tick delta.
+	METHOD fakeItem (Lnet/minecraft/world/item/ItemStack;II)V
+		COMMENT Extracts an [net.minecraft.world.item.ItemStack] without an owning entity (for example, in recipe books) with seed `0`.
+		COMMENT
+		COMMENT @param itemStack the item stack to render.
+		COMMENT @param x the left X coordinate.
+		COMMENT @param y the top Y coordinate.
+	METHOD fakeItem (Lnet/minecraft/world/item/ItemStack;III)V
+		COMMENT Extracts an [net.minecraft.world.item.ItemStack] without an owning entity (for example, in recipe books).
+		COMMENT
+		COMMENT @param itemStack the item stack to render.
+		COMMENT @param x the left X coordinate.
+		COMMENT @param y the top Y coordinate.
+		COMMENT @param seed the deterministic random seed for model resolution.
+	METHOD fill (IIIII)V
+		COMMENT Fills an axis-aligned rectangle with a solid color using [net.minecraft.client.renderer.RenderPipelines#GUI].
+		COMMENT
+		COMMENT @param x0  the first X coordinate.
+		COMMENT @param y0  the first Y coordinate.
+		COMMENT @param x1  the second X coordinate.
+		COMMENT @param y1  the second Y coordinate.
+		COMMENT @param col the ARGB color.
+	METHOD fill (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;IIIII)V
+		COMMENT Fills an axis-aligned rectangle with a solid color using the specified render pipeline.
+		COMMENT
+		COMMENT Coordinate pairs are normalized so `x0 >= x1` and `y0 >= y1` before submission.
+		COMMENT
+		COMMENT @param pipeline the render pipeline to use.
+		COMMENT @param x0 the first X coordinate.
+		COMMENT @param y0 the first Y coordinate.
+		COMMENT @param x1 the second X coordinate.
+		COMMENT @param y1 the second Y coordinate.
+		COMMENT @param col the ARGB color.
+	METHOD fill (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/client/gui/render/TextureSetup;IIII)V
+		COMMENT Fills an axis-aligned rectangle with a custom render pipeline and texture setup, tinted opaque white.
+		COMMENT
+		COMMENT @param renderPipeline the render pipeline to use.
+		COMMENT @param textureSetup the texture bindings for the pipeline.
+		COMMENT @param x0 the left X coordinate.
+		COMMENT @param y0 the top Y coordinate.
+		COMMENT @param x1 the right X coordinate.
+		COMMENT @param y1 the bottom Y coordinate.
+	METHOD fillGradient (IIIIII)V
+		COMMENT Fills an axis-aligned rectangle with a vertical color gradient from `col1` (top) to `col2` (bottom).
+		COMMENT
+		COMMENT @param x0   the left X coordinate.
+		COMMENT @param y0   the top Y coordinate.
+		COMMENT @param x1   the right X coordinate.
+		COMMENT @param y1   the bottom Y coordinate.
+		COMMENT @param col1 the top ARGB color.
+		COMMENT @param col2 the bottom ARGB color.
+	METHOD getSprite (Lnet/minecraft/client/resources/model/sprite/SpriteId;)Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;
+		COMMENT Resolves a [net.minecraft.client.renderer.texture.TextureAtlasSprite] by its [net.minecraft.client.resources.model.sprite.SpriteId] from the client's atlas manager.
+		COMMENT
+		COMMENT @param sprite the sprite identifier.
+		COMMENT @return the resolved texture atlas sprite.
+	METHOD guiHeight ()I
+		COMMENT @return the current GUI-scaled screen height in pixels.
+	METHOD guiWidth ()I
+		COMMENT @return the current GUI-scaled screen width in pixels.
+	METHOD horizontalLine (IIII)V
+		COMMENT Draws a 1px tall horizontal line between `x0` and `x1` (both are inclusive).
+		COMMENT
+		COMMENT If `x1 < x0`, the endpoints are swapped automatically.
+		COMMENT
+		COMMENT @param x0  the starting X coordinate.
+		COMMENT @param x1  the ending X coordinate.
+		COMMENT @param y   the Y coordinate.
+		COMMENT @param col the ARGB color.
+	METHOD item (Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/item/ItemStack;III)V
+		COMMENT Extracts an [net.minecraft.world.item.ItemStack] for GUI rendering in the context of a specific [net.minecraft.world.entity.LivingEntity].
+		COMMENT
+		COMMENT @param owner the entity holding or owning the item.
+		COMMENT @param itemStack the item stack to render.
+		COMMENT @param x the left X coordinate.
+		COMMENT @param y the top Y coordinate.
+		COMMENT @param seed the deterministic random seed for model resolution.
+	METHOD item (Lnet/minecraft/world/item/ItemStack;II)V
+		COMMENT Extracts an [net.minecraft.world.item.ItemStack] for GUI rendering using the local player and current level with seed `0`.
+		COMMENT
+		COMMENT @param itemStack the item stack to render.
+		COMMENT @param x the left X coordinate.
+		COMMENT @param y the top Y coordinate.
+	METHOD item (Lnet/minecraft/world/item/ItemStack;III)V
+		COMMENT Extracts an [net.minecraft.world.item.ItemStack] for GUI rendering using the local player and current level.
+		COMMENT
+		COMMENT @param itemStack the item stack to render.
+		COMMENT @param x the left X coordinate.
+		COMMENT @param y the top Y coordinate.
+		COMMENT @param seed the deterministic random seed for model resolution.
+	METHOD itemDecorations (Lnet/minecraft/client/gui/Font;Lnet/minecraft/world/item/ItemStack;II)V
+		COMMENT Extracts standard item slot overlays (durability bar, cooldown overlay, and stack count).
+		COMMENT
+		COMMENT @param font the font for rendering the stack count.
+		COMMENT @param itemStack the item stack to decorate.
+		COMMENT @param x the left X coordinate of the item slot.
+		COMMENT @param y the top Y coordinate of the item slot.
+	METHOD itemDecorations (Lnet/minecraft/client/gui/Font;Lnet/minecraft/world/item/ItemStack;IILjava/lang/String;)V
+		COMMENT Extracts standard item slot overlays (durability bar, cooldown overlay, and stack count or custom count text).
+		COMMENT
+		COMMENT @param font the font for rendering the count text.
+		COMMENT @param itemStack the item stack to decorate.
+		COMMENT @param x the left X coordinate of the item slot.
+		COMMENT @param y the top Y coordinate of the item slot.
+		COMMENT @param countText optional override text to display instead of the stack count, or `null`.
+	METHOD map (Lnet/minecraft/client/renderer/state/MapRenderState;)V
+		COMMENT Extracts a `128x128` map texture along with all frame-visible map decorations and their labels.
+		COMMENT
+		COMMENT @param mapRenderState the prepared map render state.
+	METHOD nextStratum ()V
+		COMMENT Advances to the next rendering stratum in the [net.minecraft.client.renderer.state.gui.GuiRenderState].
+		COMMENT
+		COMMENT Elements extracted after this call render on top of all elements in previous strata.
+	METHOD outline (IIIII)V
+		COMMENT Draws a 1px thick rectangular outline inside the given bounds.
+		COMMENT
+		COMMENT @param x the left X coordinate.
+		COMMENT @param y the top Y coordinate.
+		COMMENT @param width the total width of the outline.
+		COMMENT @param height the total height of the outline.
+		COMMENT @param color the ARGB color.
+	METHOD pose ()Lorg/joml/Matrix3x2fStack;
+		COMMENT @return the 2D transformation matrix stack applied to extracted elements.
+	METHOD profilerChart (Ljava/util/List;IIII)V
+		COMMENT Extracts a profiler pie chart for picture-in-picture GUI rendering.
+		COMMENT
+		COMMENT @param chartData the profiler result slices to display.
+		COMMENT @param x0 the left X coordinate of the viewport.
+		COMMENT @param y0 the top Y coordinate of the viewport.
+		COMMENT @param x1 the right X coordinate of the viewport.
+		COMMENT @param y1 the bottom Y coordinate of the viewport.
+	METHOD requestCursor (Lcom/mojang/blaze3d/platform/cursor/CursorType;)V
+		COMMENT Requests a cursor shape to be applied to the window at the end of extraction.
+		COMMENT
+		COMMENT Subsequent calls overwrite the previously requested cursor for this frame.
+		COMMENT
+		COMMENT @param cursorType the desired cursor type.
+	METHOD setComponentTooltipForNextFrame (Lnet/minecraft/client/gui/Font;Ljava/util/List;II)V
+		COMMENT Schedules a multi-line tooltip from [net.minecraft.network.chat.Component] instances.
+		COMMENT
+		COMMENT @param font the font to render with.
+		COMMENT @param lines the tooltip lines.
+		COMMENT @param xo the anchor X coordinate.
+		COMMENT @param yo the anchor Y coordinate.
+	METHOD setComponentTooltipForNextFrame (Lnet/minecraft/client/gui/Font;Ljava/util/List;IILnet/minecraft/resources/Identifier;)V
+		COMMENT Schedules a styled multi-line tooltip from [net.minecraft.network.chat.Component] instances.
+		COMMENT
+		COMMENT @param font the font to render with.
+		COMMENT @param lines the tooltip lines.
+		COMMENT @param xo the anchor X coordinate.
+		COMMENT @param yo the anchor Y coordinate.
+		COMMENT @param style optional custom tooltip style identifier, or `null` for default.
+	METHOD setPreeditOverlay (Lnet/minecraft/client/gui/components/Renderable;)V
+		COMMENT Sets an preedit overlay to be extracted on a new stratum during [#extractDeferredElements].
+		COMMENT
+		COMMENT @param preeditOverlay the preedit overlay renderable.
+	METHOD setTooltipForNextFrame (Ljava/util/List;II)V
+		COMMENT Schedules a tooltip from formatted character sequences to be extracted during [#extractDeferredElements].
+		COMMENT
+		COMMENT @param formattedCharSequences the tooltip lines.
+		COMMENT @param x the anchor X coordinate.
+		COMMENT @param y the anchor Y coordinate.
+	METHOD setTooltipForNextFrame (Lnet/minecraft/client/gui/Font;Ljava/util/List;II)V
+		COMMENT Schedules a multiline tooltip from [net.minecraft.util.FormattedCharSequence] instances.
+		COMMENT
+		COMMENT @param font the font to render with.
+		COMMENT @param lines the tooltip lines.
+		COMMENT @param xo the anchor X coordinate.
+		COMMENT @param yo the anchor Y coordinate.
+	METHOD setTooltipForNextFrame (Lnet/minecraft/client/gui/Font;Ljava/util/List;IILnet/minecraft/resources/Identifier;)V
+		COMMENT Schedules a styled multi-line tooltip from [net.minecraft.util.FormattedCharSequence] instances.
+		COMMENT
+		COMMENT @param font the font to render with.
+		COMMENT @param lines the tooltip lines.
+		COMMENT @param xo the anchor X coordinate.
+		COMMENT @param yo the anchor Y coordinate.
+		COMMENT @param style optional custom tooltip style identifier, or `null` for default.
+	METHOD setTooltipForNextFrame (Lnet/minecraft/client/gui/Font;Ljava/util/List;Ljava/util/Optional;II)V
+		COMMENT Schedules a tooltip with text components and an optional [net.minecraft.world.inventory.tooltip.TooltipComponent] image.
+		COMMENT
+		COMMENT @param font the font to render with.
+		COMMENT @param texts the tooltip text lines.
+		COMMENT @param optionalImage an optional tooltip image inserted after the first line.
+		COMMENT @param xo the anchor X coordinate.
+		COMMENT @param yo the anchor Y coordinate.
+	METHOD setTooltipForNextFrame (Lnet/minecraft/client/gui/Font;Ljava/util/List;Ljava/util/Optional;IILnet/minecraft/resources/Identifier;)V
+		COMMENT Schedules a styled tooltip with text components and an optional [net.minecraft.world.inventory.tooltip.TooltipComponent] image.
+		COMMENT
+		COMMENT @param font the font to render with.
+		COMMENT @param texts the tooltip text lines.
+		COMMENT @param optionalImage an optional tooltip image inserted after the first line.
+		COMMENT @param xo the anchor X coordinate.
+		COMMENT @param yo the anchor Y coordinate.
+		COMMENT @param style optional custom tooltip style identifier, or `null` for default.
+	METHOD setTooltipForNextFrame (Lnet/minecraft/client/gui/Font;Ljava/util/List;Ljava/util/Optional;IILnet/minecraft/resources/Identifier;Z)V
+		COMMENT Schedules a styled tooltip with text components, an optional [net.minecraft.world.inventory.tooltip.TooltipComponent] image,
+		COMMENT and configurable extra spacing after the first line.
+		COMMENT
+		COMMENT @param font the font to render with.
+		COMMENT @param texts the tooltip text lines.
+		COMMENT @param optionalImage an optional tooltip image inserted after the first line.
+		COMMENT @param xo the anchor X coordinate.
+		COMMENT @param yo the anchor Y coordinate.
+		COMMENT @param style optional custom tooltip style identifier, or `null` for default.
+		COMMENT @param extraSpaceAfterFirstLine whether to insert `2` extra pixels of vertical padding after the first line.
+	METHOD setTooltipForNextFrame (Lnet/minecraft/client/gui/Font;Ljava/util/List;Ljava/util/Optional;Lnet/minecraft/client/gui/screens/inventory/tooltip/ClientTooltipPositioner;IIZLnet/minecraft/resources/Identifier;)V
+		COMMENT Schedules a tooltip with a custom [net.minecraft.client.gui.screens.inventory.tooltip.ClientTooltipPositioner] and optional replacement of an existing deferred tooltip.
+		COMMENT
+		COMMENT @param font the font to render with.
+		COMMENT @param tooltip the tooltip text lines.
+		COMMENT @param component an optional tooltip image inserted after the first line.
+		COMMENT @param positioner the positioner used to place the tooltip on screen.
+		COMMENT @param xo the anchor X coordinate.
+		COMMENT @param yo the anchor Y coordinate.
+		COMMENT @param replaceExisting if `true`, replaces any already-scheduled deferred tooltip.
+		COMMENT @param style optional custom tooltip style identifier, or `null` for default.
+	METHOD setTooltipForNextFrame (Lnet/minecraft/client/gui/Font;Ljava/util/List;Lnet/minecraft/client/gui/screens/inventory/tooltip/ClientTooltipPositioner;IIZ)V
+		COMMENT Schedules a multi-line tooltip with a custom [net.minecraft.client.gui.screens.inventory.tooltip.ClientTooltipPositioner].
+		COMMENT
+		COMMENT @param font the font to render with.
+		COMMENT @param tooltip the tooltip lines.
+		COMMENT @param positioner the positioner used to place the tooltip on screen.
+		COMMENT @param xo the anchor X coordinate.
+		COMMENT @param yo the anchor Y coordinate.
+		COMMENT @param replaceExisting if `true`, replaces any already-scheduled deferred tooltip.
+	METHOD setTooltipForNextFrame (Lnet/minecraft/client/gui/Font;Lnet/minecraft/network/chat/Component;II)V
+		COMMENT Schedules a single component tooltip using the specified font.
+		COMMENT
+		COMMENT @param font the font to render with.
+		COMMENT @param text the tooltip text component.
+		COMMENT @param xo the anchor X coordinate.
+		COMMENT @param yo the anchor Y coordinate.
+	METHOD setTooltipForNextFrame (Lnet/minecraft/client/gui/Font;Lnet/minecraft/network/chat/Component;IILnet/minecraft/resources/Identifier;)V
+		COMMENT Schedules a styled single component tooltip using the specified font.
+		COMMENT
+		COMMENT @param font the font to render with.
+		COMMENT @param text the tooltip text component.
+		COMMENT @param xo the anchor X coordinate.
+		COMMENT @param yo the anchor Y coordinate.
+		COMMENT @param style optional custom tooltip style identifier, or `null` for default.
+	METHOD setTooltipForNextFrame (Lnet/minecraft/client/gui/Font;Lnet/minecraft/world/item/ItemStack;II)V
+		COMMENT Schedules a full item tooltip (including any custom [net.minecraft.core.component.DataComponents#TOOLTIP_STYLE] and tooltip image)
+		COMMENT to be extracted during [#extractDeferredElements].
+		COMMENT
+		COMMENT @param font the font to render with.
+		COMMENT @param itemStack the item stack whose tooltip will be displayed.
+		COMMENT @param xo the anchor X coordinate.
+		COMMENT @param yo the anchor Y coordinate.
+	METHOD setTooltipForNextFrame (Lnet/minecraft/network/chat/Component;II)V
+		COMMENT Schedules a single component tooltip to be extracted during [#extractDeferredElements].
+		COMMENT
+		COMMENT @param component the tooltip text component.
+		COMMENT @param x the anchor X coordinate.
+		COMMENT @param y the anchor Y coordinate.
+	METHOD skin (Lnet/minecraft/client/model/Model$Simple;Lnet/minecraft/resources/Identifier;FFFFIIII)V
+		COMMENT Extracts a player skin model for picture-in-picture GUI rendering.
+		COMMENT
+		COMMENT @param playerModel the player model to render.
+		COMMENT @param texture the skin texture identifier.
+		COMMENT @param scale the model scale factor.
+		COMMENT @param rotationX the X-axis rotation in degrees.
+		COMMENT @param rotationY the Y-axis rotation in degrees.
+		COMMENT @param pivotY the vertical pivot offset.
+		COMMENT @param x0 the left X coordinate of the viewport.
+		COMMENT @param y0 the top Y coordinate of the viewport.
+		COMMENT @param x1 the right X coordinate of the viewport.
+		COMMENT @param y1 the bottom Y coordinate of the viewport.
+	METHOD text (Lnet/minecraft/client/gui/Font;Ljava/lang/String;III)V
+		COMMENT Draws a string with a drop shadow.
+		COMMENT
+		COMMENT @param font the font to render with.
+		COMMENT @param str the string to draw, or `null`.
+		COMMENT @param x the left X coordinate.
+		COMMENT @param y the top Y coordinate.
+		COMMENT @param color the ARGB text color.
+	METHOD text (Lnet/minecraft/client/gui/Font;Ljava/lang/String;IIIZ)V
+		COMMENT Draws a string with an optional drop shadow.
+		COMMENT
+		COMMENT @param font the font to render with.
+		COMMENT @param str the string to draw, or `null`.
+		COMMENT @param x the left X coordinate.
+		COMMENT @param y the top Y coordinate.
+		COMMENT @param color the ARGB text color.
+		COMMENT @param dropShadow whether to render a drop shadow behind the text.
+	METHOD text (Lnet/minecraft/client/gui/Font;Lnet/minecraft/network/chat/Component;III)V
+		COMMENT Draws a [net.minecraft.network.chat.Component] with a drop shadow.
+		COMMENT
+		COMMENT @param font the font to render with.
+		COMMENT @param str the text component to draw.
+		COMMENT @param x the left X coordinate.
+		COMMENT @param y the top Y coordinate.
+		COMMENT @param color the ARGB text color.
+	METHOD text (Lnet/minecraft/client/gui/Font;Lnet/minecraft/network/chat/Component;IIIZ)V
+		COMMENT Draws a [net.minecraft.network.chat.Component] with an optional drop shadow.
+		COMMENT
+		COMMENT @param font the font to render with.
+		COMMENT @param str the text component to draw.
+		COMMENT @param x the left X coordinate.
+		COMMENT @param y the top Y coordinate.
+		COMMENT @param color the ARGB text color.
+		COMMENT @param dropShadow whether to render a drop shadow behind the text.
+	METHOD text (Lnet/minecraft/client/gui/Font;Lnet/minecraft/util/FormattedCharSequence;III)V
+		COMMENT Draws a [net.minecraft.util.FormattedCharSequence] with a drop shadow.
+		COMMENT
+		COMMENT @param font the font to render with.
+		COMMENT @param str the formatted text sequence to draw.
+		COMMENT @param x the left X coordinate.
+		COMMENT @param y the top Y coordinate.
+		COMMENT @param color the ARGB text color.
+	METHOD text (Lnet/minecraft/client/gui/Font;Lnet/minecraft/util/FormattedCharSequence;IIIZ)V
+		COMMENT Draws a [net.minecraft.util.FormattedCharSequence] with an optional drop shadow.
+		COMMENT
+		COMMENT @param font the font to render with.
+		COMMENT @param str the formatted text sequence to draw.
+		COMMENT @param x the left X coordinate.
+		COMMENT @param y the top Y coordinate.
+		COMMENT @param color the ARGB text color.
+		COMMENT @param dropShadow whether to render a drop shadow behind the text.
+	METHOD textHighlight (IIIIZ)V
+		COMMENT Draws a text selection highlight over the specified region.
+		COMMENT
+		COMMENT @param x0 the left X coordinate.
+		COMMENT @param y0 the top Y coordinate.
+		COMMENT @param x1 the right X coordinate.
+		COMMENT @param y1 the bottom Y coordinate.
+		COMMENT @param invertText if `true`, inverts underlying text colors before applying the blue highlight.
+	METHOD textRenderer ()Lnet/minecraft/client/gui/ActiveTextCollector;
+		COMMENT Creates an [net.minecraft.client.gui.ActiveTextCollector] at full opacity (`1.0F`) with [net.minecraft.client.gui.GuiGraphicsExtractor.HoveredTextEffects#TOOLTIP_ONLY].
+		COMMENT
+		COMMENT @return a new active text collector
+	METHOD textRenderer (Lnet/minecraft/client/gui/GuiGraphicsExtractor$HoveredTextEffects;)Lnet/minecraft/client/gui/ActiveTextCollector;
+		COMMENT Creates an [net.minecraft.client.gui.ActiveTextCollector] at full opacity (`1.0F`) with the specified hover behaviors.
+		COMMENT
+		COMMENT @param hoveredTextEffects the hover behaviors to enable for collected text.
+		COMMENT @return a new active text collector.
+	METHOD textRenderer (Lnet/minecraft/client/gui/GuiGraphicsExtractor$HoveredTextEffects;Ljava/util/function/Consumer;)Lnet/minecraft/client/gui/ActiveTextCollector;
+		COMMENT Creates an [net.minecraft.client.gui.ActiveTextCollector] at full opacity (`1.0F`) with the specified hover behaviors
+		COMMENT and an optional callback invoked for any hovered [net.minecraft.network.chat.Style].
+		COMMENT
+		COMMENT @param hoveredTextEffects the hover behaviors to enable for collected text.
+		COMMENT @param additionalHoverStyleConsumer an optional consumer notified when text is hovered, or `null`.
+		COMMENT @return a new active text collector.
+	METHOD textRendererForWidget (Lnet/minecraft/client/gui/components/AbstractWidget;Lnet/minecraft/client/gui/GuiGraphicsExtractor$HoveredTextEffects;)Lnet/minecraft/client/gui/ActiveTextCollector;
+		COMMENT Creates an [net.minecraft.client.gui.ActiveTextCollector] initialized with the given widget's alpha and current pose/scissor state.
+		COMMENT
+		COMMENT @param owner the owning widget.
+		COMMENT @param hoveredTextEffects the hover behaviors to enable for collected text.
+		COMMENT @return a new active text collector.
+	METHOD textWithBackdrop (Lnet/minecraft/client/gui/Font;Lnet/minecraft/network/chat/Component;IIII)V
+		COMMENT Draws a [net.minecraft.network.chat.Component] with a drop shadow.
+		COMMENT
+		COMMENT @param font the font to render with.
+		COMMENT @param str the text component to draw.
+		COMMENT @param textX the left X coordinate of the text.
+		COMMENT @param textY the top Y coordinate of the text.
+		COMMENT @param textWidth the width of the backdrop area.
+		COMMENT @param textColor the ARGB text color.
+	METHOD textWithWordWrap (Lnet/minecraft/client/gui/Font;Lnet/minecraft/network/chat/FormattedText;IIII)I
+		COMMENT Draws word-wrapped text with a drop shadow, advancing `9px` per line.
+		COMMENT
+		COMMENT @param font the font to render with.
+		COMMENT @param string the text to wrap and draw.
+		COMMENT @param x the left X coordinate.
+		COMMENT @param y the top Y coordinate.
+		COMMENT @param width the maximum line width in pixels.
+		COMMENT @param col the ARGB text color.
+		COMMENT @return the Y coordinate immediately below the last rendered line.
+	METHOD textWithWordWrap (Lnet/minecraft/client/gui/Font;Lnet/minecraft/network/chat/FormattedText;IIIIZ)I
+		COMMENT Draws word-wrapped text with an optional drop shadow, advancing `9px` per line.
+		COMMENT
+		COMMENT @param font the font to render with.
+		COMMENT @param string the text to wrap and draw.
+		COMMENT @param x the left X coordinate.
+		COMMENT @param y the top Y coordinate.
+		COMMENT @param width the maximum line width in pixels.
+		COMMENT @param col the ARGB text color.
+		COMMENT @param dropShadow whether to render a drop shadow behind the text.
+		COMMENT @return the Y coordinate immediately below the last rendered line.
+	METHOD tooltip (Lnet/minecraft/client/gui/Font;Ljava/util/List;IILnet/minecraft/client/gui/screens/inventory/tooltip/ClientTooltipPositioner;Lnet/minecraft/resources/Identifier;Z)V
+		COMMENT Immediately extracts a tooltip background, text lines, and images at the position computed by `positioner`.
+		COMMENT
+		COMMENT @param font the font to render with.
+		COMMENT @param lines the client tooltip components to render.
+		COMMENT @param xo the anchor X coordinate.
+		COMMENT @param yo the anchor Y coordinate.
+		COMMENT @param positioner the positioner used to place the tooltip on screen.
+		COMMENT @param style optional custom tooltip style identifier, or `null` for default.
+		COMMENT @param extraSpaceAfterFirstLine whether to insert `2` extra pixels of vertical padding after the first line.
+	METHOD verticalLine (IIII)V
+		COMMENT Draws a 1px wide vertical line between `y0` and `y1` (`y0 + 1` to `y1`).
+		COMMENT
+		COMMENT If `y1 < y0`, the endpoints are swapped automatically.
+		COMMENT
+		COMMENT @param x   the X coordinate.
+		COMMENT @param y0  the starting Y coordinate (exclusive).
+		COMMENT @param y1  the ending Y coordinate (exclusive).
+		COMMENT @param col the ARGB color.
+	CLASS HoveredTextEffects
+		COMMENT Configures which interactive effects are triggered when the cursor hovers over styled text
+		COMMENT collected by an [net.minecraft.client.gui.ActiveTextCollector].
+		FIELD NONE Lnet/minecraft/client/gui/GuiGraphicsExtractor$HoveredTextEffects;
+			COMMENT Disables both hover tooltips and cursor changes.
+		FIELD TOOLTIP_AND_CURSOR Lnet/minecraft/client/gui/GuiGraphicsExtractor$HoveredTextEffects;
+			COMMENT Enables both hover tooltips and pointing-hand cursor changes for clickable text.
+		FIELD TOOLTIP_ONLY Lnet/minecraft/client/gui/GuiGraphicsExtractor$HoveredTextEffects;
+			COMMENT Enables hover tooltips but does not change the cursor for clickable text.
+		FIELD allowCursorChanges Z
+			COMMENT Whether click events on styled text request [com.mojang.blaze3d.platform.cursor.CursorTypes#POINTING_HAND].
+		FIELD allowTooltip Z
+			COMMENT Whether hover events on styled text trigger tooltips.
+		METHOD notClickable (Z)Lnet/minecraft/client/gui/GuiGraphicsExtractor$HoveredTextEffects;
+			COMMENT Returns a non-clickable [net.minecraft.client.gui.GuiGraphicsExtractor.HoveredTextEffects] preset based on whether tooltips are enabled.
+			COMMENT
+			COMMENT @param canTooltip `true` for [#TOOLTIP_ONLY] and `false` for [#NONE].
+			COMMENT @return the corresponding hover effect preset.
