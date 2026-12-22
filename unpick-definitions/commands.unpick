@@ -1,0 +1,73 @@
+unpick v4
+
+group String
+   @scope class net.minecraft.server.commands.ChaseCommand
+   net.minecraft.server.commands.ChaseCommand.DEFAULT_CONNECT_HOST
+   net.minecraft.server.commands.ChaseCommand.DEFAULT_BIND_ADDRESS
+group int
+   @scope class net.minecraft.server.commands.ChaseCommand
+   net.minecraft.server.commands.ChaseCommand.DEFAULT_PORT
+   net.minecraft.server.commands.ChaseCommand.BROADCAST_INTERVAL_MS
+
+group int
+   @scope method net.minecraft.server.commands.EffectCommands computeDurationInTicks (Ljava/lang/Integer;Lnet/minecraft/world/effect/MobEffect;)I
+   net.minecraft.SharedConstants.TICKS_PER_SECOND
+   30 * net.minecraft.SharedConstants.TICKS_PER_SECOND
+
+group int
+   @scope method net.minecraft.server.commands.ExecuteCommand checkRegions (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/BlockPos;Z)Ljava/util/OptionalInt;
+   net.minecraft.server.commands.ExecuteCommand.MAX_TEST_AREA
+
+group int
+   @scope class net.minecraft.server.commands.ForceLoadCommand
+   net.minecraft.server.commands.ForceLoadCommand.MAX_CHUNK_LIMIT
+
+group int
+   @scope class net.minecraft.server.commands.GiveCommand
+   net.minecraft.server.commands.GiveCommand.MAX_ALLOWED_ITEMSTACKS
+
+group int
+   @scope class net.minecraft.server.commands.LocateCommand
+   net.minecraft.server.commands.LocateCommand.MAX_STRUCTURE_SEARCH_RADIUS
+   net.minecraft.server.commands.LocateCommand.MAX_BIOME_SEARCH_RADIUS
+   net.minecraft.server.commands.LocateCommand.BIOME_SAMPLE_RESOLUTION_HORIZONTAL
+   net.minecraft.server.commands.LocateCommand.BIOME_SAMPLE_RESOLUTION_VERTICAL
+   net.minecraft.server.commands.LocateCommand.POI_SEARCH_RADIUS
+
+group int
+   @scope class net.minecraft.server.commands.SpreadPlayersCommand
+   net.minecraft.server.commands.SpreadPlayersCommand.MAX_ITERATION_COUNT
+
+group float
+   @scope class net.minecraft.server.commands.TickCommand
+   net.minecraft.server.commands.TickCommand.MAX_TICKRATE
+
+group int
+   @scope class net.minecraft.server.commands.TickCommand
+   net.minecraft.SharedConstants.TICKS_PER_SECOND
+
+group int
+   @scope class net.minecraft.server.commands.WeatherCommand
+   net.minecraft.server.commands.WeatherCommand.DEFAULT_TIME
+
+group int
+   @scope class net.minecraft.server.commands.WorldBorderCommand
+   net.minecraft.world.level.border.WorldBorder.MAX_SIZE
+   -net.minecraft.world.level.border.WorldBorder.MAX_SIZE
+   net.minecraft.world.level.border.WorldBorder.MAX_CENTER_COORDINATE
+
+group int
+   @scope class net.minecraft.gametest.framework.TestCommand
+   net.minecraft.gametest.framework.TestCommand.TEST_NEARBY_SEARCH_RADIUS
+   net.minecraft.gametest.framework.TestCommand.MAX_CLEAR_RADIUS
+group int
+   @scope method net.minecraft.gametest.framework.TestCommand findSelectedTestPositionsAcrossDimensions (Lnet/minecraft/gametest/framework/TestFinder;)Ljava/util/stream/Stream;
+   @scope method net.minecraft.gametest.framework.TestCommand showPos (Lnet/minecraft/commands/CommandSourceStack;Ljava/lang/String;)I
+   net.minecraft.gametest.framework.TestCommand.TEST_FULL_SEARCH_RADIUS
+group int
+   @scope method net.minecraft.gametest.framework.TestCommand verify (Lnet/minecraft/gametest/framework/TestFinder;)I
+   net.minecraft.gametest.framework.TestCommand.VERIFY_TEST_GRID_AXIS_SIZE
+   net.minecraft.gametest.framework.TestCommand.VERIFY_TEST_BATCH_SIZE
+group int
+   @scope method net.minecraft.gametest.framework.TestCommand lambda$register$11 (Lcom/mojang/brigadier/context/CommandContext;)I
+   net.minecraft.gametest.framework.TestCommand.DEFAULT_CLEAR_RADIUS
