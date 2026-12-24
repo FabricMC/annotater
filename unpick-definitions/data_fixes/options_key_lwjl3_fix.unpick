@@ -1,0 +1,5 @@
+unpick v4
+
+group String
+   @scope method net.minecraft.util.datafix.fixes.OptionsKeyLwjgl3Fix makeRule ()Lcom/mojang/datafixers/TypeRewriteRule;
+   net.minecraft.util.datafix.fixes.OptionsKeyLwjgl3Fix.KEY_UNKNOWN
