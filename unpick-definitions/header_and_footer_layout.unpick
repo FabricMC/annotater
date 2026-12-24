@@ -1,0 +1,12 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.gui.layouts.HeaderAndFooterLayout
+   net.minecraft.client.gui.layouts.HeaderAndFooterLayout.CONTENT_MARGIN_TOP
+group int header_and_footer_height
+   net.minecraft.client.gui.layouts.HeaderAndFooterLayout.DEFAULT_HEADER_AND_FOOTER_HEIGHT
+target_method net.minecraft.client.gui.layouts.HeaderAndFooterLayout <init> (Lnet/minecraft/client/gui/screens/Screen;I)V
+   param 1 header_and_footer_height
+target_method net.minecraft.client.gui.layouts.HeaderAndFooterLayout <init> (Lnet/minecraft/client/gui/screens/Screen;II)V
+   param 1 header_and_footer_height
+   param 2 header_and_footer_height

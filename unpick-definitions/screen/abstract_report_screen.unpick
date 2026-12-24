@@ -1,0 +1,7 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.gui.screens.reporting.AbstractReportScreen
+   net.minecraft.client.gui.screens.reporting.AbstractReportScreen.BUTTON_WIDTH
+   net.minecraft.client.gui.screens.reporting.AbstractReportScreen.SCREEN_WIDTH
+   net.minecraft.client.gui.screens.reporting.AbstractReportScreen.SPACING

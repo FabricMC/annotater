@@ -1,0 +1,11 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.client.gui.screens.worldselection.FileFixerProgressScreen init ()V
+   @scope method net.minecraft.client.gui.screens.worldselection.FileFixerProgressScreen extractProgressBar (Lnet/minecraft/client/gui/GuiGraphicsExtractor;IIF)V
+   net.minecraft.client.gui.screens.worldselection.FileFixerProgressScreen.PROGRESS_BAR_WIDTH
+   net.minecraft.client.gui.screens.worldselection.FileFixerProgressScreen.PROGRESS_BAR_WIDTH / 2
+group int
+   @scope class net.minecraft.client.gui.screens.worldselection.FileFixerProgressScreen
+   net.minecraft.client.gui.screens.worldselection.FileFixerProgressScreen.LINE_SPACING
+   net.minecraft.client.gui.screens.worldselection.FileFixerProgressScreen.SECTION_SPACING

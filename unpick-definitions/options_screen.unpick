@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.client.gui.screens.options.OptionsScreen init ()V
+   net.minecraft.client.gui.screens.options.OptionsScreen.COLUMNS

@@ -1,0 +1,13 @@
+unpick v4
+
+# TODO when static final fields are fixed: SLOT_AREA_PADDED = SLOT_AREA + SLOT_PADDING
+group int
+   @scope class net.minecraft.client.gui.screens.debug.GameModeSwitcherScreen$GameModeSlot
+   net.minecraft.client.gui.screens.debug.GameModeSwitcherScreen.SLOT_AREA
+group int
+   @scope class net.minecraft.client.gui.screens.debug.GameModeSwitcherScreen
+   net.minecraft.client.gui.screens.debug.GameModeSwitcherScreen.SLOT_PADDING
+   net.minecraft.client.gui.screens.debug.GameModeSwitcherScreen.SLOT_AREA_PADDED
+group int
+   @scope method net.minecraft.client.gui.screens.debug.GameModeSwitcherScreen extractRenderState (Lnet/minecraft/client/gui/GuiGraphicsExtractor;IIF)V
+   net.minecraft.client.gui.screens.debug.GameModeSwitcherScreen.HELP_TIPS_OFFSET_Y

@@ -1,0 +1,6 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.gui.screens.worldselection.ExperimentsScreen
+   net.minecraft.client.gui.screens.worldselection.ExperimentsScreen.MAIN_CONTENT_WIDTH
+   net.minecraft.client.gui.screens.worldselection.ExperimentsScreen.SCROLL_AREA_MIN_HEIGHT

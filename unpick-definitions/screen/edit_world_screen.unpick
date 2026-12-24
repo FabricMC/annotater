@@ -1,0 +1,8 @@
+unpick v4
+
+# TODO: Once static final fields are fixed, HALF_WIDTH = (DEFAULT_WIDTH - VERTICAL_SPACING) / 2
+group int
+   @scope class net.minecraft.client.gui.screens.worldselection.EditWorldScreen
+   net.minecraft.client.gui.screens.worldselection.EditWorldScreen.DEFAULT_WIDTH
+   net.minecraft.client.gui.screens.worldselection.EditWorldScreen.VERTICAL_SPACING
+   net.minecraft.client.gui.screens.worldselection.EditWorldScreen.HALF_WIDTH
