@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.network.chat.Style withoutShadow ()Lnet/minecraft/network/chat/Style;
+   net.minecraft.network.chat.Style.NO_SHADOW
