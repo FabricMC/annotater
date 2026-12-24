@@ -1,0 +1,11 @@
+unpick v4
+
+group int message_signature_cache_packed_id
+   net.minecraft.network.chat.MessageSignatureCache.NOT_FOUND
+
+target_method net.minecraft.network.chat.MessageSignatureCache pack (Lnet/minecraft/network/chat/MessageSignature;)I
+   return message_signature_cache_packed_id
+
+group int
+   @scope class net.minecraft.network.chat.MessageSignatureCache
+   net.minecraft.network.chat.MessageSignatureCache.DEFAULT_CAPACITY
