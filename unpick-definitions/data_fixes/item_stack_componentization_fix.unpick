@@ -1,0 +1,16 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.util.datafix.fixes.ItemStackComponentizationFix fixItemStack (Lnet/minecraft/util/datafix/fixes/ItemStackComponentizationFix$ItemStackData;Lcom/mojang/serialization/Dynamic;)V
+   net.minecraft.util.datafix.fixes.ItemStackComponentizationFix.HIDE_ENCHANTMENTS
+   net.minecraft.util.datafix.fixes.ItemStackComponentizationFix.HIDE_UNBREAKABLE
+   net.minecraft.util.datafix.fixes.ItemStackComponentizationFix.HIDE_ADDITIONAL
+   net.minecraft.util.datafix.fixes.ItemStackComponentizationFix.HIDE_DYE
+   net.minecraft.util.datafix.fixes.ItemStackComponentizationFix.HIDE_UPGRADES
+group int
+   @scope method net.minecraft.util.datafix.fixes.ItemStackComponentizationFix fixAdventureModeChecks (Lnet/minecraft/util/datafix/fixes/ItemStackComponentizationFix$ItemStackData;Lcom/mojang/serialization/Dynamic;I)V
+   net.minecraft.util.datafix.fixes.ItemStackComponentizationFix.HIDE_CAN_DESTROY
+   net.minecraft.util.datafix.fixes.ItemStackComponentizationFix.HIDE_CAN_PLACE
+group int
+   @scope method net.minecraft.util.datafix.fixes.ItemStackComponentizationFix fixAttributeModifiers (Lnet/minecraft/util/datafix/fixes/ItemStackComponentizationFix$ItemStackData;Lcom/mojang/serialization/Dynamic;I)V
+   net.minecraft.util.datafix.fixes.ItemStackComponentizationFix.HIDE_MODIFIERS

@@ -1,0 +1,6 @@
+unpick v4
+
+group String
+   @scope class net.minecraft.util.datafix.fixes.MergeTerrainChunkStatusFix
+   net.minecraft.util.datafix.fixes.MergeTerrainChunkStatusFix.BEFORE_TERRAIN_STATUS
+   net.minecraft.util.datafix.fixes.MergeTerrainChunkStatusFix.OLD_FINAL_TERRAIN_STATUS

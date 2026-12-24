@@ -1,0 +1,13 @@
+unpick v4
+
+group String
+   @scope class net.minecraft.util.datafix.fixes.WorldGenSettingsFix
+   net.minecraft.util.datafix.fixes.WorldGenSettingsFix.VILLAGE
+   net.minecraft.util.datafix.fixes.WorldGenSettingsFix.DESERT_PYRAMID
+   net.minecraft.util.datafix.fixes.WorldGenSettingsFix.IGLOO
+   net.minecraft.util.datafix.fixes.WorldGenSettingsFix.JUNGLE_TEMPLE
+   net.minecraft.util.datafix.fixes.WorldGenSettingsFix.SWAMP_HUT
+   net.minecraft.util.datafix.fixes.WorldGenSettingsFix.PILLAGER_OUTPOST
+   net.minecraft.util.datafix.fixes.WorldGenSettingsFix.END_CITY
+   net.minecraft.util.datafix.fixes.WorldGenSettingsFix.WOODLAND_MANSION
+   net.minecraft.util.datafix.fixes.WorldGenSettingsFix.OCEAN_MONUMENT

@@ -1,0 +1,10 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.util.datafix.fixes.BitStorageAlignFix
+   net.minecraft.util.datafix.fixes.BitStorageAlignFix.BIT_TO_LONG_SHIFT
+   net.minecraft.util.datafix.fixes.BitStorageAlignFix.HEIGHTMAP_BITS
+   net.minecraft.util.datafix.fixes.BitStorageAlignFix.HEIGHTMAP_SIZE
+group int
+   @scope method net.minecraft.util.datafix.fixes.BitStorageAlignFix addPadding (II[J)[J
+   java.lang.Long.SIZE

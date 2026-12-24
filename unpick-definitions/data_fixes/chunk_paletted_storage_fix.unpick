@@ -1,0 +1,20 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.util.datafix.fixes.ChunkPalettedStorageFix getSideMask (ZZZZ)I
+   net.minecraft.util.datafix.fixes.ChunkPalettedStorageFix.NORTH_WEST_MASK
+   net.minecraft.util.datafix.fixes.ChunkPalettedStorageFix.WEST_MASK
+   net.minecraft.util.datafix.fixes.ChunkPalettedStorageFix.SOUTH_WEST_MASK
+   net.minecraft.util.datafix.fixes.ChunkPalettedStorageFix.SOUTH_MASK
+   net.minecraft.util.datafix.fixes.ChunkPalettedStorageFix.SOUTH_EAST_MASK
+   net.minecraft.util.datafix.fixes.ChunkPalettedStorageFix.EAST_MASK
+   net.minecraft.util.datafix.fixes.ChunkPalettedStorageFix.NORTH_EAST_MASK
+   net.minecraft.util.datafix.fixes.ChunkPalettedStorageFix.NORTH_MASK
+group int
+   @scope class net.minecraft.util.datafix.fixes.ChunkPalettedStorageFix$DataLayer
+   net.minecraft.util.datafix.fixes.ChunkPalettedStorageFix$DataLayer.SIZE
+   net.minecraft.util.datafix.fixes.ChunkPalettedStorageFix$DataLayer.NIBBLE_SIZE
+   net.minecraft.util.datafix.fixes.ChunkPalettedStorageFix$DataLayer.NIBBLE_SIZE * 2
+group int
+   @scope class net.minecraft.util.datafix.fixes.ChunkPalettedStorageFix$Section
+   net.minecraft.util.datafix.fixes.ChunkPalettedStorageFix.SIZE

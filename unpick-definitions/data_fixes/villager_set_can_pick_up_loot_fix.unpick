@@ -1,0 +1,5 @@
+unpick v4
+
+group String
+   @scope class net.minecraft.util.datafix.fixes.VillagerSetCanPickUpLootFix
+   net.minecraft.util.datafix.fixes.VillagerSetCanPickUpLootFix.CAN_PICK_UP_LOOT

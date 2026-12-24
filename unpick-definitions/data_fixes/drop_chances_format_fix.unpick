@@ -1,0 +1,5 @@
+unpick v4
+
+group float
+   @scope class net.minecraft.util.datafix.fixes.DropChancesFormatFix
+   net.minecraft.util.datafix.fixes.DropChancesFormatFix.DEFAULT_CHANCE

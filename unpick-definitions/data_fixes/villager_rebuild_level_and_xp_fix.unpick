@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.util.datafix.fixes.VillagerRebuildLevelAndXpFix lambda$makeRule$1 (Lcom/mojang/datafixers/OpticFinder;Lcom/mojang/datafixers/OpticFinder;Lcom/mojang/datafixers/OpticFinder;Lcom/mojang/datafixers/Typed;)Lcom/mojang/datafixers/Typed;
+   net.minecraft.util.datafix.fixes.VillagerRebuildLevelAndXpFix.TRADES_PER_LEVEL
