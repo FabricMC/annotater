@@ -1,0 +1,15 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.client.gui.contextualbar.ExperienceBar extractBackground (Lnet/minecraft/client/gui/GuiGraphicsExtractor;Lnet/minecraft/client/DeltaTracker;)V
+   @scope method net.minecraft.client.gui.contextualbar.JumpableVehicleBar extractBackground (Lnet/minecraft/client/gui/GuiGraphicsExtractor;Lnet/minecraft/client/DeltaTracker;)V
+   @scope method net.minecraft.client.gui.contextualbar.LocatorBar extractBackground (Lnet/minecraft/client/gui/GuiGraphicsExtractor;Lnet/minecraft/client/DeltaTracker;)V
+   net.minecraft.client.gui.contextualbar.ContextualBar.WIDTH
+   net.minecraft.client.gui.contextualbar.ContextualBar.HEIGHT
+
+group int
+   @scope class net.minecraft.client.gui.contextualbar.LocatorBar
+   net.minecraft.client.gui.contextualbar.LocatorBar.DOT_SIZE
+   net.minecraft.client.gui.contextualbar.LocatorBar.VISIBLE_DEGREE_RANGE
+   net.minecraft.client.gui.contextualbar.LocatorBar.ARROW_WIDTH
+   net.minecraft.client.gui.contextualbar.LocatorBar.ARROW_HEIGHT
