@@ -1,0 +1,8 @@
+unpick v4
+
+group int spectator_menu_slot
+   net.minecraft.client.gui.spectator.categories.SpectatorPage.NO_SELECTION
+target_field net.minecraft.client.gui.spectator.SpectatorMenu selectedSlot I spectator_menu_slot
+group int
+   @scope method net.minecraft.client.gui.spectator.SpectatorMenu getItems ()Ljava/util/List;
+   net.minecraft.client.gui.spectator.SpectatorMenu.MAX_PER_PAGE
