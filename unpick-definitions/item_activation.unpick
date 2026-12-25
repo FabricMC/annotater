@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.player.ItemActivation
+   net.minecraft.client.player.ItemActivation.ANIMATION_LENGTH
