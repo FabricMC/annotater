@@ -1,0 +1,47 @@
+unpick v4
+
+# DEFAULT_MAX_THREADS
+group int
+   @scope method net.minecraft.util.Util getMaxThreads ()I
+   net.minecraft.util.Util.DEFAULT_MAX_THREADS
+
+# LINEAR_LOOKUP_THRESHOLD
+group int
+   @scope method net.minecraft.util.Util createIndexLookup (Ljava/util/List;)Ljava/util/function/ToIntFunction;
+   @scope method net.minecraft.util.Util createIndexIdentityLookup (Ljava/util/List;)Ljava/util/function/ToIntFunction;
+   net.minecraft.util.Util.LINEAR_LOOKUP_THRESHOLD
+
+# NANOS_PER_MILLI
+group long
+   @scope method net.minecraft.util.profiling.FilledProfileResults getProfilerResults (JI)Ljava/lang/String;
+   @scope method net.minecraft.util.Util getMillis ()J
+   net.minecraft.util.Util.NANOS_PER_MILLI
+   
+# MILLIS_PER_SECOND
+group long
+   @strict
+   @scope method net.minecraft.util.Util toMillis (D)J
+   @scope method com.mojang.realmsclient.client.UploadStatus refreshBytesPerSecond ()V
+   @scope method com.mojang.realmsclient.client.worldupload.RealmsWorldUpload requestUploadInfoWithRetries ()Lcom/mojang/realmsclient/dto/UploadInfo;
+   @scope method com.mojang.realmsclient.gui.screens.RealmsDownloadLatestWorldScreen extractDownloadSpeed (Lnet/minecraft/client/gui/GuiGraphicsExtractor;)V
+   @scope method com.mojang.realmsclient.util.RealmsUtil convertToAgePresentation (J)Lnet/minecraft/network/chat/Component;
+   @scope method com.mojang.realmsclient.util.task.LongRunningTask pause (J)V
+   @scope method net.minecraft.client.KeyboardHandler tick ()V
+   @scope method net.minecraft.client.Minecraft renderFrame (Z)V
+   @scope method net.minecraft.client.gui.Hud extractPlayerHealth (Lnet/minecraft/client/gui/GuiGraphicsExtractor;)V
+   @scope method net.minecraft.client.gui.components.SplashRenderer extractRenderState (Lnet/minecraft/client/gui/GuiGraphicsExtractor;ILnet/minecraft/client/gui/Font;F)V
+   @scope method net.minecraft.client.main.Main main ([Ljava/lang/String;)V
+   @scope method net.minecraft.client.renderer.GameRenderer tryTakeScreenshotIfNeeded ()V
+   @scope method net.minecraft.server.Main forceUpgrade (Lnet/minecraft/world/level/storage/LevelStorageSource$LevelStorageAccess;Lcom/mojang/datafixers/DataFixer;ZLjava/util/function/BooleanSupplier;Lnet/minecraft/core/RegistryAccess;Z)V  
+   @scope method net.minecraft.server.rcon.thread.GenericThread stop ()V
+   @scope method net.minecraft.util.worldupdate.UpgradeProgress logProgress ()V
+   @scope method net.minecraft.util.worldupdate.WorldUpgrader work ()V
+   @scope method net.minecraft.world.level.chunk.storage.RegionFile getTimestamp ()I
+   net.minecraft.util.Util.MILLIS_PER_SECOND
+
+# DEFAULT_SAFE_FILE_OPERATION_RETRIES
+group int default_file_operation_retries
+   net.minecraft.util.Util.DEFAULT_SAFE_FILE_OPERATION_RETRIES
+
+target_method net.minecraft.util.Util runWithRetries (ILjava/lang/String;[Ljava/util/function/BooleanSupplier;)Z
+   param 0 default_file_operation_retries
