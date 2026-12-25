@@ -1,0 +1,8 @@
+unpick v4
+
+group float
+   @scope class net.minecraft.client.particle.DragonBreathParticle
+   net.minecraft.client.particle.DragonBreathParticle.COLOR_MIN_RED
+   net.minecraft.client.particle.DragonBreathParticle.COLOR_MIN_BLUE
+   net.minecraft.client.particle.DragonBreathParticle.COLOR_MAX_RED
+   net.minecraft.client.particle.DragonBreathParticle.COLOR_MAX_BLUE

@@ -1,0 +1,14 @@
+unpick v4
+
+group float
+   @scope class net.minecraft.client.particle.GeyserBaseParticle
+   net.minecraft.client.particle.GeyserBaseParticle.BURST_IMPULSE_FACTOR
+   net.minecraft.client.particle.GeyserBaseParticle.PARTICLE_SIZE_BASE
+   net.minecraft.client.particle.GeyserBaseParticle.PARTICLE_SIZE_FACTOR
+   net.minecraft.client.particle.GeyserBaseParticle.FRICTION
+group int
+   @scope class net.minecraft.client.particle.GeyserBaseParticle
+   net.minecraft.client.particle.GeyserBaseParticle.MAX_LIFETIME
+group float
+   @scope method net.minecraft.client.particle.GeyserBaseParticle$Provider createParticle (Lnet/minecraft/core/particles/GeyserBaseParticleOptions;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDDLnet/minecraft/util/RandomSource;)Lnet/minecraft/client/particle/Particle;
+   net.minecraft.client.particle.GeyserBaseParticle.SPAWN_OFFSET_Y

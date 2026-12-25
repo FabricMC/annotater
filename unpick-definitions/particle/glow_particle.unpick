@@ -1,0 +1,14 @@
+unpick v4
+
+group double
+   @scope class net.minecraft.client.particle.GlowParticle$ElectricSparkProvider
+   net.minecraft.client.particle.GlowParticle$ElectricSparkProvider.SPEED_FACTOR
+group double
+   @scope class net.minecraft.client.particle.GlowParticle$ScrapeProvider
+   net.minecraft.client.particle.GlowParticle$ScrapeProvider.SPEED_FACTOR
+group double
+   @scope class net.minecraft.client.particle.GlowParticle$WaxOffProvider
+   net.minecraft.client.particle.GlowParticle$WaxOffProvider.SPEED_FACTOR
+group double
+   @scope class net.minecraft.client.particle.GlowParticle$WaxOnProvider
+   net.minecraft.client.particle.GlowParticle$WaxOnProvider.SPEED_FACTOR
