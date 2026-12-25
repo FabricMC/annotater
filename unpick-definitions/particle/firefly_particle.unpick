@@ -1,0 +1,14 @@
+unpick v4
+
+group float
+   @scope method net.minecraft.client.particle.FireflyParticle getLightCoords (F)I
+   net.minecraft.client.particle.FireflyParticle.PARTICLE_FADE_IN_LIGHT_TIME
+   net.minecraft.client.particle.FireflyParticle.PARTICLE_FADE_OUT_LIGHT_TIME
+group float
+   @scope method net.minecraft.client.particle.FireflyParticle tick ()V
+   net.minecraft.client.particle.FireflyParticle.PARTICLE_FADE_IN_ALPHA_TIME
+   net.minecraft.client.particle.FireflyParticle.PARTICLE_FADE_OUT_ALPHA_TIME
+group int
+   @scope method net.minecraft.client.particle.FireflyParticle$FireflyProvider createParticle (Lnet/minecraft/core/particles/SimpleParticleType;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDDLnet/minecraft/util/RandomSource;)Lnet/minecraft/client/particle/Particle;
+   net.minecraft.client.particle.FireflyParticle.PARTICLE_MIN_LIFETIME
+   net.minecraft.client.particle.FireflyParticle.PARTICLE_MAX_LIFETIME

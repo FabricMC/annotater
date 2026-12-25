@@ -1,0 +1,7 @@
+unpick v4
+
+group float
+   @scope class net.minecraft.client.particle.SulfurBubbleParticle
+   net.minecraft.client.particle.SulfurBubbleParticle.SIZE_END
+   -net.minecraft.client.particle.SulfurBubbleParticle.UPWARDS_SPEED
+   net.minecraft.client.particle.SulfurBubbleParticle.HORIZONTAL_WIGGLING

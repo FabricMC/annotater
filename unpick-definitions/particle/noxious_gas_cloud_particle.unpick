@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.client.particle.NoxiousGasCloudParticle tick ()V
+   net.minecraft.client.particle.NoxiousGasCloudParticle.PARTICLE_TICKS

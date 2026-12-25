@@ -1,0 +1,21 @@
+unpick v4
+
+group float
+   @strict
+   @scope method net.minecraft.client.particle.GeyserPlumeParticle tick ()V
+   net.minecraft.client.particle.GeyserPlumeParticle.MAX_FRICTION
+group float
+   @scope class net.minecraft.client.particle.GeyserPlumeParticle
+   net.minecraft.client.particle.GeyserPlumeParticle.INITIAL_PROPULSION_FACTOR
+   net.minecraft.client.particle.GeyserPlumeParticle.LINEAR_SPRAY_SPREAD
+group float
+   @scope method net.minecraft.client.particle.GeyserPlumeParticle tick ()V
+   net.minecraft.client.particle.GeyserPlumeParticle.GRAVITY_EXPONENT
+   net.minecraft.client.particle.GeyserPlumeParticle.GRADUAL_GRAVITY_FACTOR
+group int
+   @scope method net.minecraft.client.particle.GeyserPlumeParticle tick ()V
+   net.minecraft.client.particle.GeyserPlumeParticle.REMAINING_FRAMES_AFTER_REACHING_MAX_HEIGHT
+group float
+   @scope method net.minecraft.client.particle.GeyserPlumeParticle <init> (Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDDLnet/minecraft/core/particles/GeyserParticleOptions;Lnet/minecraft/client/particle/SpriteSet;)V
+   net.minecraft.client.particle.GeyserPlumeParticle.MIN_SCALE_FACTOR
+   net.minecraft.client.particle.GeyserPlumeParticle.MAX_SCALE_FACTOR

@@ -1,0 +1,10 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.client.particle.GeyserEruptionParticle tick ()V
+   net.minecraft.client.particle.GeyserEruptionParticle.POOF_PARTICLE_FREQUENCY
+   net.minecraft.client.particle.GeyserEruptionParticle.POOF_PARTICLE_AMOUNT
+group float
+   @scope method net.minecraft.client.particle.GeyserEruptionParticle <init> (Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDDLnet/minecraft/core/particles/GeyserParticleOptions;)V
+   net.minecraft.client.particle.GeyserEruptionParticle.BASE_BURST_IMPULSE
+   net.minecraft.client.particle.GeyserEruptionParticle.POOF_BURST_IMPULSE

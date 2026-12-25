@@ -1,0 +1,6 @@
+unpick v4
+
+group float 
+   @scope class net.minecraft.client.particle.ShriekParticle
+   net.minecraft.client.particle.ShriekParticle.MAGICAL_X_ROT
+   -net.minecraft.client.particle.ShriekParticle.MAGICAL_X_ROT
