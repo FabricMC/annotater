@@ -1,0 +1,32 @@
+unpick v4
+
+group String
+    @scope class net.minecraft.world.ContainerHelper
+    @scope class net.minecraft.util.datafix.fixes.ChestedHorsesInventoryZeroIndexingFix
+    @scope class net.minecraft.util.datafix.fixes.ItemStackComponentizationFix
+    @scope class net.minecraft.world.entity.animal.equine.AbstractChestedHorse
+    @scope class net.minecraft.world.level.block.entity.BaseContainerBlockEntity
+    @scope class net.minecraft.world.level.block.entity.CampfireBlockEntity
+    @scope class net.minecraft.world.level.block.entity.ChiseledBookShelfBlockEntity
+    @scope class net.minecraft.world.level.block.entity.ShelfBlockEntity
+    @scope class net.minecraft.util.datafix.schemas.V99   
+    @scope class net.minecraft.util.datafix.schemas.V703
+    @scope class net.minecraft.util.datafix.schemas.V705
+    @scope class net.minecraft.util.datafix.schemas.V808 
+    @scope class net.minecraft.util.datafix.schemas.V1451
+    @scope class net.minecraft.util.datafix.schemas.V1451_3
+    @scope class net.minecraft.util.datafix.schemas.V1458
+    @scope class net.minecraft.util.datafix.schemas.V1460
+    @scope class net.minecraft.util.datafix.schemas.V1920
+    @scope class net.minecraft.util.datafix.schemas.V1929
+    @scope class net.minecraft.util.datafix.schemas.V2501
+    @scope class net.minecraft.util.datafix.schemas.V3082
+    @scope class net.minecraft.util.datafix.schemas.V3204
+    @scope class net.minecraft.util.datafix.schemas.V3808_1
+    @scope class net.minecraft.util.datafix.schemas.V3808_2
+    @scope class net.minecraft.util.datafix.schemas.V4067
+    @scope class net.minecraft.util.datafix.schemas.V4070
+    @scope class net.minecraft.util.datafix.schemas.V4300
+    @scope class net.minecraft.util.datafix.schemas.V4533
+    @scope class net.minecraft.util.datafix.schemas.V4997
+    net.minecraft.world.ContainerHelper.TAG_ITEMS
