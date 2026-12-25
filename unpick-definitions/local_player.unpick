@@ -1,0 +1,36 @@
+unpick v4
+
+group float minor_collision_angle_threshold_radian
+   8 * net.minecraft.util.Mth.DEG_TO_RAD
+target_field net.minecraft.client.player.LocalPlayer MINOR_COLLISION_ANGLE_THRESHOLD_RADIAN D minor_collision_angle_threshold_radian
+group int experience_display_ready_to_set
+   java.lang.Integer.MIN_VALUE + 1
+target_field net.minecraft.client.player.LocalPlayer EXPERIENCE_DISPLAY_READY_TO_SET I experience_display_ready_to_set
+group int
+   @scope method net.minecraft.client.player.LocalPlayer sendPosition ()V
+   net.minecraft.client.player.LocalPlayer.POSITION_REMINDER_INTERVAL
+group int
+   @scope class net.minecraft.client.player.LocalPlayer
+   net.minecraft.client.player.LocalPlayer.WATER_VISION_MAX_TIME
+group double
+   @scope class net.minecraft.client.player.LocalPlayer
+   net.minecraft.client.player.LocalPlayer.SUFFOCATING_COLLISION_CHECK_SCALE
+group float
+   @scope class net.minecraft.client.player.LocalPlayer
+   net.minecraft.client.player.LocalPlayer.MINOR_COLLISION_ANGLE_THRESHOLD_RADIAN
+group int
+   @scope method net.minecraft.client.player.LocalPlayer getWaterVision ()F
+   net.minecraft.client.player.LocalPlayer.WATER_VISION_QUICK_TIME
+   net.minecraft.client.player.LocalPlayer.WATER_VISION_MAX_TIME - net.minecraft.client.player.LocalPlayer.WATER_VISION_QUICK_TIME
+group float
+   @scope method net.minecraft.client.player.LocalPlayer getWaterVision ()F
+   net.minecraft.client.player.LocalPlayer.WATER_VISION_QUICK_PERCENT
+   1 - net.minecraft.client.player.LocalPlayer.WATER_VISION_QUICK_PERCENT
+group float
+   @scope method net.minecraft.client.player.LocalPlayer tickSpinningEffect ()V
+   net.minecraft.client.player.LocalPlayer.PORTAL_SPINNING_SPEED
+   net.minecraft.client.player.LocalPlayer.NAUSEA_SPINNING_SPEED
+group int
+   @scope method net.minecraft.client.player.LocalPlayer setExperienceDisplayStartTickToTickCount ()V
+   net.minecraft.client.player.LocalPlayer.EXPERIENCE_DISPLAY_UNREADY_TO_SET
+   net.minecraft.client.player.LocalPlayer.EXPERIENCE_DISPLAY_READY_TO_SET
