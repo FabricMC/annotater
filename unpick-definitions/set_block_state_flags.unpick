@@ -34,3 +34,7 @@ target_method net.minecraft.world.level.LevelWriter setBlock (Lnet/minecraft/cor
 	param 2 set_block_state_flags
 target_method net.minecraft.world.level.LevelWriter setBlock (Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;II)Z
 	param 2 set_block_state_flags
+target_method net.minecraft.commands.arguments.blocks.BlockInput place (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;I)Z
+	param 2 set_block_state_flags
+target_method net.minecraft.world.level.levelgen.structure.templatesystem.StructureTemplate placeInWorld (Lnet/minecraft/world/level/ServerLevelAccessor;Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructurePlaceSettings;Lnet/minecraft/util/RandomSource;I)Z
+	param 5 set_block_state_flags
