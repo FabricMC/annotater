@@ -36,7 +36,7 @@ CLASS net/minecraft/world/entity/Entity
 		COMMENT
 		COMMENT Additionally, [net.minecraft.world.level.gameevent.GameEvent#ENTITY_DIE] is broadcast.
 	METHOD markHurt ()V
-		COMMENT Mark that this entity's velocity should be synchronized to the client.
+		COMMENT Mark that this entity has taken damage to perform related actions, such as marking this entity to sync its velocity to clients tracking it.
 	METHOD setDeltaMovement (DDD)V
 		COMMENT Set the velocity of this entity on each axis.
 		COMMENT @see #markHurt()
