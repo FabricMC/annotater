@@ -1,0 +1,5 @@
+unpick v4
+
+group long
+   @scope class net.minecraft.server.dedicated.ServerWatchdog
+   net.minecraft.server.dedicated.ServerWatchdog.MAX_SHUTDOWN_TIME
