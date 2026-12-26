@@ -1,0 +1,5 @@
+unpick v4
+
+group float
+   @scope method net.minecraft.client.renderer.blockentity.ShelfRenderer submitItem (Lnet/minecraft/client/renderer/blockentity/state/ShelfRenderState;Lnet/minecraft/client/renderer/item/ItemStackRenderState;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/SubmitNodeCollector;IF)V
+   net.minecraft.client.renderer.blockentity.ShelfRenderer.ITEM_SIZE

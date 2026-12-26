@@ -1,0 +1,8 @@
+unpick v4
+
+# TODO: Figure out where 0.015625 is coming from
+group float
+   @scope method net.minecraft.client.renderer.blockentity.HangingSignRenderer textTransformation (FZ)Lcom/mojang/math/Transformation;
+   0.015625F * net.minecraft.client.renderer.blockentity.HangingSignRenderer.TEXT_RENDER_SCALE
+   -0.015625F * net.minecraft.client.renderer.blockentity.HangingSignRenderer.TEXT_RENDER_SCALE
+   

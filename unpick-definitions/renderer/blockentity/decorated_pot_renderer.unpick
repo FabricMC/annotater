@@ -1,0 +1,14 @@
+unpick v4
+
+group String
+   @scope class net.minecraft.client.renderer.blockentity.DecoratedPotRenderer
+   net.minecraft.client.renderer.blockentity.DecoratedPotRenderer.NECK
+   net.minecraft.client.renderer.blockentity.DecoratedPotRenderer.FRONT
+   net.minecraft.client.renderer.blockentity.DecoratedPotRenderer.BACK
+   net.minecraft.client.renderer.blockentity.DecoratedPotRenderer.LEFT
+   net.minecraft.client.renderer.blockentity.DecoratedPotRenderer.RIGHT
+   net.minecraft.client.renderer.blockentity.DecoratedPotRenderer.TOP
+   net.minecraft.client.renderer.blockentity.DecoratedPotRenderer.BOTTOM
+group float
+   @scope class net.minecraft.client.renderer.blockentity.DecoratedPotRenderer
+   net.minecraft.client.renderer.blockentity.DecoratedPotRenderer.WOBBLE_AMPLITUDE
