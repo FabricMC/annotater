@@ -1,0 +1,8 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.client.renderer.blockentity.AbstractSignRenderer getDarkColor (Lnet/minecraft/world/level/block/entity/SignText;)I
+   net.minecraft.client.renderer.blockentity.AbstractSignRenderer.BLACK_TEXT_OUTLINE_COLOR
+group int
+   @scope method net.minecraft.client.renderer.blockentity.AbstractSignRenderer submitSignText (Lnet/minecraft/client/renderer/blockentity/state/SignRenderState;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/SubmitNodeCollector;Lnet/minecraft/world/level/block/entity/SignText;)V
+   net.minecraft.world.level.block.entity.SignText.LINES
