@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.util.datafix.fixes.ChunkProtoTickListFix createTick (Lcom/mojang/serialization/Dynamic;Ljava/util/function/Supplier;IIIILjava/util/function/Function;)Lcom/mojang/serialization/Dynamic;
+   net.minecraft.util.datafix.fixes.ChunkProtoTickListFix.SECTION_WIDTH

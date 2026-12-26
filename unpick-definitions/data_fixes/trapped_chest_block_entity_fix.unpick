@@ -1,0 +1,11 @@
+unpick v4
+
+group int trapped_chest_block_entity_fix_size
+   1 << net.minecraft.util.datafix.fixes.TrappedChestBlockEntityFix.SIZE
+
+target_field net.minecraft.util.datafix.fixes.TrappedChestBlockEntityFix SIZE I trapped_chest_block_entity_fix_size
+
+group int
+   @scope class net.minecraft.util.datafix.fixes.TrappedChestBlockEntityFix
+   net.minecraft.util.datafix.fixes.TrappedChestBlockEntityFix.SIZE
+   net.minecraft.util.datafix.fixes.TrappedChestBlockEntityFix.SIZE_BITS

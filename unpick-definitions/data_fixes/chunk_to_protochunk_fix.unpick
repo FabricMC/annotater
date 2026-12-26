@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.util.datafix.fixes.ChunkToProtochunkFix
+   net.minecraft.util.datafix.fixes.ChunkToProtochunkFix.NUM_SECTIONS

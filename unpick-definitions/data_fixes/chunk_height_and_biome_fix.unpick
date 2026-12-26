@@ -1,0 +1,22 @@
+unpick v4
+
+group String
+   @scope class net.minecraft.util.datafix.fixes.ChunkHeightAndBiomeFix
+   net.minecraft.util.datafix.fixes.ChunkHeightAndBiomeFix.DATAFIXER_CONTEXT_TAG
+   net.minecraft.util.datafix.fixes.ChunkHeightAndBiomeFix.NAME
+group int
+   @scope class net.minecraft.util.datafix.fixes.ChunkHeightAndBiomeFix
+   net.minecraft.util.datafix.fixes.ChunkHeightAndBiomeFix.NEW_MIN_SECTION_Y
+   net.minecraft.util.datafix.fixes.ChunkHeightAndBiomeFix.BIOME_CONTAINER_TOP_LAYER_OFFSET
+group int
+   @scope method net.minecraft.util.datafix.fixes.ChunkHeightAndBiomeFix padPaletteEntries (Lcom/mojang/serialization/Dynamic;Lcom/mojang/serialization/Dynamic;Ljava/util/List;)Lcom/mojang/serialization/Dynamic;
+   net.minecraft.util.datafix.fixes.ChunkHeightAndBiomeFix.BLOCKS_PER_SECTION
+   java.lang.Long.SIZE
+group int
+   @scope method net.minecraft.util.datafix.fixes.ChunkHeightAndBiomeFix lambda$updateCarvingMasks$0 (IILcom/mojang/serialization/Dynamic;Lcom/mojang/datafixers/util/Pair;)Lcom/mojang/datafixers/util/Pair;
+   net.minecraft.util.datafix.fixes.ChunkHeightAndBiomeFix.LONGS_PER_SECTION
+group int
+   @scope method net.minecraft.util.datafix.fixes.ChunkHeightAndBiomeFix lambda$getFixedHeightmap$0 (J)J
+   net.minecraft.util.datafix.fixes.ChunkHeightAndBiomeFix.HEIGHTMAP_BITS
+   net.minecraft.util.datafix.fixes.ChunkHeightAndBiomeFix.HEIGHTMAP_OFFSET
+   net.minecraft.util.datafix.fixes.ChunkHeightAndBiomeFix.HEIGHTMAP_MASK

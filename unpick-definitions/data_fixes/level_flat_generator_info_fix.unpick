@@ -1,0 +1,6 @@
+unpick v4
+
+group String
+   @scope class net.minecraft.util.datafix.fixes.LevelFlatGeneratorInfoFix
+   net.minecraft.util.datafix.fixes.LevelFlatGeneratorInfoFix.GENERATOR_OPTIONS
+   net.minecraft.util.datafix.fixes.LevelFlatGeneratorInfoFix.DEFAULT

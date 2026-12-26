@@ -1,0 +1,11 @@
+unpick v4
+
+group long chunk_coord_mask
+   (1L << net.minecraft.util.datafix.fixes.ChunkTicketUnpackPosFix.CHUNK_COORD_BITS) - 1L
+target_field net.minecraft.util.datafix.fixes.ChunkTicketUnpackPosFix CHUNK_COORD_MASK J chunk_coord_mask
+group int
+   @scope class net.minecraft.util.datafix.fixes.ChunkTicketUnpackPosFix
+   net.minecraft.util.datafix.fixes.ChunkTicketUnpackPosFix.CHUNK_COORD_BITS
+group long
+   @scope class net.minecraft.util.datafix.fixes.ChunkTicketUnpackPosFix
+   net.minecraft.util.datafix.fixes.ChunkTicketUnpackPosFix.CHUNK_COORD_MASK

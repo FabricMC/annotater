@@ -1,0 +1,6 @@
+unpick v4
+
+group double
+   @scope class net.minecraft.util.datafix.fixes.VillagerFollowRangeFix
+   net.minecraft.util.datafix.fixes.VillagerFollowRangeFix.ORIGINAL_VALUE
+   net.minecraft.util.datafix.fixes.VillagerFollowRangeFix.NEW_BASE_VALUE

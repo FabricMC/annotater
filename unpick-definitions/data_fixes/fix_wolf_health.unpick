@@ -1,0 +1,6 @@
+unpick v4
+
+group String
+   @scope class net.minecraft.util.datafix.fixes.FixWolfHealth
+   net.minecraft.util.datafix.fixes.FixWolfHealth.WOLF_ID
+   net.minecraft.util.datafix.fixes.FixWolfHealth.WOLF_HEALTH

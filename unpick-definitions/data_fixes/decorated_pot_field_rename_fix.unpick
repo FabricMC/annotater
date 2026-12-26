@@ -1,0 +1,5 @@
+unpick v4
+
+group String
+   @scope class net.minecraft.util.datafix.fixes.DecoratedPotFieldRenameFix
+   net.minecraft.util.datafix.fixes.DecoratedPotFieldRenameFix.DECORATED_POT_ID
