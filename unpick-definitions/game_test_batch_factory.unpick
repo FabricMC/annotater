@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.gametest.framework.GameTestBatchFactory
+   net.minecraft.gametest.framework.GameTestBatchFactory.MAX_TESTS_PER_BATCH
