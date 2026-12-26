@@ -1,0 +1,6 @@
+unpick v4
+
+group int condition_trigger_time
+   net.minecraft.gametest.framework.GameTestSequence$Condition.NOT_TRIGGERED
+
+target_field net.minecraft.gametest.framework.GameTestSequence$Condition triggerTime I condition_trigger_time
