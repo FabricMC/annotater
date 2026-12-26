@@ -1,0 +1,5 @@
+unpick v4
+
+group float
+   @scope class net.minecraft.client.renderer.blockentity.CampfireRenderer
+   net.minecraft.client.renderer.blockentity.CampfireRenderer.SIZE

@@ -1,0 +1,12 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.renderer.blockentity.BeaconRenderer
+   net.minecraft.client.renderer.blockentity.BeaconRenderer.MAX_RENDER_Y
+group float
+   @scope class net.minecraft.client.renderer.blockentity.BeaconRenderer
+   net.minecraft.client.renderer.blockentity.BeaconRenderer.BEAM_SCALE_THRESHOLD
+group float
+   @scope method net.minecraft.client.renderer.blockentity.BeaconRenderer submitBeaconBeam (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/SubmitNodeCollector;FFIII)V
+   net.minecraft.client.renderer.blockentity.BeaconRenderer.SOLID_BEAM_RADIUS
+   net.minecraft.client.renderer.blockentity.BeaconRenderer.BEAM_GLOW_RADIUS
