@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.gui.layouts.HeaderAndFooterLayout
+   net.minecraft.client.gui.layouts.HeaderAndFooterLayout.CONTENT_MARGIN_TOP
