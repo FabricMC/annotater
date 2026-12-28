@@ -1,0 +1,6 @@
+unpick v4
+
+group int   
+   @scope class net.minecraft.network.chat.LastSeenMessages$Packed
+   @scope class net.minecraft.network.chat.LastSeenMessages$Update
+   net.minecraft.network.chat.LastSeenMessages.LAST_SEEN_MESSAGES_MAX_LENGTH
