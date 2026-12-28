@@ -1,0 +1,6 @@
+unpick v4
+
+group String
+   @scope class net.minecraft.gametest.framework.GameTestMainUtil
+   net.minecraft.gametest.framework.GameTestMainUtil.DEFAULT_UNIVERSE_DIR
+   net.minecraft.gametest.framework.GameTestMainUtil.LEVEL_NAME
