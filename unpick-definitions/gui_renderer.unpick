@@ -1,0 +1,10 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.client.gui.render.GuiRenderer draw ()V
+   net.minecraft.client.gui.render.GuiRenderer.GUI_Z_NEAR
+   net.minecraft.client.gui.render.GuiRenderer.GUI_Z_NEAR + net.minecraft.client.gui.render.GuiRenderer.MAX_GUI_Z
+   -(net.minecraft.client.gui.render.GuiRenderer.GUI_Z_NEAR + net.minecraft.client.gui.render.GuiRenderer.MAX_GUI_Z)
+group int
+   @scope class net.minecraft.client.gui.render.GuiRenderer
+   net.minecraft.client.gui.render.GuiRenderer.DEFAULT_ITEM_SIZE
