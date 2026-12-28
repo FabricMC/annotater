@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.core.dispenser.DefaultDispenseItemBehavior
+   net.minecraft.core.dispenser.DefaultDispenseItemBehavior.DEFAULT_ACCURACY
