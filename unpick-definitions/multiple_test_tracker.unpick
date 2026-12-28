@@ -1,0 +1,9 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.gametest.framework.MultipleTestTracker
+   net.minecraft.gametest.framework.MultipleTestTracker.NOT_STARTED_TEST_CHAR
+   net.minecraft.gametest.framework.MultipleTestTracker.ONGOING_TEST_CHAR
+   net.minecraft.gametest.framework.MultipleTestTracker.SUCCESSFUL_TEST_CHAR
+   net.minecraft.gametest.framework.MultipleTestTracker.FAILED_OPTIONAL_TEST_CHAR
+   net.minecraft.gametest.framework.MultipleTestTracker.FAILED_REQUIRED_TEST_CHAR
