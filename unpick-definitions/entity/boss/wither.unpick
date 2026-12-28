@@ -2,4 +2,5 @@ unpick v4
 
 group int
    @scope class net.minecraft.world.entity.boss.wither.WitherBoss
+   @scope method net.minecraft.client.renderer.entity.WitherBossRenderer scale (Lnet/minecraft/client/renderer/entity/state/WitherRenderState;Lcom/mojang/blaze3d/vertex/PoseStack;)V
    net.minecraft.world.entity.boss.wither.WitherBoss.INVULNERABLE_TICKS

@@ -1,0 +1,5 @@
+unpick v4
+
+group double
+   @scope class net.minecraft.client.renderer.entity.FishingHookRenderer
+   net.minecraft.client.renderer.entity.FishingHookRenderer.VIEW_BOBBING_SCALE

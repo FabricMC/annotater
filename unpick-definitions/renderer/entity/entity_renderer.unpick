@@ -1,0 +1,9 @@
+unpick v4
+
+group float
+   @scope method net.minecraft.client.renderer.entity.EntityRenderer extractShadow (Lnet/minecraft/client/renderer/entity/state/EntityRenderState;Lnet/minecraft/client/Minecraft;Lnet/minecraft/world/level/Level;)V
+   net.minecraft.client.renderer.entity.EntityRenderer.SHADOW_POWER_FALLOFF_Y
+   net.minecraft.client.renderer.entity.EntityRenderer.MAX_SHADOW_RADIUS
+group float
+   @scope method net.minecraft.client.renderer.entity.EntityRenderer submitNameDisplay (Lnet/minecraft/client/renderer/entity/state/EntityRenderState;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/SubmitNodeCollector;Lnet/minecraft/client/renderer/state/level/CameraRenderState;I)V
+   net.minecraft.client.renderer.entity.EntityRenderer.NAMETAG_SCALE
