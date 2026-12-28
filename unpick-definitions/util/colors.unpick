@@ -233,6 +233,10 @@ target_method net.minecraft.gizmos.PointGizmo <init> (Lnet/minecraft/world/phys/
 
 target_method net.minecraft.gizmos.TextGizmo$Style <init> (IFLjava/util/OptionalDouble;)V
    param 0 argb_color
+target_method net.minecraft.gizmos.TextGizmo$Style forColorAndCentered (I)Lnet/minecraft/gizmos/TextGizmo$Style;
+   param 0 argb_color
+target_method net.minecraft.gizmos.TextGizmo$Style forColor (I)Lnet/minecraft/gizmos/TextGizmo$Style;
+   param 0 argb_color
 
 target_method net.minecraft.gizmos.GizmoStyle stroke (I)Lnet/minecraft/gizmos/GizmoStyle;
    param 0 argb_color
@@ -243,6 +247,21 @@ target_method net.minecraft.gizmos.GizmoStyle fill (I)Lnet/minecraft/gizmos/Gizm
 target_method net.minecraft.gizmos.GizmoStyle strokeAndFill (IFI)Lnet/minecraft/gizmos/GizmoStyle;
    param 0 argb_color
    param 2 argb_color
+
+target_method net.minecraft.gizmos.Gizmos line (Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;I)Lnet/minecraft/gizmos/GizmoProperties;
+   param 2 argb_color
+target_method net.minecraft.gizmos.Gizmos line (Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;IF)Lnet/minecraft/gizmos/GizmoProperties;
+   param 2 argb_color
+target_method net.minecraft.gizmos.Gizmos arrow (Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;I)Lnet/minecraft/gizmos/GizmoProperties;
+   param 2 argb_color
+target_method net.minecraft.gizmos.Gizmos arrow (Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;IF)Lnet/minecraft/gizmos/GizmoProperties;
+   param 2 argb_color
+target_method net.minecraft.gizmos.Gizmos point (Lnet/minecraft/world/phys/Vec3;IF)Lnet/minecraft/gizmos/GizmoProperties;
+   param 1 argb_color
+target_method net.minecraft.gizmos.Gizmos billboardTextOverBlock (Ljava/lang/String;Lnet/minecraft/core/BlockPos;IIF)Lnet/minecraft/gizmos/GizmoProperties;
+   param 3 argb_color
+target_method net.minecraft.gizmos.Gizmos billboardTextOverMob (Lnet/minecraft/world/entity/Entity;ILjava/lang/String;IF)Lnet/minecraft/gizmos/GizmoProperties;
+   param 3 argb_color
 
 # Misc
 target_method net.minecraft.client.data.models.model.ItemModelUtils constantTint (I)Lnet/minecraft/client/color/item/ItemTintSource;
@@ -344,6 +363,23 @@ target_method net.minecraft.client.renderer.OrderedSubmitNodeCollector submitSha
    param 3 argb_color
 target_method net.minecraft.client.renderer.OrderedSubmitNodeCollector submitItem (Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/world/item/ItemDisplayContext;III[ILnet/minecraft/client/resources/model/geometry/ItemQuads;Lnet/minecraft/client/renderer/item/ItemStackRenderState$FoilType;)V
    param 4 argb_color
+
+target_method net.minecraft.client.renderer.debug.GameTestBlockHighlightRenderer$Marker <init> (ILjava/lang/String;J)V
+   param 0 argb_color
+
+target_method net.minecraft.client.renderer.debug.PoiDebugRenderer renderTextOverPoi (Ljava/lang/String;Lnet/minecraft/util/debug/DebugPoiInfo;II)V
+   param 3 argb_color
+
+target_method net.minecraft.client.renderer.debug.RaidDebugRenderer renderTextOverBlock (Ljava/lang/String;Lnet/minecraft/core/BlockPos;I)V
+   param 2 argb_color
+
+target_method net.minecraft.client.renderer.debug.SolidFaceRenderer addFaceIfSturdy (Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/Direction;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;I)V
+   param 6 argb_color
+
+target_method net.minecraft.client.renderer.debug.SupportBlockRenderer drawHighlights (Lnet/minecraft/world/entity/Entity;Ljava/util/function/DoubleSupplier;I)V
+   param 2 argb_color
+target_method net.minecraft.client.renderer.debug.SupportBlockRenderer highlightPosition (Lnet/minecraft/core/BlockPos;DI)V
+   param 2 argb_color
 
 # These technically accept RGB colors, not ARGB;
 # however, it ignores the alpha part, so there is no problem passing ARGB.

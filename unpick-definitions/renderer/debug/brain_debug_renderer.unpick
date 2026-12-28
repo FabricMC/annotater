@@ -1,0 +1,17 @@
+unpick v4
+
+group int argb_color
+   @scope class net.minecraft.client.renderer.debug.BrainDebugRenderer
+   net.minecraft.client.renderer.debug.BrainDebugRenderer.CYAN
+   net.minecraft.client.renderer.debug.BrainDebugRenderer.GRAY
+   net.minecraft.client.renderer.debug.BrainDebugRenderer.PINK
+   net.minecraft.client.renderer.debug.BrainDebugRenderer.ORANGE
+
+group int
+   @scope class net.minecraft.client.renderer.debug.BrainDebugRenderer
+   net.minecraft.client.renderer.debug.BrainDebugRenderer.MAX_RENDER_DIST_FOR_BRAIN_INFO
+   net.minecraft.client.renderer.debug.BrainDebugRenderer.MAX_TARGETING_DIST
+group float
+   @scope class net.minecraft.client.renderer.debug.BrainDebugRenderer
+   net.minecraft.client.renderer.debug.BrainDebugRenderer.TEXT_SCALE
+   net.minecraft.client.renderer.debug.BrainDebugRenderer.TEXT_SCALE * 1.5F

@@ -1,0 +1,6 @@
+unpick v4
+
+group float
+   @scope class net.minecraft.client.renderer.debug.ChunkBorderRenderer
+   net.minecraft.client.renderer.debug.ChunkBorderRenderer.THICK_WIDTH
+   net.minecraft.client.renderer.debug.ChunkBorderRenderer.THIN_WIDTH

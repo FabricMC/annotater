@@ -1,0 +1,6 @@
+unpick v4
+
+group float
+   @scope class net.minecraft.client.renderer.debug.PathfindingRenderer
+   net.minecraft.client.renderer.debug.PathfindingRenderer.MAX_RENDER_DIST
+   net.minecraft.client.renderer.debug.PathfindingRenderer.TEXT_SCALE

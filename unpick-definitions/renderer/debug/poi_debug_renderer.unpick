@@ -1,0 +1,11 @@
+unpick v4
+
+group int argb_color
+   @scope class net.minecraft.client.renderer.debug.PoiDebugRenderer
+   net.minecraft.client.renderer.debug.PoiDebugRenderer.ORANGE
+group int
+   @scope class net.minecraft.client.renderer.debug.PoiDebugRenderer
+   net.minecraft.client.renderer.debug.PoiDebugRenderer.MAX_RENDER_DIST_FOR_POI_INFO
+group float
+   @scope class net.minecraft.client.renderer.debug.PoiDebugRenderer
+   net.minecraft.client.renderer.debug.PoiDebugRenderer.TEXT_SCALE
