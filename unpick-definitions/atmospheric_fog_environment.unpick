@@ -1,0 +1,7 @@
+unpick v4
+
+group float
+   @scope class net.minecraft.client.renderer.fog.environment.AtmosphericFogEnvironment
+   net.minecraft.client.renderer.fog.environment.AtmosphericFogEnvironment.MIN_RAIN_FOG_SKY_LIGHT
+   net.minecraft.client.renderer.fog.environment.AtmosphericFogEnvironment.RAIN_FOG_START_OFFSET
+   net.minecraft.client.renderer.fog.environment.AtmosphericFogEnvironment.RAIN_FOG_END_OFFSET
