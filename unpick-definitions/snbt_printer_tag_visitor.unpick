@@ -1,0 +1,11 @@
+unpick v4
+
+group String
+   @scope class net.minecraft.nbt.SnbtPrinterTagVisitor
+   net.minecraft.nbt.SnbtPrinterTagVisitor.LIST_OPEN
+   net.minecraft.nbt.SnbtPrinterTagVisitor.LIST_CLOSE
+   net.minecraft.nbt.SnbtPrinterTagVisitor.LIST_TYPE_SEPARATOR
+   net.minecraft.nbt.SnbtPrinterTagVisitor.ELEMENT_SPACING
+   net.minecraft.nbt.SnbtPrinterTagVisitor.STRUCT_OPEN
+   net.minecraft.nbt.SnbtPrinterTagVisitor.STRUCT_CLOSE
+   net.minecraft.nbt.SnbtPrinterTagVisitor.NEWLINE
