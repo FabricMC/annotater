@@ -92,10 +92,6 @@ group int
    net.minecraft.world.entity.npc.wanderingtrader.WanderingTraderSpawner.MIN_SPAWN_CHANCE
 
 group int
-   @scope method net.minecraft.client.tutorial.CraftPlanksTutorialStep tick ()V
-   net.minecraft.client.tutorial.CraftPlanksTutorialStep.HINT_DELAY
-
-group int
    @scope method net.minecraft.world.entity.ai.behavior.CrossbowAttack <init> ()V
    net.minecraft.world.entity.ai.behavior.CrossbowAttack.TIMEOUT
 

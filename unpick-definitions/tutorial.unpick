@@ -1,0 +1,26 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.client.tutorial.CraftPlanksTutorialStep tick ()V
+   net.minecraft.client.tutorial.CraftPlanksTutorialStep.HINT_DELAY
+
+group int
+   @scope method net.minecraft.client.tutorial.FindTreeTutorialStepInstance tick ()V
+   net.minecraft.client.tutorial.FindTreeTutorialStepInstance.HINT_DELAY
+
+group int
+   @scope method net.minecraft.client.tutorial.MovementTutorialStepInstance tick ()V
+   net.minecraft.client.tutorial.MovementTutorialStepInstance.MOVE_HINT_DELAY
+   net.minecraft.client.tutorial.MovementTutorialStepInstance.LOOK_HINT_DELAY
+group int incomplete
+   net.minecraft.client.tutorial.MovementTutorialStepInstance.INCOMPLETE
+target_field net.minecraft.client.tutorial.MovementTutorialStepInstance moveCompleted I incomplete
+target_field net.minecraft.client.tutorial.MovementTutorialStepInstance lookCompleted I incomplete
+
+group int
+   @scope method net.minecraft.client.tutorial.OpenInventoryTutorialStep tick ()V
+   net.minecraft.client.tutorial.OpenInventoryTutorialStep.HINT_DELAY
+
+group int
+   @scope method net.minecraft.client.tutorial.PunchTreeTutorialStepInstance tick ()V
+   net.minecraft.client.tutorial.PunchTreeTutorialStepInstance.HINT_DELAY
