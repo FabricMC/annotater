@@ -1,0 +1,6 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.telemetry.events.AggregatedTelemetryEvent
+   net.minecraft.client.telemetry.events.AggregatedTelemetryEvent.SAMPLE_INTERVAL_MS
+   net.minecraft.client.telemetry.events.AggregatedTelemetryEvent.SAMPLES_PER_EVENT

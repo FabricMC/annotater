@@ -1,0 +1,7 @@
+unpick v4
+
+group int world_unload_event_game_time
+   @scope class net.minecraft.client.telemetry.events.WorldUnloadEvent
+   net.minecraft.client.telemetry.events.WorldUnloadEvent.NOT_TRACKING_TIME
+
+target_field net.minecraft.client.telemetry.events.WorldUnloadEvent lastGameTime J world_unload_event_game_time
