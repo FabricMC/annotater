@@ -20,6 +20,8 @@ group String
    @scope method net.minecraft.nbt.NbtUtils addDataVersion (Lnet/minecraft/world/level/storage/ValueOutput;I)V
    @scope method net.minecraft.nbt.NbtUtils getDataVersion (Lnet/minecraft/nbt/CompoundTag;I)I
    @scope method net.minecraft.nbt.NbtUtils getDataVersion (Lcom/mojang/serialization/Dynamic;I)I
+   @scope method net.minecraft.world.level.levelgen.structure.StructureCheck tryLoadFromStorage (Lnet/minecraft/world/level/ChunkPos;Lnet/minecraft/world/level/levelgen/structure/Structure;Z)Lnet/minecraft/world/level/levelgen/structure/StructureCheckResult;
+   @scope class net.minecraft.util.datafix.DataFixTypes$1
    net.minecraft.SharedConstants.DATA_VERSION_TAG
 
 
