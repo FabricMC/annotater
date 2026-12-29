@@ -106,7 +106,7 @@ const customRules: Rule[] = [
 ];
 
 const results = await markdownlint.lint({
-  strings, 
+  strings,
   frontMatter: null,
   config,
   customRules,
