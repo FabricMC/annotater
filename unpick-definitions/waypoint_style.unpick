@@ -1,0 +1,10 @@
+unpick v4
+
+group String
+   @scope class net.minecraft.client.resources.WaypointStyle
+   net.minecraft.client.resources.WaypointStyle.ICON_LOCATION_PREFIX
+
+group int
+   @scope class net.minecraft.client.resources.WaypointStyle
+   net.minecraft.client.resources.WaypointStyle.DEFAULT_NEAR_DISTANCE
+   net.minecraft.client.resources.WaypointStyle.DEFAULT_FAR_DISTANCE
