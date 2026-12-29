@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.client.Minecraft runTick (Z)V
+   net.minecraft.client.Minecraft.MAX_TICKS_PER_UPDATE
