@@ -1,0 +1,18 @@
+unpick v4
+
+group float
+   @scope method net.minecraft.client.sounds.SoundEngine calculatePitch (Lnet/minecraft/client/resources/sounds/SoundInstance;)F
+   net.minecraft.client.sounds.SoundEngine.PITCH_MIN
+   net.minecraft.client.sounds.SoundEngine.PITCH_MAX
+group float
+   @scope method net.minecraft.client.sounds.SoundEngine calculateVolume (FLnet/minecraft/sounds/SoundSource;)F
+   net.minecraft.client.sounds.SoundEngine.VOLUME_MIN
+   net.minecraft.client.sounds.SoundEngine.VOLUME_MAX
+group int
+   @scope class net.minecraft.client.sounds.SoundEngine
+   net.minecraft.client.sounds.SoundEngine.MIN_SOURCE_LIFETIME
+   net.minecraft.client.sounds.SoundEngine.LOOPING_SOUND_SUBTITLE_INTERVAL_TICKS
+group String
+   @scope class net.minecraft.client.sounds.SoundEngine
+   @scope method net.minecraft.client.sounds.WeighedSoundEvents <init> (Lnet/minecraft/resources/Identifier;Ljava/lang/String;)V
+   net.minecraft.client.sounds.SoundEngine.MISSING_SOUND
