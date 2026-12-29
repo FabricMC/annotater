@@ -1,0 +1,5 @@
+unpick v4
+
+group float
+   @scope class net.minecraft.client.renderer.extract.LevelExtractor
+   net.minecraft.client.renderer.extract.LevelExtractor.CHUNK_VISIBILITY_THRESHOLD
