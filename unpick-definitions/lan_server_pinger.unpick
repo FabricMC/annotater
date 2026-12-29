@@ -1,0 +1,9 @@
+unpick v4
+
+group String
+   @scope class net.minecraft.client.server.LanServerPinger
+   net.minecraft.client.server.LanServerPinger.MULTICAST_GROUP
+group int
+   @scope class net.minecraft.client.server.LanServerPinger
+   net.minecraft.client.server.LanServerPinger.PING_PORT
+   net.minecraft.client.server.LanServerPinger.PING_INTERVAL
