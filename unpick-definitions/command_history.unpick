@@ -1,0 +1,8 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.CommandHistory
+   net.minecraft.client.CommandHistory.MAX_PERSISTED_COMMAND_HISTORY
+group String
+   @scope class net.minecraft.client.CommandHistory
+   net.minecraft.client.CommandHistory.PERSISTED_COMMANDS_FILE_NAME
