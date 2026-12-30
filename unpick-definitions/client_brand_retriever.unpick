@@ -1,0 +1,5 @@
+unpick v4
+
+group String
+   @scope class net.minecraft.client.ClientBrandRetriever
+   net.minecraft.client.ClientBrandRetriever.VANILLA_NAME
