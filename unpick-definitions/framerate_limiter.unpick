@@ -1,0 +1,12 @@
+unpick v4
+
+group double
+   @scope class net.minecraft.client.FramerateLimiter
+   net.minecraft.client.FramerateLimiter.OVERSHOOT_SMOOTHING
+   1 - net.minecraft.client.FramerateLimiter.OVERSHOOT_SMOOTHING
+group long
+   @scope class net.minecraft.client.FramerateLimiter
+   net.minecraft.client.FramerateLimiter.MAX_CURRENT_OVERSHOOT_NS
+   net.minecraft.client.FramerateLimiter.MAX_AVERAGE_OVERSHOOT_NS
+   net.minecraft.client.FramerateLimiter.ONE_SECOND_IN_NANOSECONDS
+   net.minecraft.client.FramerateLimiter.SPIN_SAFETY_BUFFER_NS
