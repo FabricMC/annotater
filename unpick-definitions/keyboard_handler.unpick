@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.client.KeyboardHandler tick ()V
+   net.minecraft.client.KeyboardHandler.DEBUG_CRASH_TIME
