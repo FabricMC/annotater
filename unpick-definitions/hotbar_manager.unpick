@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.HotbarManager
+   net.minecraft.client.HotbarManager.NUM_HOTBAR_GROUPS
