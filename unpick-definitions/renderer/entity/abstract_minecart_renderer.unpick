@@ -1,0 +1,5 @@
+unpick v4
+
+group float
+   @scope class net.minecraft.client.renderer.entity.AbstractMinecartRenderer
+   net.minecraft.client.renderer.entity.AbstractMinecartRenderer.DISPLAY_BLOCK_SCALE

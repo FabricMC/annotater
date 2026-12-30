@@ -1,0 +1,8 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.client.renderer.entity.LightningBoltRenderer submit (Lnet/minecraft/client/renderer/entity/state/LightningBoltRenderState;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/SubmitNodeCollector;Lnet/minecraft/client/renderer/state/level/CameraRenderState;)V
+   @scope method net.minecraft.client.renderer.entity.LightningBoltRenderer lambda$submit$0 (Lnet/minecraft/client/renderer/entity/state/LightningBoltRenderState;[FF[FFLcom/mojang/blaze3d/vertex/PoseStack$Pose;Lcom/mojang/blaze3d/vertex/VertexConsumer;)V
+   net.minecraft.client.renderer.entity.LightningBoltRenderer.SEGMENT_COUNT
+   net.minecraft.client.renderer.entity.LightningBoltRenderer.SEGMENT_COUNT - 1
+   net.minecraft.client.renderer.entity.LightningBoltRenderer.LAYER_COUNT

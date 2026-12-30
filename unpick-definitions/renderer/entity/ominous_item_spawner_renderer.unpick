@@ -1,0 +1,6 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.renderer.entity.OminousItemSpawnerRenderer
+   net.minecraft.client.renderer.entity.OminousItemSpawnerRenderer.ROTATION_SPEED
+   net.minecraft.client.renderer.entity.OminousItemSpawnerRenderer.TICKS_SCALING
