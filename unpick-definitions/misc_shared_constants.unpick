@@ -15,13 +15,11 @@ group int
 group String
    @scope method net.minecraft.nbt.SnbtPrinterTagVisitor lambda$static$0 (Ljava/util/HashMap;)V
    @scope method net.minecraft.stats.ServerStatsCounter toJson ()Lcom/google/gson/JsonElement;
-   @scope method net.minecraft.nbt.NbtUtils addDataVersion (Lnet/minecraft/nbt/CompoundTag;I)Lnet/minecraft/nbt/CompoundTag;
-   @scope method net.minecraft.nbt.NbtUtils addDataVersion (Lcom/mojang/serialization/Dynamic;I)Lcom/mojang/serialization/Dynamic;
-   @scope method net.minecraft.nbt.NbtUtils addDataVersion (Lnet/minecraft/world/level/storage/ValueOutput;I)V
-   @scope method net.minecraft.nbt.NbtUtils getDataVersion (Lnet/minecraft/nbt/CompoundTag;I)I
-   @scope method net.minecraft.nbt.NbtUtils getDataVersion (Lcom/mojang/serialization/Dynamic;I)I
+   @scope class net.minecraft.nbt.NbtUtils
    @scope method net.minecraft.world.level.levelgen.structure.StructureCheck tryLoadFromStorage (Lnet/minecraft/world/level/ChunkPos;Lnet/minecraft/world/level/levelgen/structure/Structure;Z)Lnet/minecraft/world/level/levelgen/structure/StructureCheckResult;
    @scope class net.minecraft.util.datafix.DataFixTypes$1
+   @scope class net.minecraft.world.level.chunk.storage.IOWorker
+   @scope class net.minecraft.world.level.chunk.storage.SectionStorage
    net.minecraft.SharedConstants.DATA_VERSION_TAG
 
 
