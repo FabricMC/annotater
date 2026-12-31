@@ -1,0 +1,18 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.gui.screens.achievement.StatsScreen$GeneralStatisticsList
+   @scope class net.minecraft.client.gui.screens.achievement.StatsScreen$ItemStatisticsList
+   @scope class net.minecraft.client.gui.screens.achievement.StatsScreen$MobsStatisticsList
+   net.minecraft.client.gui.screens.achievement.StatsScreen.LIST_WIDTH
+group int
+   @scope class net.minecraft.client.gui.screens.achievement.StatsScreen$ItemStatisticsList
+   @scope class net.minecraft.client.gui.screens.achievement.StatsScreen$ItemStatisticsList$HeaderEntry
+   @scope class net.minecraft.client.gui.screens.achievement.StatsScreen$ItemStatisticsList$ItemRow
+   net.minecraft.client.gui.screens.achievement.StatsScreen$ItemStatisticsList.SLOT_BG_SIZE
+   net.minecraft.client.gui.screens.achievement.StatsScreen$ItemStatisticsList.SLOT_STAT_HEIGHT
+group int item_stat_sort
+   net.minecraft.client.gui.screens.achievement.StatsScreen$ItemStatisticsList.SORT_NONE
+   net.minecraft.client.gui.screens.achievement.StatsScreen$ItemStatisticsList.SORT_DOWN
+   net.minecraft.client.gui.screens.achievement.StatsScreen$ItemStatisticsList.SORT_UP
+target_field net.minecraft.client.gui.screens.achievement.StatsScreen$ItemStatisticsList sortOrder I item_stat_sort

@@ -1,0 +1,31 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.gui.screens.advancements.AdvancementWidget
+   net.minecraft.client.gui.screens.advancements.AdvancementWidget.BOX_WIDTH
+   net.minecraft.client.gui.screens.advancements.AdvancementWidget.TITLE_X
+   net.minecraft.client.gui.Font.lineHeight:instance
+group int
+   @scope method net.minecraft.client.gui.screens.advancements.AdvancementWidget extractRenderState (Lnet/minecraft/client/gui/GuiGraphicsExtractor;II)V
+   net.minecraft.client.gui.screens.advancements.AdvancementWidget.ICON_X
+   net.minecraft.client.gui.screens.advancements.AdvancementWidget.ICON_Y
+group int
+   @scope method net.minecraft.client.gui.screens.advancements.AdvancementWidget <init> (Lnet/minecraft/client/Minecraft;Lnet/minecraft/advancements/AdvancementNode;Lnet/minecraft/advancements/DisplayInfo;)V
+   net.minecraft.client.gui.screens.advancements.AdvancementWidget.TITLE_PADDING_LEFT
+   net.minecraft.client.gui.screens.advancements.AdvancementWidget.TITLE_PADDING_RIGHT
+   net.minecraft.client.gui.screens.advancements.AdvancementWidget.TITLE_MAX_WIDTH
+   net.minecraft.client.gui.screens.advancements.AdvancementWidget.TITLE_MIN_WIDTH
+
+group int
+   @scope class net.minecraft.client.gui.screens.advancements.AdvancementsScreen
+   net.minecraft.client.gui.screens.advancements.AdvancementsScreen.WINDOW_WIDTH
+   net.minecraft.client.gui.screens.advancements.AdvancementsScreen.WINDOW_HEIGHT
+   # net.minecraft.client.gui.screens.advancements.AdvancementsScreen.WINDOW_INSIDE_X (currently breaks Vineflower)
+   net.minecraft.client.gui.screens.advancements.AdvancementsScreen.WINDOW_INSIDE_Y
+   net.minecraft.client.gui.screens.advancements.AdvancementsScreen.WINDOW_INSIDE_WIDTH
+   net.minecraft.client.gui.screens.advancements.AdvancementsScreen.WINDOW_INSIDE_HEIGHT
+   net.minecraft.client.gui.screens.advancements.AdvancementsScreen.WINDOW_TITLE_X
+   net.minecraft.client.gui.screens.advancements.AdvancementsScreen.WINDOW_TITLE_Y
+group double
+   @scope method net.minecraft.client.gui.screens.advancements.AdvancementsScreen mouseScrolled (DDDD)Z
+   net.minecraft.client.gui.screens.advancements.AdvancementsScreen.SCROLL_SPEED

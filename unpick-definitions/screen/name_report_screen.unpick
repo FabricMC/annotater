@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.client.gui.screens.reporting.NameReportScreen addContent ()V
+   net.minecraft.client.gui.Font.lineHeight:instance

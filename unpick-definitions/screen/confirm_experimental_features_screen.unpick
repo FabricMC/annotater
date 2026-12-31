@@ -1,0 +1,6 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.gui.screens.worldselection.ConfirmExperimentalFeaturesScreen
+   net.minecraft.client.gui.screens.worldselection.ConfirmExperimentalFeaturesScreen.COLUMN_SPACING
+   net.minecraft.client.gui.screens.worldselection.ConfirmExperimentalFeaturesScreen.DETAILS_BUTTON_WIDTH

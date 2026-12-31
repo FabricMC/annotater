@@ -1,0 +1,12 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.gui.screens.multiplayer.ServerSelectionList$NetworkServerEntry
+   net.minecraft.client.gui.screens.multiplayer.ServerSelectionList$NetworkServerEntry.ICON_WIDTH
+group int
+   @scope class net.minecraft.client.gui.screens.multiplayer.ServerSelectionList$OnlineServerEntry
+   net.minecraft.client.gui.screens.multiplayer.ServerSelectionList$OnlineServerEntry.ICON_SIZE
+   net.minecraft.client.gui.screens.multiplayer.ServerSelectionList$OnlineServerEntry.SPACING
+   net.minecraft.client.gui.screens.multiplayer.ServerSelectionList$OnlineServerEntry.STATUS_ICON_WIDTH
+   net.minecraft.client.gui.screens.multiplayer.ServerSelectionList$OnlineServerEntry.STATUS_ICON_HEIGHT
+   net.minecraft.client.gui.Font.lineHeight:instance

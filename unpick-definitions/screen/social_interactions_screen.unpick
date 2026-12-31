@@ -1,0 +1,31 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.gui.screens.social.PlayerEntry
+   net.minecraft.client.gui.screens.social.PlayerEntry.SKIN_SIZE
+   net.minecraft.client.gui.screens.social.PlayerEntry.PADDING
+   net.minecraft.client.gui.Font.lineHeight:instance
+
+group long
+   @scope class net.minecraft.client.gui.screens.social.PresenceHandler
+   net.minecraft.client.gui.screens.social.PresenceHandler.MAX_PRESENCE_INTERVAL_MULTIPLIER
+
+group long
+   @scope class net.minecraft.client.gui.screens.social.RemoteFriendListUpdateHandler
+   net.minecraft.client.gui.screens.social.RemoteFriendListUpdateHandler.BACKGROUND_INTERVAL_MULTIPLIER
+   net.minecraft.client.gui.screens.social.RemoteFriendListUpdateHandler.POLL_INTERVAL_SECONDS
+
+group int
+   @scope class net.minecraft.client.gui.screens.social.SocialInteractionsScreen
+   net.minecraft.client.gui.screens.social.SocialInteractionsScreen.BG_BORDER_SIZE
+   net.minecraft.client.gui.screens.social.SocialInteractionsScreen.BG_WIDTH
+   net.minecraft.client.gui.screens.social.SocialInteractionsScreen.MARGIN_Y
+   net.minecraft.client.gui.screens.social.SocialInteractionsScreen.SEARCH_START
+   net.minecraft.client.gui.screens.social.SocialInteractionsScreen.LIST_START
+   net.minecraft.client.gui.screens.social.SocialInteractionsScreen.IMAGE_WIDTH
+   net.minecraft.client.gui.screens.social.SocialInteractionsScreen.ITEM_HEIGHT
+   net.minecraft.client.gui.screens.social.SocialInteractionsScreen.BUTTON_HEIGHT
+group int
+   @scope method net.minecraft.client.gui.screens.social.SocialInteractionsScreen windowHeight ()I 
+   @scope method net.minecraft.client.gui.screens.social.SocialInteractionsScreen extractBackground (Lnet/minecraft/client/gui/GuiGraphicsExtractor;IIF)V
+   net.minecraft.client.gui.screens.social.SocialInteractionsScreen.SEARCH_HEIGHT

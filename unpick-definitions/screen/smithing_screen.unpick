@@ -1,0 +1,22 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.client.gui.screens.inventory.SmithingScreen <init> (Lnet/minecraft/world/inventory/SmithingMenu;Lnet/minecraft/world/entity/player/Inventory;Lnet/minecraft/network/chat/Component;)V
+   net.minecraft.client.gui.screens.inventory.SmithingScreen.TITLE_LABEL_X
+   net.minecraft.client.gui.screens.inventory.SmithingScreen.TITLE_LABEL_Y
+   net.minecraft.client.gui.screens.inventory.SmithingScreen.ARMOR_STAND_Y_ROT
+   net.minecraft.client.gui.screens.inventory.SmithingScreen.ARMOR_STAND_X_ROT
+group int
+   @scope method net.minecraft.client.gui.screens.inventory.SmithingScreen extractBackground (Lnet/minecraft/client/gui/GuiGraphicsExtractor;IIF)V
+   net.minecraft.client.gui.screens.inventory.SmithingScreen.ARMOR_STAND_SCALE
+   net.minecraft.client.gui.screens.inventory.SmithingScreen.ARMOR_STAND_LEFT
+   net.minecraft.client.gui.screens.inventory.SmithingScreen.ARMOR_STAND_TOP
+   net.minecraft.client.gui.screens.inventory.SmithingScreen.ARMOR_STAND_RIGHT
+   net.minecraft.client.gui.screens.inventory.SmithingScreen.ARMOR_STAND_BOTTOM
+group int
+   @scope class net.minecraft.client.gui.screens.inventory.SmithingScreen
+   net.minecraft.client.gui.screens.inventory.SmithingScreen.ERROR_ICON_WIDTH
+   net.minecraft.client.gui.screens.inventory.SmithingScreen.ERROR_ICON_HEIGHT
+   net.minecraft.client.gui.screens.inventory.SmithingScreen.ERROR_ICON_X
+   net.minecraft.client.gui.screens.inventory.SmithingScreen.ERROR_ICON_Y
+   net.minecraft.client.gui.screens.inventory.SmithingScreen.TOOLTIP_WIDTH

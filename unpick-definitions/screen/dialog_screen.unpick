@@ -1,0 +1,14 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.gui.screens.dialog.ButtonListDialogScreen
+   net.minecraft.client.gui.screens.dialog.ButtonListDialogScreen.FOOTER_MARGIN
+
+group int
+   @scope method net.minecraft.client.gui.screens.dialog.DialogScreen createWarningButton ()Lnet/minecraft/client/gui/components/Button;
+   net.minecraft.client.gui.screens.dialog.DialogScreen.WARNING_BUTTON_SIZE
+
+group int
+   @scope class net.minecraft.client.gui.screens.dialog.WaitingForResponseScreen
+   # net.minecraft.client.gui.screens.dialog.WaitingForResponseScreen.BUTTON_VISIBLE_AFTER (incorrectly cast to boolean)
+   net.minecraft.client.gui.screens.dialog.WaitingForResponseScreen.BUTTON_ACTIVE_AFTER

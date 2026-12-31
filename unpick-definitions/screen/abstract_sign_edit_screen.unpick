@@ -1,0 +1,6 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.client.gui.screens.inventory.AbstractSignEditScreen <init> (Lnet/minecraft/world/level/block/entity/SignBlockEntity;Lnet/minecraft/world/level/block/entity/SignTextSlot;ZLnet/minecraft/network/chat/Component;)V
+   @scope method net.minecraft.client.gui.screens.inventory.AbstractSignEditScreen extractSignText (Lnet/minecraft/client/gui/GuiGraphicsExtractor;Lorg/joml/Vector2f;)V
+   net.minecraft.client.gui.screens.inventory.AbstractSignEditScreen.LINE_COUNT
