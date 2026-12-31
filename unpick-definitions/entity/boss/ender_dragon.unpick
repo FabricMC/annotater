@@ -1,0 +1,5 @@
+unpick v4
+
+group float
+   @scope class net.minecraft.world.entity.boss.enderdragon.EnderDragon
+   net.minecraft.world.entity.boss.enderdragon.EnderDragon.SITTING_ALLOWED_DAMAGE_PERCENTAGE

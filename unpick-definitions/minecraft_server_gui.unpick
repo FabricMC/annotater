@@ -1,0 +1,8 @@
+unpick v4
+
+group String
+   @scope class net.minecraft.server.gui.MinecraftServerGui
+   net.minecraft.server.gui.MinecraftServerGui.TITLE
+group String
+   @scope class net.minecraft.server.gui.MinecraftServerGui$1
+   net.minecraft.server.gui.MinecraftServerGui.SHUTDOWN_TITLE

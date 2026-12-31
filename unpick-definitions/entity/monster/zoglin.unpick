@@ -1,0 +1,18 @@
+unpick v4
+
+group float
+   @scope method net.minecraft.world.entity.monster.Zoglin createAttributes ()Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder;
+   net.minecraft.world.entity.monster.Zoglin.MAX_HEALTH
+   net.minecraft.world.entity.monster.Zoglin.MOVEMENT_SPEED_WHEN_FIGHTING
+   net.minecraft.world.entity.monster.Zoglin.KNOCKBACK_RESISTANCE
+   net.minecraft.world.entity.monster.Zoglin.ATTACK_KNOCKBACK
+   net.minecraft.world.entity.monster.Zoglin.ATTACK_DAMAGE
+
+group int
+   @scope method net.minecraft.world.entity.monster.Zoglin initFightActivity ()Lnet/minecraft/world/entity/ai/ActivityData;
+   net.minecraft.world.entity.monster.Zoglin.ATTACK_INTERVAL
+   net.minecraft.world.entity.monster.Zoglin.BABY_ATTACK_INTERVAL
+
+group float
+   @scope method net.minecraft.world.entity.monster.Zoglin initIdleActivity ()Lnet/minecraft/world/entity/ai/ActivityData;
+   net.minecraft.world.entity.monster.Zoglin.SPEED_MULTIPLIER_WHEN_IDLING

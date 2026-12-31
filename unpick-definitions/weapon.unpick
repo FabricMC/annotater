@@ -1,0 +1,18 @@
+unpick v4
+
+group float disableBlockingForSeconds
+   net.minecraft.world.item.component.Weapon.AXE_DISABLES_BLOCKING_FOR_SECONDS
+
+target_method net.minecraft.world.item.component.Weapon <init> (IF)V
+   param 1 disableBlockingForSeconds
+
+target_method net.minecraft.world.item.component.Weapon disableBlockingForSeconds ()F
+   return disableBlockingForSeconds
+
+target_field net.minecraft.world.item.component.Weapon disableBlockingForSeconds F disableBlockingForSeconds
+
+target_method net.minecraft.world.item.Item$Properties tool (Lnet/minecraft/world/item/ToolMaterial;Lnet/minecraft/tags/TagKey;FFF)Lnet/minecraft/world/item/Item$Properties;
+   param 4 disableBlockingForSeconds
+
+target_method net.minecraft.world.item.ToolMaterial applyToolProperties (Lnet/minecraft/world/item/Item$Properties;Lnet/minecraft/tags/TagKey;FFF)Lnet/minecraft/world/item/Item$Properties;
+   param 4 disableBlockingForSeconds

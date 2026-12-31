@@ -1,0 +1,9 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.entity.animal.equine.SkeletonHorse aiStep ()V
+   net.minecraft.world.entity.animal.equine.SkeletonHorse.TRAP_MAX_LIFE
+
+group int
+   @scope method net.minecraft.world.entity.animal.equine.SkeletonTrapGoal createHorse (Lnet/minecraft/world/DifficultyInstance;)Lnet/minecraft/world/entity/animal/equine/AbstractHorse;
+   net.minecraft.world.entity.animal.equine.SkeletonTrapGoal.LIGHTNING_INVULNERABLE_TICKS

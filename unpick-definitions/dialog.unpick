@@ -1,0 +1,17 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.server.dialog.body.PlainMessage
+   net.minecraft.server.dialog.body.PlainMessage.DEFAULT_WIDTH
+
+group int
+   @scope class net.minecraft.server.dialog.input.TextInput$MultilineOptions
+   net.minecraft.server.dialog.input.TextInput$MultilineOptions.MAX_HEIGHT
+
+group int
+   @scope class net.minecraft.server.dialog.CommonButtonData
+   net.minecraft.server.dialog.CommonButtonData.DEFAULT_WIDTH
+
+group int
+   @scope class net.minecraft.server.dialog.Dialogs
+   net.minecraft.server.dialog.Dialogs.BIG_BUTTON_WIDTH

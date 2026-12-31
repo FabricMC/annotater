@@ -1,0 +1,35 @@
+unpick v4
+
+group int
+   @scope package net.minecraft.world.entity.animal.allay
+   net.minecraft.world.entity.animal.allay.Allay.LIFTING_ITEM_ANIMATION_DURATION
+   net.minecraft.world.entity.animal.allay.Allay.DANCING_LOOP_DURATION
+   net.minecraft.world.entity.animal.allay.Allay.SPINNING_ANIMATION_DURATION
+   net.minecraft.world.entity.animal.allay.Allay.DUPLICATION_COOLDOWN_TICKS
+   net.minecraft.world.entity.animal.allay.Allay.NUM_OF_DUPLICATION_HEARTS
+   net.minecraft.world.entity.animal.allay.Allay.MAX_NOTEBLOCK_DISTANCE
+
+group int duplication_cooldown
+   net.minecraft.world.entity.animal.allay.Allay.DEFAULT_DUPLICATION_COOLDOWN
+
+target_field net.minecraft.world.entity.animal.allay.Allay duplicationCooldown J duplication_cooldown
+
+group float
+   @scope method net.minecraft.world.entity.animal.allay.AllayAi initIdleActivity ()Lnet/minecraft/world/entity/ai/ActivityData;
+   net.minecraft.world.entity.animal.allay.AllayAi.SPEED_MULTIPLIER_WHEN_IDLING
+
+group float
+   @scope class net.minecraft.world.entity.animal.allay.AllayAi
+   net.minecraft.world.entity.animal.allay.AllayAi.SPEED_MULTIPLIER_WHEN_FOLLOWING_DEPOSIT_TARGET
+   net.minecraft.world.entity.animal.allay.AllayAi.SPEED_MULTIPLIER_WHEN_RETRIEVING_ITEM
+   net.minecraft.world.entity.animal.allay.AllayAi.SPEED_MULTIPLIER_WHEN_PANICKING
+   net.minecraft.world.entity.animal.allay.AllayAi.MAX_LOOK_DISTANCE
+
+group int
+   @scope class net.minecraft.world.entity.animal.allay.AllayAi
+   net.minecraft.world.entity.animal.allay.AllayAi.CLOSE_ENOUGH_TO_TARGET
+   net.minecraft.world.entity.animal.allay.AllayAi.TOO_FAR_FROM_TARGET
+   net.minecraft.world.entity.animal.allay.AllayAi.TIME_TO_FORGET_NOTEBLOCK
+   net.minecraft.world.entity.animal.allay.AllayAi.DISTANCE_TO_WANTED_ITEM
+   net.minecraft.world.entity.animal.allay.AllayAi.GIVE_ITEM_TIMEOUT_DURATION
+

@@ -1,0 +1,7 @@
+unpick v4
+
+group int
+   @scope class com.mojang.blaze3d.TracyFrameCapture
+   com.mojang.blaze3d.TracyFrameCapture.MAX_WIDTH
+   com.mojang.blaze3d.TracyFrameCapture.MAX_HEIGHT
+   com.mojang.blaze3d.TracyFrameCapture.BYTES_PER_PIXEL

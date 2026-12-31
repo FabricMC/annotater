@@ -1,0 +1,7 @@
+unpick v4
+
+group double
+   @scope class net.minecraft.world.entity.animal.feline.Cat
+   net.minecraft.world.entity.animal.feline.Cat.TEMPT_SPEED_MOD
+   net.minecraft.world.entity.animal.feline.Cat.WALK_SPEED_MOD
+   net.minecraft.world.entity.animal.feline.Cat.SPRINT_SPEED_MOD

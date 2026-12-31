@@ -1,0 +1,32 @@
+unpick v4
+
+group int
+   @scope package net.minecraft.server.rcon
+   @scope package net.minecraft.server.rcon.thread
+   net.minecraft.server.rcon.PktUtils.MAX_PACKET_SIZE
+
+group int
+   @scope class net.minecraft.server.rcon.thread.GenericThread
+   net.minecraft.server.rcon.thread.GenericThread.MAX_STOP_WAIT
+
+group String
+   @scope class net.minecraft.server.rcon.thread.QueryThreadGs4
+   net.minecraft.server.rcon.thread.QueryThreadGs4.GAME_TYPE
+   net.minecraft.server.rcon.thread.QueryThreadGs4.GAME_ID
+group long
+   @scope class net.minecraft.server.rcon.thread.QueryThreadGs4
+   net.minecraft.server.rcon.thread.QueryThreadGs4.CHALLENGE_CHECK_INTERVAL
+   net.minecraft.server.rcon.thread.QueryThreadGs4.RESPONSE_CACHE_TIME
+
+group int
+   @scope class net.minecraft.server.rcon.thread.RconClient
+   net.minecraft.server.rcon.thread.RconClient.SERVERDATA_AUTH
+group int
+   @scope method net.minecraft.server.rcon.thread.RconClient sendCmdResponse (ILjava/lang/String;)V
+   net.minecraft.server.rcon.thread.RconClient.SERVERDATA_RESPONSE_VALUE
+group int
+   @scope method net.minecraft.server.rcon.thread.RconClient sendAuthFailure ()V
+   net.minecraft.server.rcon.thread.RconClient.SERVERDATA_AUTH_RESPONSE
+group int
+   @scope method net.minecraft.server.rcon.thread.RconClient sendAuthFailure ()V
+   net.minecraft.server.rcon.thread.RconClient.SERVERDATA_AUTH_FAILURE

@@ -1,0 +1,24 @@
+unpick v4
+
+group float
+   @scope method net.minecraft.gizmos.Gizmos line (Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;I)Lnet/minecraft/gizmos/GizmoProperties;
+   net.minecraft.gizmos.LineGizmo.DEFAULT_WIDTH
+group float
+   @scope method net.minecraft.gizmos.Gizmos arrow (Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;I)Lnet/minecraft/gizmos/GizmoProperties;
+   net.minecraft.gizmos.ArrowGizmo.DEFAULT_WIDTH
+
+group float
+   @scope class net.minecraft.gizmos.GizmoStyle
+   net.minecraft.gizmos.GizmoStyle.DEFAULT_WIDTH
+
+group int
+   @scope class net.minecraft.gizmos.CircleGizmo
+   net.minecraft.gizmos.CircleGizmo.CIRCLE_VERTICES
+   net.minecraft.gizmos.CircleGizmo.CIRCLE_VERTICES + 1
+group float
+   @scope class net.minecraft.gizmos.CircleGizmo
+   net.minecraft.gizmos.CircleGizmo.SEGMENT_SIZE_RADIANS
+
+group float
+   @scope class net.minecraft.gizmos.TextGizmo$Style
+   net.minecraft.gizmos.TextGizmo$Style.DEFAULT_SCALE

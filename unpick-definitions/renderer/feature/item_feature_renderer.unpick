@@ -1,0 +1,10 @@
+unpick v4
+
+group float
+   @scope class net.minecraft.client.renderer.feature.ItemFeatureRenderer
+   net.minecraft.client.renderer.feature.ItemFeatureRenderer.SPECIAL_FOIL_UI_SCALE
+   net.minecraft.client.renderer.feature.ItemFeatureRenderer.SPECIAL_FOIL_FIRST_PERSON_SCALE
+
+group int
+   @scope class net.minecraft.client.renderer.feature.ItemFeatureRenderer
+   net.minecraft.client.renderer.feature.ItemFeatureRenderer.NO_TINT

@@ -1,0 +1,6 @@
+unpick v4
+
+group long
+   @scope class net.minecraft.SystemReport
+   net.minecraft.SystemReport.BYTES_PER_MEBIBYTE
+   net.minecraft.SystemReport.ONE_GIGA

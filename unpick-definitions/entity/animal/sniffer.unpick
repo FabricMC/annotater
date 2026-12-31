@@ -1,0 +1,25 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.entity.animal.sniffer.Sniffer
+   net.minecraft.world.entity.animal.sniffer.Sniffer.DIGGING_PARTICLES_DELAY_TICKS
+   net.minecraft.world.entity.animal.sniffer.Sniffer.DIGGING_PARTICLES_DURATION_TICKS
+   net.minecraft.world.entity.animal.sniffer.Sniffer.DIGGING_PARTICLES_AMOUNT
+   net.minecraft.world.entity.animal.sniffer.Sniffer.DIGGING_DROP_SEED_OFFSET_TICKS
+   net.minecraft.world.entity.animal.sniffer.Sniffer.SNIFFER_BABY_START_AGE
+
+group float
+   @scope class net.minecraft.world.entity.animal.sniffer.Sniffer
+   net.minecraft.world.entity.animal.sniffer.Sniffer.DIGGING_BB_HEIGHT_OFFSET
+
+group float
+   @scope class net.minecraft.world.entity.animal.sniffer.SnifferAi
+   net.minecraft.world.entity.animal.sniffer.SnifferAi.SPEED_MULTIPLIER_WHEN_IDLING
+   net.minecraft.world.entity.animal.sniffer.SnifferAi.SPEED_MULTIPLIER_WHEN_PANICKING
+
+group float
+   @scope method net.minecraft.world.entity.animal.sniffer.SnifferAi lambda$initIdleActivity$0 (Lnet/minecraft/world/entity/LivingEntity;)Ljava/lang/Float;
+   net.minecraft.world.entity.animal.sniffer.SnifferAi.SPEED_MULTIPLIER_WHEN_TEMPTED
+
+# TODO: Target SPEED_MULTIPLIER_WHEN_TEMPTED which is in a lambda
+

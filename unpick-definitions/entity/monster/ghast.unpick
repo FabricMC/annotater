@@ -1,0 +1,6 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.entity.monster.Ghast <init> (Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)V
+   @scope method net.minecraft.world.entity.monster.Ghast readAdditionalSaveData (Lnet/minecraft/world/level/storage/ValueInput;)V
+   net.minecraft.world.entity.monster.Ghast.DEFAULT_EXPLOSION_POWER

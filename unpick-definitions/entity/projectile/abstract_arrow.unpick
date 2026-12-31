@@ -1,0 +1,21 @@
+unpick v4
+
+group double
+   @scope class net.minecraft.world.entity.projectile.arrow.AbstractArrow
+   net.minecraft.world.entity.projectile.arrow.AbstractArrow.ARROW_BASE_DAMAGE
+
+group int arrow_shake_time
+   net.minecraft.world.entity.projectile.arrow.AbstractArrow.DEFAULT_SHAKE
+   net.minecraft.world.entity.projectile.arrow.AbstractArrow.SHAKE_TIME
+
+target_field net.minecraft.world.entity.projectile.arrow.AbstractArrow shakeTime I arrow_shake_time
+
+group float
+   @scope class net.minecraft.world.entity.projectile.arrow.AbstractArrow
+   net.minecraft.world.entity.projectile.arrow.AbstractArrow.WATER_INERTIA
+   net.minecraft.world.entity.projectile.arrow.AbstractArrow.INERTIA
+
+group int arrow_life
+   net.minecraft.world.entity.projectile.arrow.AbstractArrow.DEFAULT_LIFE
+
+target_field net.minecraft.world.entity.projectile.arrow.AbstractArrow life I arrow_life

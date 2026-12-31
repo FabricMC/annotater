@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.network.chat.SignedMessageBody$Packed
+   net.minecraft.SharedConstants.MAX_CHAT_LENGTH

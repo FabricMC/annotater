@@ -1,0 +1,23 @@
+unpick v4
+
+group float
+   @scope package net.minecraft.world.entity.animal.armadillo
+   net.minecraft.world.entity.animal.armadillo.Armadillo.BABY_SCALE
+
+group double
+   @scope class net.minecraft.world.entity.animal.armadillo.Armadillo
+   net.minecraft.world.entity.animal.armadillo.Armadillo.SCARE_DISTANCE_HORIZONTAL
+   net.minecraft.world.entity.animal.armadillo.Armadillo.SCARE_DISTANCE_VERTICAL
+
+group float
+   @scope method net.minecraft.world.entity.animal.armadillo.ArmadilloAi initCoreActivity ()Lnet/minecraft/world/entity/ai/ActivityData;
+   net.minecraft.world.entity.animal.armadillo.ArmadilloAi.SPEED_MULTIPLIER_WHEN_PANICKING
+
+group double
+   @scope method net.minecraft.world.entity.animal.armadillo.ArmadilloAi lambda$initIdleActivity$1 (Lnet/minecraft/world/entity/LivingEntity;)Ljava/lang/Double;
+   net.minecraft.world.entity.animal.armadillo.ArmadilloAi.DEFAULT_CLOSE_ENOUGH_DIST
+   net.minecraft.world.entity.animal.armadillo.ArmadilloAi.BABY_CLOSE_ENOUGH_DIST
+
+group long
+   @scope class net.minecraft.world.entity.animal.armadillo.ArmadilloAi$ArmadilloBallUp
+   net.minecraft.world.entity.animal.armadillo.ArmadilloAi$ArmadilloBallUp.DANGER_DETECTED_RECENTLY_DANGER_THRESHOLD

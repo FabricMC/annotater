@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.gui.layouts.CommonLayouts
+   net.minecraft.client.gui.layouts.CommonLayouts.LABEL_SPACING

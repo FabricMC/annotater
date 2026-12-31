@@ -1,0 +1,21 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.entity.monster.cubemob.SulfurCube getSplitCount ()I
+   net.minecraft.world.entity.monster.cubemob.SulfurCube.SPLIT_COUNT
+
+group int
+   @scope class net.minecraft.world.entity.monster.cubemob.SulfurCube
+   net.minecraft.world.entity.monster.cubemob.SulfurCube.PICKUP_TIMER_DURATION
+
+group float
+   @scope class net.minecraft.world.entity.monster.cubemob.SulfurCube
+   net.minecraft.world.entity.monster.cubemob.SulfurCube.PUSH_DISTANCE_THRESHOLD
+   net.minecraft.world.entity.monster.cubemob.SulfurCube.VEHICLE_PUSH_SPEED_SCALE_MULTIPLIER
+
+group float
+   @scope method net.minecraft.world.entity.monster.cubemob.SulfurCube knockback (DDDLnet/minecraft/world/damagesource/DamageSource;FZ)V
+   net.minecraft.world.entity.monster.cubemob.SulfurCube.HORIZONTAL_HIT_ANGLE_SCALE
+   net.minecraft.world.entity.monster.cubemob.SulfurCube.VERTICAL_HIT_ANGLE_SCALE
+   net.minecraft.world.entity.monster.cubemob.SulfurCube.VERTICAL_POSITION_ANGLE_SCALE
+   net.minecraft.world.entity.monster.cubemob.SulfurCube.EXTRA_KNOCKBACK_DAMPENING

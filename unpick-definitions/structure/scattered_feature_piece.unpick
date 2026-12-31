@@ -1,0 +1,21 @@
+unpick v4
+
+group int scattered_feature_width
+   @scope class net.minecraft.world.level.levelgen.structure.structures.DesertPyramidPiece
+   net.minecraft.world.level.levelgen.structure.structures.DesertPyramidPiece.WIDTH
+
+group int scattered_feature_depth
+   @scope class net.minecraft.world.level.levelgen.structure.structures.DesertPyramidPiece
+   net.minecraft.world.level.levelgen.structure.structures.DesertPyramidPiece.DEPTH
+
+group int scattered_feature_width
+   @scope class net.minecraft.world.level.levelgen.structure.structures.JungleTemplePiece
+   net.minecraft.world.level.levelgen.structure.structures.JungleTemplePiece.WIDTH
+
+group int scattered_feature_depth
+   @scope class net.minecraft.world.level.levelgen.structure.structures.JungleTemplePiece
+   net.minecraft.world.level.levelgen.structure.structures.JungleTemplePiece.DEPTH
+
+target_method net.minecraft.world.level.levelgen.structure.ScatteredFeaturePiece <init> (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePieceType;IIIIIILnet/minecraft/core/Direction;)V
+   param 4 scattered_feature_width
+   param 6 scattered_feature_depth

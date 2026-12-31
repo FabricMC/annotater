@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.level.levelgen.structure.structures.ShipwreckPieces$ShipwreckPiece isTooBigToFitInWorldGenRegion ()Z
+   net.minecraft.world.level.levelgen.structure.structures.ShipwreckPieces.NUMBER_OF_BLOCKS_ALLOWED_IN_WORLD_GEN_REGION

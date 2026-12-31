@@ -1,0 +1,9 @@
+unpick v4
+
+group float
+   @scope method net.minecraft.world.entity.projectile.FishingHook getDefaultGravity ()D
+   net.minecraft.world.entity.projectile.FishingHook.GRAVITY
+
+group int
+   @scope method net.minecraft.world.entity.projectile.FishingHook tick ()V
+   net.minecraft.world.entity.projectile.FishingHook.MAX_OUT_OF_WATER_TIME

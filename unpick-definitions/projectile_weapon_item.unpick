@@ -1,0 +1,36 @@
+unpick v4
+
+#: Range
+group int range
+   @scope class net.minecraft.world.item.BowItem
+   net.minecraft.world.item.BowItem.DEFAULT_RANGE
+
+group int range
+   @scope class net.minecraft.world.item.CrossbowItem
+   net.minecraft.world.item.CrossbowItem.DEFAULT_RANGE
+
+target_method net.minecraft.world.item.ProjectileWeaponItem getDefaultProjectileRange ()I
+   return range
+
+#: Draw/Charge Duration
+group int
+   @scope method net.minecraft.world.item.BowItem getPowerForTime (I)F
+   net.minecraft.world.item.BowItem.MAX_DRAW_DURATION
+
+group float
+   @scope method net.minecraft.world.item.CrossbowItem getChargeDuration (Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/entity/LivingEntity;)I
+   net.minecraft.world.item.CrossbowItem.MAX_CHARGE_DURATION
+
+#: Crossbow shooting power
+group float shootingPower
+   net.minecraft.world.item.CrossbowItem.ARROW_POWER
+   net.minecraft.world.item.CrossbowItem.FIREWORK_POWER
+
+target_method net.minecraft.world.item.CrossbowItem getShootingPower (Lnet/minecraft/world/item/component/ChargedProjectiles;)F
+   return shootingPower
+
+group float mobShootingPower
+   net.minecraft.world.item.CrossbowItem.MOB_ARROW_POWER
+
+target_method net.minecraft.world.entity.monster.CrossbowAttackMob performCrossbowAttack (Lnet/minecraft/world/entity/LivingEntity;F)V
+   param 1 mobShootingPower

@@ -1,0 +1,4 @@
+unpick v4
+group int
+   @scope class net.minecraft.util.StringDecomposer
+   net.minecraft.util.StringDecomposer.REPLACEMENT_CHAR

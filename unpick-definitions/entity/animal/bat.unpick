@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.entity.ambient.Bat isFlapping ()Z
+   net.minecraft.world.entity.ambient.Bat.TICKS_PER_FLAP

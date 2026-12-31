@@ -1,0 +1,29 @@
+unpick v4
+
+group double
+   @scope method net.minecraft.world.entity.monster.Ravager aiStep ()V
+   net.minecraft.world.entity.monster.Ravager.BASE_MOVEMENT_SPEED
+   net.minecraft.world.entity.monster.Ravager.ATTACK_MOVEMENT_SPEED
+
+group float
+   @scope method net.minecraft.world.entity.monster.Ravager stunEffect ()V
+   net.minecraft.world.entity.monster.Ravager.STUNNED_COLOR_RED
+   net.minecraft.world.entity.monster.Ravager.STUNNED_COLOR_GREEN
+   net.minecraft.world.entity.monster.Ravager.STUNNED_COLOR_BLUE
+
+group int ravager_attack_tick
+   net.minecraft.world.entity.monster.Ravager.DEFAULT_ATTACK_TICK
+   net.minecraft.world.entity.monster.Ravager.ATTACK_DURATION
+
+group int ravager_stunned_tick
+   net.minecraft.world.entity.monster.Ravager.STUN_DURATION
+   net.minecraft.world.entity.monster.Ravager.DEFAULT_STUN_TICK
+
+group int ravager_roar_tick
+   net.minecraft.world.entity.monster.Ravager.DEFAULT_ROAR_TICK
+
+target_field net.minecraft.world.entity.monster.Ravager attackTick I ravager_attack_tick
+
+target_field net.minecraft.world.entity.monster.Ravager stunnedTick I ravager_stunned_tick
+
+target_field net.minecraft.world.entity.monster.Ravager roarTick I ravager_roar_tick

@@ -1,0 +1,33 @@
+unpick v4
+
+group int
+   @scope method com.mojang.blaze3d.vertex.BufferBuilder <init> (Lcom/mojang/blaze3d/vertex/ByteBufferBuilder;Lcom/mojang/renderpearl/api/pipeline/PrimitiveTopology;Lcom/mojang/renderpearl/api/vertex/VertexFormat;)V
+   @scope method com.mojang.blaze3d.vertex.BufferBuilder beginVertex ()J
+   @scope method com.mojang.blaze3d.vertex.BufferBuilder build ()Lcom/mojang/blaze3d/vertex/MeshData;
+   com.mojang.blaze3d.vertex.BufferBuilder.MAX_VERTEX_COUNT
+   com.mojang.blaze3d.vertex.BufferBuilder.NOT_BUILDING
+   ~ 1 << com.mojang.blaze3d.vertex.BufferBuilder.POSITION_SEMANTIC_ID
+
+
+group int semantic_ids
+   com.mojang.blaze3d.vertex.BufferBuilder.POSITION_SEMANTIC_ID
+   com.mojang.blaze3d.vertex.BufferBuilder.COLOR_SEMANTIC_ID
+   com.mojang.blaze3d.vertex.BufferBuilder.UV0_SEMANTIC_ID
+   com.mojang.blaze3d.vertex.BufferBuilder.UV1_SEMANTIC_ID
+   com.mojang.blaze3d.vertex.BufferBuilder.UV2_SEMANTIC_ID
+   com.mojang.blaze3d.vertex.BufferBuilder.UV3_SEMANTIC_ID
+   com.mojang.blaze3d.vertex.BufferBuilder.NORMAL_SEMANTIC_ID
+   com.mojang.blaze3d.vertex.BufferBuilder.LINE_WIDTH_SEMANTIC_ID
+
+target_method com.mojang.blaze3d.vertex.BufferBuilder beginElement (I)J
+   param 0 semantic_ids
+
+target_method com.mojang.blaze3d.vertex.BufferBuilder uvShort (SSI)Lcom/mojang/blaze3d/vertex/VertexConsumer;
+   param 2 semantic_ids
+
+
+group int unknow_element
+   com.mojang.blaze3d.vertex.BufferBuilder.UNKNOWN_ELEMENT
+
+target_method com.mojang.blaze3d.vertex.BufferBuilder beginElement (I)J
+   return unknow_element

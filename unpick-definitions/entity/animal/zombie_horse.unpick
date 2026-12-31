@@ -1,0 +1,12 @@
+unpick v4
+
+group double
+   @scope method net.minecraft.world.entity.animal.equine.ZombieHorse generateZombieHorseJumpStrength (Ljava/util/function/DoubleSupplier;)D
+   net.minecraft.world.entity.animal.equine.ZombieHorse.BASE_JUMP_STRENGTH
+   net.minecraft.world.entity.animal.equine.ZombieHorse.PER_RANDOM_JUMP_STRENGTH
+
+group double
+   @scope method net.minecraft.world.entity.animal.equine.ZombieHorse generateZombieHorseSpeed (Ljava/util/function/DoubleSupplier;)D
+   net.minecraft.world.entity.animal.equine.ZombieHorse.BASE_SPEED
+   net.minecraft.world.entity.animal.equine.ZombieHorse.PER_RANDOM_SPEED
+   net.minecraft.world.entity.animal.equine.ZombieHorse.SPEED_FACTOR

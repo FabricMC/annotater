@@ -1,0 +1,20 @@
+unpick v4
+
+group int colorType
+   net.minecraft.util.PngInfo.COLOR_TYPE_GRAYSCALE
+   net.minecraft.util.PngInfo.COLOR_TYPE_TRUECOLOR
+   net.minecraft.util.PngInfo.COLOR_TYPE_INDEXED
+   net.minecraft.util.PngInfo.COLOR_TYPE_GRAYSCALE_ALPHA
+   net.minecraft.util.PngInfo.COLOR_TYPE_TRUECOLOR_ALPHA
+
+group long
+   @scope class net.minecraft.util.PngInfo
+   net.minecraft.util.PngInfo.PNG_HEADER
+
+group int
+   @scope class net.minecraft.util.PngInfo
+   net.minecraft.util.PngInfo.IHDR_TYPE
+   net.minecraft.util.PngInfo.IHDR_SIZE
+
+target_method net.minecraft.util.PngInfo validateColorType (I)Z
+   param 0 colorType

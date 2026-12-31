@@ -1,0 +1,55 @@
+unpick v4
+
+group int max_string_length
+   net.minecraft.network.FriendlyByteBuf.MAX_STRING_LENGTH
+   net.minecraft.network.FriendlyByteBuf.MAX_COMPONENT_STRING_LENGTH
+
+target_method net.minecraft.network.FriendlyByteBuf readUtf (I)Ljava/lang/String;
+   param 0 max_string_length
+target_method net.minecraft.network.FriendlyByteBuf writeUtf (Ljava/lang/String;I)Lnet/minecraft/network/FriendlyByteBuf;
+   param 1 max_string_length
+
+group int
+   @scope class net.minecraft.network.VarInt
+   net.minecraft.network.VarInt.MAX_VARINT_SIZE
+   net.minecraft.network.VarInt.DATA_BITS_MASK
+   net.minecraft.network.VarInt.CONTINUATION_BIT_MASK
+   net.minecraft.network.VarInt.DATA_BITS_PER_BYTE
+
+group int
+   @scope class net.minecraft.network.VarLong
+   net.minecraft.network.VarLong.MAX_VARLONG_SIZE
+   net.minecraft.network.VarLong.DATA_BITS_MASK
+   net.minecraft.network.VarLong.CONTINUATION_BIT_MASK
+   net.minecraft.network.VarLong.DATA_BITS_PER_BYTE
+
+group double
+   @scope class net.minecraft.network.LpVec3
+   net.minecraft.network.LpVec3.MAX_QUANTIZED_VALUE
+   net.minecraft.network.LpVec3.ABS_MAX_VALUE
+   -net.minecraft.network.LpVec3.ABS_MAX_VALUE
+   net.minecraft.network.LpVec3.ABS_MIN_VALUE
+group int
+   @scope class net.minecraft.network.LpVec3
+   net.minecraft.network.LpVec3.DATA_BITS_MASK
+group long
+   @strict
+   @scope method net.minecraft.network.LpVec3 write (Lio/netty/buffer/ByteBuf;Lnet/minecraft/world/phys/Vec3;)V
+   net.minecraft.network.LpVec3.SCALE_BITS_MASK
+group int
+   @strict
+   @scope method net.minecraft.network.LpVec3 write (Lio/netty/buffer/ByteBuf;Lnet/minecraft/world/phys/Vec3;)V
+   net.minecraft.network.LpVec3.X_OFFSET
+   net.minecraft.network.LpVec3.Y_OFFSET
+   net.minecraft.network.LpVec3.Z_OFFSET
+   net.minecraft.network.LpVec3.SCALE_BITS
+group int
+   @scope method net.minecraft.network.LpVec3 hasContinuationBit (I)Z
+   @scope method net.minecraft.network.LpVec3 write (Lio/netty/buffer/ByteBuf;Lnet/minecraft/world/phys/Vec3;)V
+   net.minecraft.network.LpVec3.CONTINUATION_FLAG
+group int
+   @scope method net.minecraft.network.LpVec3 read (Lio/netty/buffer/ByteBuf;)Lnet/minecraft/world/phys/Vec3;
+   net.minecraft.network.LpVec3.SCALE_BITS
+   # Can't do X_OFFSET because it conflicts with SCALE_BITS_MASK
+   net.minecraft.network.LpVec3.Y_OFFSET
+   net.minecraft.network.LpVec3.Z_OFFSET

@@ -1,0 +1,14 @@
+unpick v4
+
+# BIG_BUFFER_SIZE would probably be MEGABYTE * 4, but there is currently no way to accomplish this for static fields
+
+group int buffer_sizes
+   net.minecraft.client.renderer.rendertype.RenderType.BIG_BUFFER_SIZE
+   net.minecraft.client.renderer.rendertype.RenderType.SMALL_BUFFER_SIZE
+   net.minecraft.client.renderer.rendertype.RenderType.TRANSIENT_BUFFER_SIZE
+
+target_method net.minecraft.client.renderer.chunk.ChunkSectionLayer <init> (Ljava/lang/String;ILcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;IZ)V
+   param 4 buffer_sizes
+
+target_method net.minecraft.client.renderer.StagedVertexBuffer <init> (Ljava/util/function/Supplier;I)V
+   param 1 buffer_sizes

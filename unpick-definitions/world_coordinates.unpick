@@ -1,0 +1,6 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.commands.arguments.coordinates.WorldCoordinate
+   net.minecraft.commands.arguments.coordinates.WorldCoordinate.PREFIX_RELATIVE
+   net.minecraft.commands.arguments.coordinates.LocalCoordinates.PREFIX_LOCAL_COORDINATE

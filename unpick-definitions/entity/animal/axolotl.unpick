@@ -1,0 +1,49 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.entity.animal.axolotl.Axolotl
+   net.minecraft.world.entity.animal.axolotl.Axolotl.POSE_ANIMATION_TICKS
+
+group double
+   @scope class net.minecraft.world.entity.animal.axolotl.Axolotl
+   net.minecraft.world.entity.animal.axolotl.Axolotl.PLAYER_REGEN_DETECTION_RANGE
+
+group float
+   @scope class net.minecraft.world.entity.animal.axolotl.AxolotlAi
+   net.minecraft.world.entity.animal.axolotl.AxolotlAi.SPEED_MULTIPLIER_WHEN_MAKING_LOVE
+   net.minecraft.world.entity.animal.axolotl.AxolotlAi.SPEED_MULTIPLIER_ON_LAND
+   net.minecraft.world.entity.animal.axolotl.AxolotlAi.SPEED_MULTIPLIER_WHEN_IDLING_IN_WATER
+
+group float
+   @scope method net.minecraft.world.entity.animal.axolotl.AxolotlAi getSpeedModifierChasing (Lnet/minecraft/world/entity/LivingEntity;)F
+   net.minecraft.world.entity.animal.axolotl.AxolotlAi.SPEED_MULTIPLIER_WHEN_CHASING_IN_WATER
+
+group float
+   @scope method net.minecraft.world.entity.animal.axolotl.AxolotlAi getSpeedModifierFollowingAdult (Lnet/minecraft/world/entity/LivingEntity;)F
+   net.minecraft.world.entity.animal.axolotl.AxolotlAi.SPEED_MULTIPLIER_WHEN_FOLLOWING_ADULT_IN_WATER
+
+group int
+   @scope method net.minecraft.world.entity.animal.axolotl.Axolotl useRareVariant (Lnet/minecraft/util/RandomSource;)Z
+   net.minecraft.world.entity.animal.axolotl.Axolotl.RARE_VARIANT_CHANCE
+
+group int
+   @scope method net.minecraft.world.entity.animal.axolotl.Axolotl getMaxAirSupply ()I
+   net.minecraft.world.entity.animal.axolotl.Axolotl.AXOLOTL_TOTAL_AIR_SUPPLY
+
+group int
+   @scope method net.minecraft.world.entity.animal.axolotl.Axolotl rehydrate ()V
+   net.minecraft.world.entity.animal.axolotl.Axolotl.REHYDRATE_AIR_SUPPLY
+
+group int
+   @scope method net.minecraft.world.entity.animal.axolotl.Axolotl applySupportingEffects (Lnet/minecraft/world/entity/player/Player;)V
+   net.minecraft.world.entity.animal.axolotl.Axolotl.REGEN_BUFF_MAX_DURATION
+   net.minecraft.world.entity.animal.axolotl.Axolotl.REGEN_BUFF_BASE_DURATION
+
+group int
+   @scope method net.minecraft.world.entity.animal.axolotl.Axolotl hurtServer (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/damagesource/DamageSource;F)Z
+   @scope class net.minecraft.world.entity.animal.axolotl.PlayDead
+   net.minecraft.world.entity.animal.axolotl.Axolotl.TOTAL_PLAYDEAD_TIME
+
+group int
+   @scope method net.minecraft.world.entity.animal.axolotl.Axolotl finalizeSpawn (Lnet/minecraft/world/level/ServerLevelAccessor;Lnet/minecraft/world/DifficultyInstance;Lnet/minecraft/world/entity/EntitySpawnReason;Lnet/minecraft/world/entity/SpawnGroupData;)Lnet/minecraft/world/entity/SpawnGroupData;
+   net.minecraft.world.entity.AgeableMob.BABY_START_AGE

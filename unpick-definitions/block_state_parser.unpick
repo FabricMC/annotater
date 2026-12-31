@@ -1,0 +1,10 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.commands.arguments.blocks.BlockStateParser
+   net.minecraft.commands.arguments.blocks.BlockStateParser.SYNTAX_START_PROPERTIES
+   net.minecraft.commands.arguments.blocks.BlockStateParser.SYNTAX_START_NBT
+   net.minecraft.commands.arguments.blocks.BlockStateParser.SYNTAX_END_PROPERTIES
+   net.minecraft.commands.arguments.blocks.BlockStateParser.SYNTAX_EQUALS
+   net.minecraft.commands.arguments.blocks.BlockStateParser.SYNTAX_PROPERTY_SEPARATOR
+   net.minecraft.commands.arguments.blocks.BlockStateParser.SYNTAX_TAG

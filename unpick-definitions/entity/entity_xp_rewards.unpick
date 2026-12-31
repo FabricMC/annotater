@@ -1,0 +1,11 @@
+unpick v4
+
+group int xp_reward
+   net.minecraft.world.entity.monster.Enemy.XP_REWARD_NONE
+   net.minecraft.world.entity.monster.Enemy.XP_REWARD_SMALL
+   net.minecraft.world.entity.monster.Enemy.XP_REWARD_MEDIUM
+   net.minecraft.world.entity.monster.Enemy.XP_REWARD_LARGE
+   net.minecraft.world.entity.monster.Enemy.XP_REWARD_HUGE
+   net.minecraft.world.entity.monster.Enemy.XP_REWARD_BOSS
+
+target_field net.minecraft.world.entity.Mob xpReward I xp_reward

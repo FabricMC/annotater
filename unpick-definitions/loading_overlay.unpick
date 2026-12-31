@@ -1,0 +1,18 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.gui.screens.LoadingOverlay
+   net.minecraft.client.gui.screens.LoadingOverlay.LOGO_SCALE
+   net.minecraft.client.gui.screens.LoadingOverlay.LOGO_QUARTER
+   net.minecraft.client.gui.screens.LoadingOverlay.LOGO_HALF
+
+group float
+   @scope class net.minecraft.client.gui.screens.LoadingOverlay
+   net.minecraft.client.gui.screens.LoadingOverlay.LOGO_QUARTER_FLOAT
+   net.minecraft.client.gui.screens.LoadingOverlay.LOGO_OVERLAP
+   net.minecraft.client.gui.screens.LoadingOverlay.SMOOTHING
+
+group long
+   @scope class net.minecraft.client.gui.screens.LoadingOverlay
+   net.minecraft.client.gui.screens.LoadingOverlay.FADE_OUT_TIME
+   net.minecraft.client.gui.screens.LoadingOverlay.FADE_IN_TIME

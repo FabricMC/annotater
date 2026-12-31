@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.entity.animal.sheep.Sheep
+   net.minecraft.world.entity.animal.sheep.Sheep.EAT_ANIMATION_TICKS

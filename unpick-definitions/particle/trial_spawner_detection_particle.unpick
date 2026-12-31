@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.particle.TrialSpawnerDetectionParticle
+   net.minecraft.client.particle.TrialSpawnerDetectionParticle.BASE_LIFETIME

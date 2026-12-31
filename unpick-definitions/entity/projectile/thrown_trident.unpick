@@ -1,0 +1,5 @@
+unpick v4
+
+group float
+   @scope method net.minecraft.world.entity.projectile.arrow.ThrownTrident getWaterInertia ()F
+   net.minecraft.world.entity.projectile.arrow.ThrownTrident.WATER_INERTIA

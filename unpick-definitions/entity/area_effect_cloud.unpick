@@ -1,0 +1,47 @@
+unpick v4
+
+group float area_effect_cloud_radius
+   net.minecraft.world.entity.AreaEffectCloud.MINIMAL_RADIUS
+   net.minecraft.world.entity.AreaEffectCloud.DEFAULT_RADIUS
+group int area_effect_cloud_duration_on_use
+   net.minecraft.world.entity.AreaEffectCloud.DEFAULT_DURATION_ON_USE
+group float area_effect_cloud_radius_on_use
+   net.minecraft.world.entity.AreaEffectCloud.DEFAULT_RADIUS_ON_USE
+group float area_effect_cloud_radius_per_tick
+   net.minecraft.world.entity.AreaEffectCloud.DEFAULT_RADIUS_PER_TICK
+group float area_effect_cloud_potion_duration_scale
+   net.minecraft.world.entity.AreaEffectCloud.DEFAULT_POTION_DURATION_SCALE
+group int area_effect_cloud_duration
+   net.minecraft.world.entity.AreaEffectCloud.INFINITE_DURATION
+   net.minecraft.world.entity.AreaEffectCloud.DEFAULT_LINGERING_DURATION
+group int area_effect_cloud_wait_time
+   net.minecraft.world.entity.AreaEffectCloud.DEFAULT_WAIT_TIME
+group int area_effect_cloud_reapplication_delay
+   net.minecraft.world.entity.AreaEffectCloud.DEFAULT_REAPPLICATION_DELAY
+
+target_field net.minecraft.world.entity.AreaEffectCloud duration I area_effect_cloud_duration
+target_method net.minecraft.world.entity.AreaEffectCloud setDuration (I)V
+   param 0 area_effect_cloud_duration
+target_field net.minecraft.world.entity.AreaEffectCloud waitTime I area_effect_cloud_wait_time
+target_field net.minecraft.world.entity.AreaEffectCloud reapplicationDelay I area_effect_cloud_reapplication_delay
+target_field net.minecraft.world.entity.AreaEffectCloud durationOnUse I area_effect_cloud_duration_on_use
+target_field net.minecraft.world.entity.AreaEffectCloud radiusOnUse F area_effect_cloud_radius_on_use
+target_field net.minecraft.world.entity.AreaEffectCloud radiusPerTick F area_effect_cloud_radius_per_tick
+target_field net.minecraft.world.entity.AreaEffectCloud potionDurationScale F area_effect_cloud_potion_duration_scale
+
+group int
+   @scope method net.minecraft.world.entity.AreaEffectCloud readAdditionalSaveData (Lnet/minecraft/world/level/storage/ValueInput;)V
+   net.minecraft.world.entity.AreaEffectCloud.INFINITE_DURATION
+
+group float
+   @scope method net.minecraft.world.entity.AreaEffectCloud readAdditionalSaveData (Lnet/minecraft/world/level/storage/ValueInput;)V
+   net.minecraft.world.entity.AreaEffectCloud.DEFAULT_RADIUS
+   net.minecraft.world.entity.AreaEffectCloud.DEFAULT_POTION_DURATION_SCALE
+
+group float
+   @scope method net.minecraft.world.entity.AreaEffectCloud setRadius (F)V
+   net.minecraft.world.entity.AreaEffectCloud.MAX_RADIUS
+
+group int
+   @scope method net.minecraft.world.entity.AreaEffectCloud serverTick (Lnet/minecraft/server/level/ServerLevel;)V
+   net.minecraft.world.entity.AreaEffectCloud.TIME_BETWEEN_APPLICATIONS

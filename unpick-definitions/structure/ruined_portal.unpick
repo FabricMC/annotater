@@ -1,0 +1,17 @@
+unpick v4
+
+group float block_replace_probabilities
+   net.minecraft.world.level.levelgen.structure.structures.RuinedPortalPiece.PROBABILITY_OF_GOLD_GONE
+   net.minecraft.world.level.levelgen.structure.structures.RuinedPortalPiece.PROBABILITY_OF_MAGMA_INSTEAD_OF_LAVA
+   net.minecraft.world.level.levelgen.structure.structures.RuinedPortalPiece.PROBABILITY_OF_MAGMA_INSTEAD_OF_NETHERRACK
+
+target_method net.minecraft.world.level.levelgen.structure.structures.RuinedPortalPiece getBlockReplaceRule (Lnet/minecraft/world/level/block/Block;FLnet/minecraft/world/level/block/Block;)Lnet/minecraft/world/level/levelgen/structure/templatesystem/ProcessorRule;
+   param 1 block_replace_probabilities
+
+group float
+   @scope method net.minecraft.world.level.levelgen.structure.structures.RuinedPortalStructure findGenerationPoint (Lnet/minecraft/world/level/levelgen/structure/Structure$GenerationContext;)Ljava/util/Optional;
+   net.minecraft.world.level.levelgen.structure.structures.RuinedPortalStructure.PROBABILITY_OF_GIANT_PORTAL
+
+group int
+   @scope method net.minecraft.world.level.levelgen.structure.structures.RuinedPortalStructure findSuitableY (Lnet/minecraft/util/RandomSource;Lnet/minecraft/world/level/chunk/ChunkGenerator;Lnet/minecraft/world/level/levelgen/structure/structures/RuinedPortalPiece$VerticalPlacement;ZIILnet/minecraft/world/level/levelgen/structure/BoundingBox;Lnet/minecraft/world/level/LevelHeightAccessor;Lnet/minecraft/world/level/levelgen/RandomState;)I
+   net.minecraft.world.level.levelgen.structure.structures.RuinedPortalStructure.MIN_Y_INDEX

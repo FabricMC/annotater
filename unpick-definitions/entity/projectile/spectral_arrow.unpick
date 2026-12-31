@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.entity.projectile.arrow.SpectralArrow
+   net.minecraft.world.entity.projectile.arrow.SpectralArrow.DEFAULT_DURATION

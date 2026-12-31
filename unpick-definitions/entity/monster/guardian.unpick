@@ -1,0 +1,7 @@
+unpick v4
+
+group int attack_time
+   net.minecraft.world.entity.monster.Guardian.ATTACK_TIME
+
+target_method net.minecraft.world.entity.monster.Guardian getAttackDuration ()I
+   return attack_time

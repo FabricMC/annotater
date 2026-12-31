@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.util.debugchart.LocalSampleLogger
+   net.minecraft.util.debugchart.LocalSampleLogger.CAPACITY

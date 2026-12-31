@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.entity.animal.fish.WaterAnimal
+   net.minecraft.world.entity.animal.fish.WaterAnimal.AMBIENT_SOUND_INTERVAL

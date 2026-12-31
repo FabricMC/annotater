@@ -1,0 +1,41 @@
+unpick v4
+
+group double
+   @scope class net.minecraft.world.entity.animal.rabbit.Rabbit
+   net.minecraft.world.entity.animal.rabbit.Rabbit.STROLL_SPEED_MOD
+   net.minecraft.world.entity.animal.rabbit.Rabbit.BREED_SPEED_MOD
+   net.minecraft.world.entity.animal.rabbit.Rabbit.FLEE_SPEED_MOD
+   net.minecraft.world.entity.animal.rabbit.Rabbit.ATTACK_SPEED_MOD
+
+group double
+   @scope method net.minecraft.world.entity.animal.rabbit.Rabbit registerGoals ()V
+   net.minecraft.world.entity.animal.rabbit.Rabbit.FOLLOW_SPEED_MOD
+
+group double
+   @scope method net.minecraft.world.entity.animal.rabbit.Rabbit jumpFromGround ()V
+   net.minecraft.world.entity.animal.rabbit.Rabbit.BABY_JUMP_HEIGHT
+   net.minecraft.world.entity.animal.rabbit.Rabbit.ADULT_JUMP_HEIGHT
+
+group int
+   @scope method net.minecraft.world.entity.animal.rabbit.Rabbit setLandingDelay ()V
+   net.minecraft.world.entity.animal.rabbit.Rabbit.JUMP_DELAY_TICKS
+   net.minecraft.world.entity.animal.rabbit.Rabbit.PANIC_JUMP_DELAY_TICKS
+
+group int rabbit_jump_duration
+   net.minecraft.world.entity.animal.rabbit.Rabbit.JUMP_DURATION_IN_TICKS
+target_field net.minecraft.world.entity.animal.rabbit.Rabbit jumpDuration I rabbit_jump_duration
+
+group int more_carrot_ticks
+   net.minecraft.world.entity.animal.rabbit.Rabbit.DEFAULT_MORE_CARROT_TICKS
+   net.minecraft.world.entity.animal.rabbit.Rabbit.MORE_CARROTS_DELAY
+
+target_field net.minecraft.world.entity.animal.rabbit.Rabbit moreCarrotTicks I more_carrot_ticks
+
+group int
+   @scope method net.minecraft.world.entity.animal.rabbit.Rabbit setupAnimationStates ()V
+   net.minecraft.world.entity.animal.rabbit.Rabbit.IDLE_MINIMAL_DURATION_TICKS
+
+group int
+   @scope method net.minecraft.world.entity.animal.rabbit.Rabbit setVariant (Lnet/minecraft/world/entity/animal/rabbit/Rabbit$Variant;)V
+   net.minecraft.world.entity.animal.rabbit.Rabbit.EVIL_ATTACK_POWER_INCREMENT
+   net.minecraft.world.entity.animal.rabbit.Rabbit.EVIL_ARMOR_VALUE

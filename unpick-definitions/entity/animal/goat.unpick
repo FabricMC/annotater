@@ -1,0 +1,45 @@
+unpick v4
+group int
+   @scope method net.minecraft.world.entity.animal.goat.GoatAi initRamActivity ()Lnet/minecraft/world/entity/ai/ActivityData;
+   net.minecraft.world.entity.animal.goat.GoatAi.RAM_PREPARE_TIME
+group float
+   @scope class net.minecraft.world.entity.animal.goat.Goat
+   net.minecraft.world.entity.animal.goat.Goat.BABY_SCALE
+   net.minecraft.world.entity.animal.goat.Goat.UNIHORN_CHANCE
+group float
+   @scope method net.minecraft.world.entity.animal.goat.Goat getDefaultDimensions (Lnet/minecraft/world/entity/Pose;)Lnet/minecraft/world/entity/EntityDimensions;
+   net.minecraft.world.entity.animal.goat.Goat.LONG_JUMPING_DIMENSION_SCALE_FACTOR
+group float
+   @scope method net.minecraft.world.entity.animal.goat.Goat getRammingXHeadRot ()F
+   net.minecraft.world.entity.animal.goat.Goat.MAX_ADDED_RAMMING_X_HEAD_ROT
+group int
+   @scope method net.minecraft.world.entity.animal.goat.Goat ageBoundaryReached ()V
+   net.minecraft.world.entity.animal.goat.Goat.ADULT_ATTACK_DAMAGE
+   net.minecraft.world.entity.animal.goat.Goat.BABY_ATTACK_DAMAGE
+group int
+   @scope method net.minecraft.world.entity.animal.goat.Goat calculateFallDamage (DF)I
+   net.minecraft.world.entity.animal.goat.Goat.GOAT_FALL_DAMAGE_REDUCTION
+group double
+   @scope class net.minecraft.world.entity.animal.goat.Goat
+   net.minecraft.world.entity.animal.goat.Goat.GOAT_SCREAMING_CHANCE
+group float
+   @scope method net.minecraft.world.entity.animal.goat.GoatAi lambda$initIdleActivity$0 (Lnet/minecraft/world/entity/LivingEntity;)Ljava/lang/Float;
+   net.minecraft.world.entity.animal.goat.GoatAi.SPEED_MULTIPLIER_WHEN_TEMPTED
+group float
+   @scope method net.minecraft.world.entity.animal.goat.GoatAi initIdleActivity ()Lnet/minecraft/world/entity/ai/ActivityData;
+   net.minecraft.world.entity.animal.goat.GoatAi.SPEED_MULTIPLIER_WHEN_IDLING
+   net.minecraft.world.entity.animal.goat.GoatAi.SPEED_MULTIPLIER_WHEN_FOLLOWING_ADULT
+group float
+   @scope method net.minecraft.world.entity.animal.goat.GoatAi initCoreActivity ()Lnet/minecraft/world/entity/ai/ActivityData;
+   net.minecraft.world.entity.animal.goat.GoatAi.SPEED_MULTIPLIER_WHEN_PANICKING
+group float
+   @scope method net.minecraft.world.entity.animal.goat.GoatAi initRamActivity ()Lnet/minecraft/world/entity/ai/ActivityData;
+   net.minecraft.world.entity.animal.goat.GoatAi.SPEED_MULTIPLIER_WHEN_PREPARING_TO_RAM
+   net.minecraft.world.entity.animal.goat.GoatAi.SPEED_MULTIPLIER_WHEN_RAMMING
+group float
+   @scope method net.minecraft.world.entity.animal.goat.GoatAi initLongJumpActivity ()Lnet/minecraft/world/entity/ai/ActivityData;
+   net.minecraft.world.entity.animal.goat.GoatAi.MAX_JUMP_VELOCITY_MULTIPLIER
+group float
+   @scope method net.minecraft.world.entity.animal.goat.GoatAi lambda$initRamActivity$1 (Lnet/minecraft/world/entity/animal/goat/Goat;)D
+   net.minecraft.world.entity.animal.goat.GoatAi.ADULT_RAM_KNOCKBACK_FORCE
+   net.minecraft.world.entity.animal.goat.GoatAi.BABY_RAM_KNOCKBACK_FORCE

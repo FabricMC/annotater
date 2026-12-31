@@ -1,0 +1,8 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.data.advancements.packs.VanillaAdventureAdvancements
+   net.minecraft.data.advancements.packs.VanillaAdventureAdvancements.DISTANCE_FROM_BOTTOM_TO_TOP
+   net.minecraft.data.advancements.packs.VanillaAdventureAdvancements.DISTANCE_FROM_BOTTOM_TO_TOP - net.minecraft.data.advancements.packs.VanillaAdventureAdvancements.BEDROCK_THICKNESS
+   net.minecraft.data.advancements.packs.VanillaAdventureAdvancements.Y_COORDINATE_AT_BOTTOM + net.minecraft.data.advancements.packs.VanillaAdventureAdvancements.BEDROCK_THICKNESS
+   net.minecraft.data.advancements.packs.VanillaAdventureAdvancements.Y_COORDINATE_AT_TOP - 1

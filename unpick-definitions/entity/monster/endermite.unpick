@@ -1,0 +1,11 @@
+unpick v4
+
+group int endermite_life
+   net.minecraft.world.entity.monster.Endermite.MAX_LIFE
+   net.minecraft.world.entity.monster.Endermite.DEFAULT_LIFE
+
+target_field net.minecraft.world.entity.monster.Endermite life I endermite_life
+
+group int
+   @scope method net.minecraft.world.entity.monster.Endermite readAdditionalSaveData (Lnet/minecraft/world/level/storage/ValueInput;)V
+   net.minecraft.world.entity.monster.Endermite.DEFAULT_LIFE

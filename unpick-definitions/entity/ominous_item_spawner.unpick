@@ -1,0 +1,12 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.entity.OminousItemSpawner
+   net.minecraft.world.entity.OminousItemSpawner.SPAWN_ITEM_DELAY_MIN
+   net.minecraft.world.entity.OminousItemSpawner.SPAWN_ITEM_DELAY_MAX
+   net.minecraft.world.entity.OminousItemSpawner.TICKS_BEFORE_ABOUT_TO_SPAWN_SOUND
+
+group String
+   @scope class net.minecraft.world.entity.OminousItemSpawner  
+   net.minecraft.world.entity.OminousItemSpawner.TAG_SPAWN_ITEM_AFTER_TICKS
+   net.minecraft.world.entity.OminousItemSpawner.TAG_ITEM

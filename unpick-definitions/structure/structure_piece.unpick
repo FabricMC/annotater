@@ -1,0 +1,24 @@
+unpick v4
+
+#: Populated by stronghold
+group int box_y
+
+#: Populated by nether fortress, ocean monument, and stronghold
+group int box_width
+
+#: Populated by nether fortress, ocean monument, and stronghold
+group int box_height
+
+#: Populated by nether fortress, ocean monument, and stronghold
+group int box_depth
+
+target_method net.minecraft.world.level.levelgen.structure.StructurePiece makeBoundingBox (IIILnet/minecraft/core/Direction;III)Lnet/minecraft/world/level/levelgen/structure/BoundingBox;
+   param 1 box_y
+   param 4 box_width
+   param 5 box_height
+   param 6 box_depth
+
+target_method net.minecraft.world.level.levelgen.structure.BoundingBox orientBox (IIIIIIIIILnet/minecraft/core/Direction;)Lnet/minecraft/world/level/levelgen/structure/BoundingBox;
+   param 6 box_width
+   param 7 box_height
+   param 8 box_depth

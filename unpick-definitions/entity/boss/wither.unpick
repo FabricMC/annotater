@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.entity.boss.wither.WitherBoss
+   net.minecraft.world.entity.boss.wither.WitherBoss.INVULNERABLE_TICKS

@@ -1,0 +1,41 @@
+unpick v4
+
+# SECTION_BITS
+group int
+   @scope method net.minecraft.core.SectionPos blockToSectionCoord (I)I
+   @scope method net.minecraft.core.SectionPos blockToSectionCoord (D)I
+   @scope method net.minecraft.core.SectionPos sectionToBlockCoord (I)I
+   net.minecraft.core.SectionPos.SECTION_BITS
+
+# SECTION_MASK
+group int
+   @scope method net.minecraft.core.SectionPos sectionRelative (I)I
+   @scope method net.minecraft.core.SectionPos sectionRelativeX (S)I
+   @scope method net.minecraft.core.SectionPos sectionRelativeY (S)I
+   @scope method net.minecraft.core.SectionPos sectionRelativeZ (S)I
+   net.minecraft.core.SectionPos.SECTION_MASK
+
+# SECTION_MAX_INDEX
+group int
+   @scope method net.minecraft.core.SectionPos maxBlockX ()I
+   @scope method net.minecraft.core.SectionPos maxBlockY ()I
+   @scope method net.minecraft.core.SectionPos maxBlockZ ()I
+   net.minecraft.core.SectionPos.SECTION_MAX_INDEX
+
+# Coord offsets
+group int
+   @strict
+   @scope method net.minecraft.core.SectionPos asLong (III)J
+   net.minecraft.core.SectionPos.X_OFFSET
+   net.minecraft.core.SectionPos.Y_OFFSET
+   net.minecraft.core.SectionPos.Z_OFFSET
+
+# Relative shifts
+group int
+   @scope method net.minecraft.core.SectionPos sectionRelativePos (Lnet/minecraft/core/BlockPos;)S
+   @scope method net.minecraft.core.SectionPos sectionRelativeX (S)I
+   @scope method net.minecraft.core.SectionPos sectionRelativeY (S)I
+   @scope method net.minecraft.core.SectionPos sectionRelativeZ (S)I
+   net.minecraft.core.SectionPos.RELATIVE_X_SHIFT
+   net.minecraft.core.SectionPos.RELATIVE_Y_SHIFT
+   net.minecraft.core.SectionPos.RELATIVE_Z_SHIFT

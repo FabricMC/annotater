@@ -1,0 +1,33 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.entity.ExperienceOrb
+   net.minecraft.world.entity.ExperienceOrb.ENTITY_SCAN_PERIOD
+   net.minecraft.world.entity.ExperienceOrb.ORB_GROUPS_PER_AREA
+
+group int
+   @scope method net.minecraft.world.entity.ExperienceOrb followNearbyPlayer ()V
+   net.minecraft.world.entity.ExperienceOrb.MAX_FOLLOW_DIST
+
+group int
+   @scope method net.minecraft.world.entity.ExperienceOrb scanForMerges ()V
+   net.minecraft.world.entity.ExperienceOrb.ORB_MERGE_DISTANCE
+
+group int xp_orb_health
+   net.minecraft.world.entity.ExperienceOrb.DEFAULT_HEALTH
+group int xp_orb_age
+   net.minecraft.world.entity.ExperienceOrb.DEFAULT_AGE
+   net.minecraft.world.entity.ExperienceOrb.LIFETIME
+group int xp_orb_value
+   net.minecraft.world.entity.ExperienceOrb.DEFAULT_VALUE
+group int xp_orb_count
+   net.minecraft.world.entity.ExperienceOrb.DEFAULT_COUNT
+target_field net.minecraft.world.entity.ExperienceOrb age I xp_orb_age
+target_field net.minecraft.world.entity.ExperienceOrb health I xp_orb_health
+target_field net.minecraft.world.entity.ExperienceOrb count I xp_orb_count   
+
+
+group int
+   @scope method net.minecraft.world.entity.ExperienceOrb readAdditionalSaveData (Lnet/minecraft/world/level/storage/ValueInput;)V
+   net.minecraft.world.entity.ExperienceOrb.DEFAULT_HEALTH
+   net.minecraft.world.entity.ExperienceOrb.DEFAULT_COUNT

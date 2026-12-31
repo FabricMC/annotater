@@ -1,7 +1,7 @@
 unpick v4
 
 # Tag Ids
-group int id
+group int nbt_tag_type
    net.minecraft.nbt.Tag.TAG_END
    net.minecraft.nbt.Tag.TAG_BYTE
    net.minecraft.nbt.Tag.TAG_SHORT
@@ -17,8 +17,10 @@ group int id
    net.minecraft.nbt.Tag.TAG_LONG_ARRAY
 
 target_method net.minecraft.nbt.Tag getId ()B
-   return id
+   return nbt_tag_type
 
+target_method net.minecraft.nbt.ListTag identifyRawElementType ()B
+   return nbt_tag_type
 
 # Sizes
 

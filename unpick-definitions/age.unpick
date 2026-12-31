@@ -1,0 +1,8 @@
+unpick v4
+
+group int animal_age
+   net.minecraft.world.entity.AgeableMob.BABY_START_AGE
+   net.minecraft.world.entity.animal.Animal.PARENT_AGE_AFTER_BREEDING
+
+target_method net.minecraft.world.entity.AgeableMob setAge (I)V
+   param 0 animal_age

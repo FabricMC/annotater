@@ -1,0 +1,26 @@
+unpick v4
+
+group float
+   @scope class net.minecraft.world.entity.item.ItemEntity
+   net.minecraft.world.entity.item.ItemEntity.FLOAT_HEIGHT
+
+group int
+   @scope class net.minecraft.world.entity.item.ItemEntity
+   net.minecraft.world.entity.item.ItemEntity.LIFETIME
+
+group int item_pickup_delay
+   net.minecraft.world.entity.item.ItemEntity.INFINITE_PICKUP_DELAY
+
+target_field net.minecraft.world.entity.item.ItemEntity pickupDelay I item_pickup_delay
+
+group int item_lifetime
+   net.minecraft.world.entity.item.ItemEntity.DEFAULT_AGE
+   net.minecraft.world.entity.item.ItemEntity.INFINITE_LIFETIME
+   net.minecraft.world.entity.item.ItemEntity.LIFETIME
+
+target_field net.minecraft.world.entity.item.ItemEntity age I item_lifetime
+
+group int item_health
+   net.minecraft.world.entity.item.ItemEntity.DEFAULT_HEALTH
+
+target_field net.minecraft.world.entity.item.ItemEntity health I item_health

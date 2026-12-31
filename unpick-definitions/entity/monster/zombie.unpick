@@ -1,0 +1,7 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.entity.monster.zombie.Zombie hurtServer (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/damagesource/DamageSource;F)Z
+   net.minecraft.world.entity.monster.zombie.Zombie.REINFORCEMENT_ATTEMPTS
+   net.minecraft.world.entity.monster.zombie.Zombie.REINFORCEMENT_RANGE_MAX
+   net.minecraft.world.entity.monster.zombie.Zombie.REINFORCEMENT_RANGE_MIN

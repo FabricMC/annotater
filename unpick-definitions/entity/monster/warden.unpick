@@ -1,0 +1,51 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.entity.monster.warden.Warden
+   net.minecraft.world.entity.monster.warden.Warden.VIBRATION_COOLDOWN_TICKS
+   net.minecraft.world.entity.monster.warden.Warden.TIME_TO_USE_MELEE_UNTIL_SONIC_BOOM
+   net.minecraft.world.entity.monster.warden.Warden.RECENT_PROJECTILE_TICK_THRESHOLD
+group double
+   @scope method net.minecraft.world.entity.monster.warden.Warden createAttributes ()Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder;
+   net.minecraft.world.entity.monster.warden.Warden.MAX_HEALTH
+   net.minecraft.world.entity.monster.warden.Warden.MOVEMENT_SPEED_WHEN_FIGHTING
+   net.minecraft.world.entity.monster.warden.Warden.KNOCKBACK_RESISTANCE
+   net.minecraft.world.entity.monster.warden.Warden.ATTACK_KNOCKBACK
+   net.minecraft.world.entity.monster.warden.Warden.ATTACK_DAMAGE
+   net.minecraft.world.entity.monster.warden.Warden.FOLLOW_RANGE
+group int
+   @scope method net.minecraft.world.entity.monster.warden.Warden customServerAiStep (Lnet/minecraft/server/level/ServerLevel;)V
+   net.minecraft.world.entity.monster.warden.Warden.DARKNESS_INTERVAL
+group int
+   @scope method net.minecraft.world.entity.monster.warden.Warden increaseAngerAt (Lnet/minecraft/world/entity/Entity;)V
+   net.minecraft.world.entity.monster.warden.Warden.DEFAULT_ANGER
+group int
+   @scope method net.minecraft.world.entity.monster.warden.Warden$VibrationUser onReceiveVibration (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/Holder;Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/entity/Entity;F)V
+   net.minecraft.world.entity.monster.warden.Warden.PROJECTILE_ANGER
+group int
+   @scope method net.minecraft.world.entity.monster.warden.Warden hurtServer (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/damagesource/DamageSource;F)Z
+   net.minecraft.world.entity.monster.warden.Warden.ON_HURT_ANGER_BOOST
+group int
+   @scope method net.minecraft.world.entity.monster.warden.Warden doPush (Lnet/minecraft/world/entity/Entity;)V
+   net.minecraft.world.entity.monster.warden.Warden.TOUCH_COOLDOWN_TICKS
+group int
+   @scope method net.minecraft.world.entity.monster.warden.Warden clientDiggingParticles (Lnet/minecraft/world/entity/AnimationState;)V
+   net.minecraft.world.entity.monster.warden.Warden.DIGGING_PARTICLES_AMOUNT
+group float
+   @scope method net.minecraft.world.entity.monster.warden.Warden clientDiggingParticles (Lnet/minecraft/world/entity/AnimationState;)V
+   net.minecraft.world.entity.monster.warden.Warden.DIGGING_PARTICLES_DURATION
+   net.minecraft.world.entity.monster.warden.Warden.DIGGING_PARTICLES_OFFSET
+group float
+   @scope method net.minecraft.world.entity.monster.warden.Warden$VibrationUser onReceiveVibration (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/Holder;Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/entity/Entity;F)V
+   net.minecraft.world.entity.monster.warden.Warden.PROJECTILE_ANGER_DISTANCE
+
+group float
+   @scope class net.minecraft.world.entity.monster.warden.WardenAi
+   net.minecraft.world.entity.monster.warden.WardenAi.SPEED_MULTIPLIER_WHEN_IDLING
+   net.minecraft.world.entity.monster.warden.WardenAi.SPEED_MULTIPLIER_WHEN_INVESTIGATING
+   net.minecraft.world.entity.monster.warden.WardenAi.SPEED_MULTIPLIER_WHEN_FIGHTING
+group int
+   @scope class net.minecraft.world.entity.monster.warden.WardenAi
+   net.minecraft.world.entity.monster.warden.WardenAi.MELEE_ATTACK_COOLDOWN
+   net.minecraft.world.entity.monster.warden.WardenAi.DIGGING_COOLDOWN
+   net.minecraft.world.entity.monster.warden.WardenAi.DISTURBANCE_LOCATION_EXPIRY_TIME

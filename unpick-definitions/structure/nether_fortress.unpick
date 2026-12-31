@@ -1,0 +1,199 @@
+unpick v4
+
+#: Magic start Y
+group int
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressStructure findGenerationPoint (Lnet/minecraft/world/level/levelgen/structure/Structure$GenerationContext;)Ljava/util/Optional;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces.MAGIC_START_Y
+
+#: BridgeCrossing dimensions
+group int box_width
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$BridgeCrossing <init> (IILnet/minecraft/core/Direction;)V
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$BridgeCrossing createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$BridgeCrossing;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$BridgeCrossing.WIDTH
+
+group int box_height
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$BridgeCrossing <init> (IILnet/minecraft/core/Direction;)V
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$BridgeCrossing createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$BridgeCrossing;   
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$BridgeCrossing.HEIGHT
+
+group int box_depth
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$BridgeCrossing <init> (IILnet/minecraft/core/Direction;)V
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$BridgeCrossing createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$BridgeCrossing; 
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$BridgeCrossing.DEPTH
+
+#: BridgeEndFiller dimensions
+group int box_width
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$BridgeEndFiller createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$BridgeEndFiller;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$BridgeEndFiller.WIDTH
+
+group int box_height
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$BridgeEndFiller createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$BridgeEndFiller;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$BridgeEndFiller.HEIGHT
+
+group int box_depth
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$BridgeEndFiller createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$BridgeEndFiller;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$BridgeEndFiller.DEPTH
+
+#: BridgeStraight dimensions
+group int box_width
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$BridgeStraight createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$BridgeStraight;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$BridgeStraight.WIDTH
+
+group int box_height
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$BridgeStraight createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$BridgeStraight;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$BridgeStraight.HEIGHT
+
+group int box_depth
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$BridgeStraight createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$BridgeStraight;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$BridgeStraight.DEPTH
+
+#: CastleCorridorStairs dimensions
+group int box_width
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleCorridorStairsPiece createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$CastleCorridorStairsPiece;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleCorridorStairsPiece.WIDTH
+
+group int box_height
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleCorridorStairsPiece createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$CastleCorridorStairsPiece;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleCorridorStairsPiece.HEIGHT
+
+group int box_depth
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleCorridorStairsPiece createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$CastleCorridorStairsPiece;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleCorridorStairsPiece.DEPTH
+
+#: CastleCorridorTBalcony dimensions
+group int box_width
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleCorridorTBalconyPiece createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$CastleCorridorTBalconyPiece;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleCorridorTBalconyPiece.WIDTH
+
+group int box_height
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleCorridorTBalconyPiece createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$CastleCorridorTBalconyPiece;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleCorridorTBalconyPiece.HEIGHT
+
+group int box_depth
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleCorridorTBalconyPiece createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$CastleCorridorTBalconyPiece;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleCorridorTBalconyPiece.DEPTH
+
+#: CastleEntrance dimensions
+group int box_width
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleEntrance createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$CastleEntrance;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleEntrance.WIDTH
+
+group int box_height
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleEntrance createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$CastleEntrance;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleEntrance.HEIGHT
+
+group int box_depth
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleEntrance createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$CastleEntrance;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleEntrance.DEPTH
+
+#: CastleSmallCorridorCrossing dimensions
+group int box_width
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleSmallCorridorCrossingPiece createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$CastleSmallCorridorCrossingPiece;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleSmallCorridorCrossingPiece.WIDTH
+
+group int box_height
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleSmallCorridorCrossingPiece createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$CastleSmallCorridorCrossingPiece;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleSmallCorridorCrossingPiece.HEIGHT
+
+group int box_depth
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleSmallCorridorCrossingPiece createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$CastleSmallCorridorCrossingPiece;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleSmallCorridorCrossingPiece.DEPTH
+
+#: CastleSmallCorridorLeftTurn dimensions
+group int box_width
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleSmallCorridorLeftTurnPiece createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$CastleSmallCorridorLeftTurnPiece;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleSmallCorridorLeftTurnPiece.WIDTH
+
+group int box_height
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleSmallCorridorLeftTurnPiece createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$CastleSmallCorridorLeftTurnPiece;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleSmallCorridorLeftTurnPiece.HEIGHT
+
+group int box_depth
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleSmallCorridorLeftTurnPiece createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$CastleSmallCorridorLeftTurnPiece;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleSmallCorridorLeftTurnPiece.DEPTH
+
+#: CastleSmallCorridor dimensions
+group int box_width
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleSmallCorridorPiece createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$CastleSmallCorridorPiece;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleSmallCorridorPiece.WIDTH
+
+group int box_height
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleSmallCorridorPiece createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$CastleSmallCorridorPiece;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleSmallCorridorPiece.HEIGHT
+
+group int box_depth
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleSmallCorridorPiece createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$CastleSmallCorridorPiece;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleSmallCorridorPiece.DEPTH
+
+#: CastleSmallCorridorRightTurn dimensions
+group int box_width
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleSmallCorridorRightTurnPiece createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$CastleSmallCorridorRightTurnPiece;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleSmallCorridorRightTurnPiece.WIDTH
+
+group int box_height
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleSmallCorridorRightTurnPiece createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$CastleSmallCorridorRightTurnPiece;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleSmallCorridorRightTurnPiece.HEIGHT
+
+group int box_depth
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleSmallCorridorRightTurnPiece createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$CastleSmallCorridorRightTurnPiece;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleSmallCorridorRightTurnPiece.DEPTH
+
+#: CastleStalkRoom dimensions
+group int box_width
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleStalkRoom createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$CastleStalkRoom;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleStalkRoom.WIDTH
+
+group int box_height
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleStalkRoom createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$CastleStalkRoom;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleStalkRoom.HEIGHT
+
+group int box_depth
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleStalkRoom createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$CastleStalkRoom;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$CastleStalkRoom.DEPTH
+
+#: MonsterThrone dimensions
+group int box_width
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$MonsterThrone createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;IIIILnet/minecraft/core/Direction;)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$MonsterThrone;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$MonsterThrone.WIDTH
+
+group int box_height
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$MonsterThrone createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;IIIILnet/minecraft/core/Direction;)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$MonsterThrone;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$MonsterThrone.HEIGHT
+
+group int box_depth
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$MonsterThrone createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;IIIILnet/minecraft/core/Direction;)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$MonsterThrone;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$MonsterThrone.DEPTH
+
+#: RoomCrossing dimensions
+group int box_width
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$RoomCrossing createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$RoomCrossing;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$RoomCrossing.WIDTH
+
+group int box_height
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$RoomCrossing createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$RoomCrossing;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$RoomCrossing.HEIGHT
+
+group int box_depth
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$RoomCrossing createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$RoomCrossing;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$RoomCrossing.DEPTH
+
+#: StairsRoom dimensions
+group int box_width
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$StairsRoom createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;IIIILnet/minecraft/core/Direction;)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$StairsRoom;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$StairsRoom.WIDTH
+
+group int box_height
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$StairsRoom createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;IIIILnet/minecraft/core/Direction;)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$StairsRoom;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$StairsRoom.HEIGHT
+
+group int box_depth
+   @scope method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$StairsRoom createPiece (Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;IIIILnet/minecraft/core/Direction;)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$StairsRoom;
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$StairsRoom.DEPTH
+
+#: Depth
+group int nether_fortress_depth
+   net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces.MAX_DEPTH
+
+target_method net.minecraft.world.level.levelgen.structure.structures.NetherFortressPieces$NetherBridgePiece generatePiece (Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$StartPiece;Ljava/util/List;Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/util/RandomSource;IIILnet/minecraft/core/Direction;I)Lnet/minecraft/world/level/levelgen/structure/structures/NetherFortressPieces$NetherBridgePiece;
+   param 8 nether_fortress_depth
+

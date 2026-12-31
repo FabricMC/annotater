@@ -1,0 +1,17 @@
+unpick v4
+
+group int container_slot_id
+   net.minecraft.world.inventory.AbstractContainerMenu.SLOT_CLICKED_OUTSIDE
+
+target_method net.minecraft.world.inventory.AbstractContainerMenu doClick (IILnet/minecraft/world/inventory/ContainerInput;Lnet/minecraft/world/entity/player/Player;)V
+   param 0 container_slot_id
+target_method net.minecraft.world.inventory.AbstractContainerMenu clicked (IILnet/minecraft/world/inventory/ContainerInput;Lnet/minecraft/world/entity/player/Player;)V
+   param 0 container_slot_id
+target_method net.minecraft.world.inventory.AbstractContainerMenu isValidSlotIndex (I)Z
+   param 0 container_slot_id
+
+target_method net.minecraft.client.gui.screens.inventory.AbstractContainerScreen slotClicked (Lnet/minecraft/world/inventory/Slot;IILnet/minecraft/world/inventory/ContainerInput;)V
+   param 1 container_slot_id
+
+target_method net.minecraft.client.multiplayer.MultiPlayerGameMode handleContainerInput (IIILnet/minecraft/world/inventory/ContainerInput;Lnet/minecraft/world/entity/player/Player;)V
+   param 1 container_slot_id

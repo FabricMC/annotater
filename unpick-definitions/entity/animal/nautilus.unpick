@@ -1,0 +1,73 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.entity.animal.nautilus.AbstractNautilus
+   net.minecraft.world.entity.animal.nautilus.AbstractNautilus.INVENTORY_SLOT_OFFSET
+   net.minecraft.world.entity.animal.nautilus.AbstractNautilus.SMALL_RESTRICTION_RADIUS
+   net.minecraft.world.entity.animal.nautilus.AbstractNautilus.LARGE_RESTRICTION_RADIUS
+   net.minecraft.world.entity.animal.nautilus.AbstractNautilus.RESTRICTION_RADIUS_BUFFER
+   net.minecraft.world.entity.animal.nautilus.AbstractNautilus.EFFECT_DURATION
+
+group double
+   @scope class net.minecraft.world.entity.animal.nautilus.AbstractNautilus
+   net.minecraft.world.entity.animal.nautilus.AbstractNautilus.NAUTILUS_WATER_RESISTANCE
+   net.minecraft.world.entity.animal.nautilus.AbstractNautilus.BUBBLE_SPREAD_FACTOR
+   net.minecraft.world.entity.animal.nautilus.AbstractNautilus.BUBBLE_DIRECTION_SCALE
+   net.minecraft.world.entity.animal.nautilus.AbstractNautilus.BUBBLE_Y_OFFSET
+   net.minecraft.world.entity.animal.nautilus.AbstractNautilus.BUBBLE_PROBABILITY_MULTIPLIER
+   net.minecraft.world.entity.animal.nautilus.AbstractNautilus.BUBBLE_PROBABILITY_MIN
+   net.minecraft.world.entity.animal.nautilus.AbstractNautilus.BUBBLE_PROBABILITY_MAX
+
+group float
+   @scope class net.minecraft.world.entity.animal.nautilus.AbstractNautilus
+   net.minecraft.world.entity.animal.nautilus.AbstractNautilus.IN_WATER_SPEED_MODIFIER
+   net.minecraft.world.entity.animal.nautilus.AbstractNautilus.RIDDEN_SPEED_MODIFIER_IN_WATER
+   net.minecraft.world.entity.animal.nautilus.AbstractNautilus.RIDDEN_SPEED_MODIFIER_ON_LAND
+
+group int
+   @scope method net.minecraft.world.entity.animal.nautilus.AbstractNautilus executeRidersJump (FLnet/minecraft/world/entity/player/Player;)V
+   @scope method net.minecraft.world.entity.animal.nautilus.AbstractNautilus onSyncedDataUpdated (Lnet/minecraft/network/syncher/EntityDataAccessor;)V
+   net.minecraft.world.entity.animal.nautilus.AbstractNautilus.DASH_COOLDOWN_TICKS
+
+group float
+   @scope method net.minecraft.world.entity.animal.nautilus.AbstractNautilus executeRidersJump (FLnet/minecraft/world/entity/player/Player;)V
+   net.minecraft.world.entity.animal.nautilus.AbstractNautilus.DASH_MOMENTUM_IN_WATER
+   net.minecraft.world.entity.animal.nautilus.AbstractNautilus.DASH_MOMENTUM_ON_LAND
+
+group int
+   @scope class net.minecraft.world.entity.animal.nautilus.Nautilus
+   net.minecraft.world.entity.animal.nautilus.Nautilus.NAUTILUS_TOTAL_AIR_SUPPLY
+
+group float
+   @scope class net.minecraft.world.entity.animal.nautilus.NautilusAi
+   net.minecraft.world.entity.animal.nautilus.NautilusAi.SPEED_MULTIPLIER_WHEN_IDLING_IN_WATER
+   net.minecraft.world.entity.animal.nautilus.NautilusAi.SPEED_MULTIPLIER_WHEN_TEMPTED
+   net.minecraft.world.entity.animal.nautilus.NautilusAi.SPEED_MULTIPLIER_WHEN_MAKING_LOVE
+   net.minecraft.world.entity.animal.nautilus.NautilusAi.SPEED_MULTIPLIER_WHEN_PANICKING
+   net.minecraft.world.entity.animal.nautilus.NautilusAi.SPEED_WHEN_ATTACKING
+   net.minecraft.world.entity.animal.nautilus.NautilusAi.ATTACK_KNOCKBACK_FORCE
+
+group int
+   @scope class net.minecraft.world.entity.animal.nautilus.NautilusAi
+   net.minecraft.world.entity.animal.nautilus.NautilusAi.TIME_BETWEEN_ATTACKS
+
+group double
+   @scope class net.minecraft.world.entity.animal.nautilus.NautilusAi
+   net.minecraft.world.entity.animal.nautilus.NautilusAi.MAX_CHARGE_DISTANCE
+   net.minecraft.world.entity.animal.nautilus.NautilusAi.MAX_TARGET_DETECTION_DISTANCE
+
+group float
+   @scope class net.minecraft.world.entity.animal.nautilus.ZombieNautilusAi
+   net.minecraft.world.entity.animal.nautilus.ZombieNautilusAi.SPEED_MULTIPLIER_WHEN_IDLING_IN_WATER
+   net.minecraft.world.entity.animal.nautilus.ZombieNautilusAi.SPEED_MULTIPLIER_WHEN_TEMPTED
+   net.minecraft.world.entity.animal.nautilus.ZombieNautilusAi.SPEED_WHEN_ATTACKING
+   net.minecraft.world.entity.animal.nautilus.ZombieNautilusAi.ATTACK_KNOCKBACK_FORCE
+
+group int
+   @scope class net.minecraft.world.entity.animal.nautilus.ZombieNautilusAi
+   net.minecraft.world.entity.animal.nautilus.ZombieNautilusAi.TIME_BETWEEN_ATTACKS
+
+group double
+   @scope class net.minecraft.world.entity.animal.nautilus.ZombieNautilusAi
+   net.minecraft.world.entity.animal.nautilus.ZombieNautilusAi.MAX_CHARGE_DISTANCE
+   net.minecraft.world.entity.animal.nautilus.ZombieNautilusAi.MAX_TARGET_DETECTION_DISTANCE

@@ -1,0 +1,53 @@
+unpick v4
+
+# LegacyRandomSource
+group int
+   @scope class net.minecraft.world.level.levelgen.LegacyRandomSource
+   net.minecraft.world.level.levelgen.LegacyRandomSource.MODULUS_BITS
+
+group long
+   @scope class net.minecraft.world.level.levelgen.LegacyRandomSource
+   net.minecraft.world.level.levelgen.LegacyRandomSource.MODULUS_MASK
+   net.minecraft.world.level.levelgen.LegacyRandomSource.MULTIPLIER
+   net.minecraft.world.level.levelgen.LegacyRandomSource.INCREMENT
+
+# BitRandomSource
+group float
+   @scope class net.minecraft.world.level.levelgen.BitRandomSource
+   net.minecraft.world.level.levelgen.BitRandomSource.FLOAT_MULTIPLIER
+   net.minecraft.world.level.levelgen.BitRandomSource.DOUBLE_MULTIPLIER
+
+# SingleThreadedRandomSource
+group int
+   @scope class net.minecraft.world.level.levelgen.SingleThreadedRandomSource
+   net.minecraft.world.level.levelgen.SingleThreadedRandomSource.MODULUS_BITS
+
+group long
+   @scope class net.minecraft.world.level.levelgen.SingleThreadedRandomSource
+   net.minecraft.world.level.levelgen.SingleThreadedRandomSource.MODULUS_MASK
+   net.minecraft.world.level.levelgen.SingleThreadedRandomSource.MULTIPLIER
+   net.minecraft.world.level.levelgen.SingleThreadedRandomSource.INCREMENT
+
+# ThreadSafeLegacyRandomSource
+group int
+   @scope class net.minecraft.world.level.levelgen.ThreadSafeLegacyRandomSource
+   net.minecraft.world.level.levelgen.ThreadSafeLegacyRandomSource.MODULUS_BITS
+
+group long
+   @scope class net.minecraft.world.level.levelgen.ThreadSafeLegacyRandomSource
+   net.minecraft.world.level.levelgen.ThreadSafeLegacyRandomSource.MODULUS_MASK
+   net.minecraft.world.level.levelgen.ThreadSafeLegacyRandomSource.MULTIPLIER
+   net.minecraft.world.level.levelgen.ThreadSafeLegacyRandomSource.INCREMENT
+
+# XoroshiroRandomSource
+group float
+   @scope class net.minecraft.world.level.levelgen.XoroshiroRandomSource
+   net.minecraft.world.level.levelgen.XoroshiroRandomSource.FLOAT_UNIT
+   net.minecraft.world.level.levelgen.XoroshiroRandomSource.DOUBLE_UNIT
+
+# RandomSupport
+group long
+   @scope class net.minecraft.world.level.levelgen.RandomSupport
+   @scope method net.minecraft.world.level.levelgen.Xoroshiro128PlusPlus <init> (JJ)V
+   net.minecraft.world.level.levelgen.RandomSupport.GOLDEN_RATIO_64
+   net.minecraft.world.level.levelgen.RandomSupport.SILVER_RATIO_64

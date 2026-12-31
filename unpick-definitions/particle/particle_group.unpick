@@ -1,0 +1,10 @@
+unpick v4
+
+group int resevoir_start
+   net.minecraft.client.particle.ParticleGroup.MAX_PARTICLES - net.minecraft.client.particle.ParticleGroup.RESERVOIR_SIZE
+target_field net.minecraft.client.particle.ParticleGroup RESERVOIR_START I resevoir_start
+group int
+   @scope class net.minecraft.client.particle.ParticleGroup
+   net.minecraft.client.particle.ParticleGroup.MAX_PARTICLES
+   net.minecraft.client.particle.ParticleGroup.RESERVOIR_SIZE
+   net.minecraft.client.particle.ParticleGroup.RESERVOIR_START

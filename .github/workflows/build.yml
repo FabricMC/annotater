@@ -14,6 +14,7 @@ jobs:
         with:
           node-version-file: .nvmrc
       - run: npm ci
+      - uses: ./.github/actions/setup-maven-central-mirror
       - run: ./gradlew build --stacktrace --warning-mode fail
       - uses: actions/upload-artifact@v7
         with:
@@ -29,4 +30,5 @@ jobs:
           distribution: 'microsoft'
       - uses: actions/checkout@v7
       - uses: gradle/actions/wrapper-validation@v6
+      - uses: ./.github/actions/setup-maven-central-mirror
       - run: ./gradlew :filament:build

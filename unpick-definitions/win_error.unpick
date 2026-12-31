@@ -1,0 +1,6 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.util.NativeModuleLister
+   com.sun.jna.platform.win32.WinError.ERROR_RESOURCE_DATA_NOT_FOUND
+   com.sun.jna.platform.win32.WinError.ERROR_RESOURCE_TYPE_NOT_FOUND

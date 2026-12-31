@@ -1,0 +1,16 @@
+unpick v4
+
+group String
+   @scope class net.minecraft.nbt.NbtUtils
+   net.minecraft.nbt.NbtUtils.SNBT_DATA_TAG
+   net.minecraft.nbt.NbtUtils.ELEMENT_SEPARATOR
+   net.minecraft.nbt.NbtUtils.LEGACY_BLOCK_STATE_ID_TAG
+   net.minecraft.nbt.NbtUtils.LEGACY_BLOCKSTATE_PROPERTY_TAG
+
+group int
+   @scope class net.minecraft.nbt.NbtUtils
+   net.minecraft.nbt.NbtUtils.NOT_FOUND
+   net.minecraft.nbt.NbtUtils.BLOCK_STATE_ID_PROPERTIES_RENAME_VERSION
+   net.minecraft.nbt.NbtUtils.PROPERTIES_START
+   net.minecraft.nbt.NbtUtils.PROPERTIES_END
+   net.minecraft.nbt.NbtUtils.KEY_VALUE_SEPARATOR

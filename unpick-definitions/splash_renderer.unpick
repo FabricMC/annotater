@@ -1,0 +1,10 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.gui.components.SplashRenderer
+   net.minecraft.client.gui.components.SplashRenderer.WIDTH_OFFSET
+   net.minecraft.client.gui.components.SplashRenderer.HEIGH_OFFSET
+
+group float
+   @scope class net.minecraft.client.gui.components.SplashRenderer
+   net.minecraft.client.gui.components.SplashRenderer.TEXT_ANGLE

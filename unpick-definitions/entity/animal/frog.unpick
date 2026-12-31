@@ -1,0 +1,21 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.entity.animal.frog.Frog calculateFallDamage (DF)I
+   net.minecraft.world.entity.animal.frog.Frog.FROG_FALL_DAMAGE_REDUCTION
+group float
+   @scope method net.minecraft.world.entity.animal.frog.FrogAi initCoreActivity ()Lnet/minecraft/world/entity/ai/ActivityData;
+   net.minecraft.world.entity.animal.frog.FrogAi.SPEED_MULTIPLIER_WHEN_PANICKING
+group float
+   @scope method net.minecraft.world.entity.animal.frog.FrogAi initSwimActivity ()Lnet/minecraft/world/entity/ai/ActivityData;
+   net.minecraft.world.entity.animal.frog.FrogAi.SPEED_MULTIPLIER_IN_WATER
+group int
+   @scope method net.minecraft.world.entity.animal.frog.FrogAi initJumpActivity ()Lnet/minecraft/world/entity/ai/ActivityData;
+   net.minecraft.world.entity.animal.frog.FrogAi.MAX_LONG_JUMP_HEIGHT
+   net.minecraft.world.entity.animal.frog.FrogAi.MAX_LONG_JUMP_WIDTH
+group float
+   @scope method net.minecraft.world.entity.animal.frog.FrogAi initJumpActivity ()Lnet/minecraft/world/entity/ai/ActivityData;
+   net.minecraft.world.entity.animal.frog.FrogAi.MAX_JUMP_VELOCITY_MULTIPLIER
+group float
+   @scope method net.minecraft.world.entity.animal.frog.FrogAi lambda$initSwimActivity$0 (Lnet/minecraft/world/entity/LivingEntity;)Ljava/lang/Float;
+   net.minecraft.world.entity.animal.frog.FrogAi.SPEED_MULTIPLIER_WHEN_TEMPTED

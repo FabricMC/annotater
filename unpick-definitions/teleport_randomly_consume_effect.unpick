@@ -1,0 +1,17 @@
+unpick v4
+
+group float
+   @scope class net.minecraft.world.item.consume_effects.TeleportRandomlyConsumeEffect
+   @strict
+   net.minecraft.world.item.consume_effects.TeleportRandomlyConsumeEffect.DEFAULT_DIAMETER
+
+group float diameter
+   net.minecraft.world.item.consume_effects.TeleportRandomlyConsumeEffect.DEFAULT_DIAMETER
+
+target_method net.minecraft.world.item.consume_effects.TeleportRandomlyConsumeEffect <init> (FZ)V
+   param 0 diameter
+
+target_method net.minecraft.world.item.consume_effects.TeleportRandomlyConsumeEffect diameter ()F
+   return diameter
+
+target_field net.minecraft.world.item.consume_effects.TeleportRandomlyConsumeEffect diameter F diameter

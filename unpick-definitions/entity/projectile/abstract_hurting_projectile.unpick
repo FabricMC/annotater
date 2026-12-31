@@ -1,0 +1,9 @@
+unpick v4
+
+group double
+   @scope class net.minecraft.world.entity.projectile.hurtingprojectile.AbstractHurtingProjectile
+   net.minecraft.world.entity.projectile.hurtingprojectile.AbstractHurtingProjectile.INITAL_ACCELERATION_POWER
+
+group double
+   @scope method net.minecraft.world.entity.projectile.hurtingprojectile.AbstractHurtingProjectile onDeflection (Z)V
+   net.minecraft.world.entity.projectile.hurtingprojectile.AbstractHurtingProjectile.DEFLECTION_SCALE

@@ -1,0 +1,6 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.item.component.WritableBookContent
+   net.minecraft.world.item.component.WritableBookContent.PAGE_EDIT_LENGTH
+   net.minecraft.world.item.component.WritableBookContent.MAX_PAGES

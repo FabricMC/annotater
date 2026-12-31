@@ -1,0 +1,49 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.entity.monster.breeze.Breeze
+   net.minecraft.world.entity.monster.breeze.Breeze.SLIDE_PARTICLES_AMOUNT
+   net.minecraft.world.entity.monster.breeze.Breeze.JUMP_TRAIL_DURATION_TICKS
+group int
+   @scope method net.minecraft.world.entity.monster.breeze.Breeze emitJumpTrailParticles ()V
+   net.minecraft.world.entity.monster.breeze.Breeze.JUMP_TRAIL_PARTICLES_AMOUNT
+group float
+   @scope method net.minecraft.world.entity.monster.breeze.Breeze withinInnerCircleRange (Lnet/minecraft/world/phys/Vec3;)Z
+   net.minecraft.world.entity.monster.breeze.Breeze.JUMP_CIRCLE_DISTANCE_Y
+group float
+   @scope method net.minecraft.world.entity.monster.breeze.Breeze causeFallDamage (DFLnet/minecraft/world/damagesource/DamageSource;)Z
+   net.minecraft.world.entity.monster.breeze.Breeze.FALL_DISTANCE_SOUND_TRIGGER_THRESHOLD
+group int
+   @scope method net.minecraft.world.entity.monster.breeze.Breeze tick ()V
+   net.minecraft.world.entity.monster.breeze.Breeze.WHIRL_SOUND_FREQUENCY_MAX
+
+group float
+   @scope class net.minecraft.world.entity.monster.breeze.BreezeAi
+   net.minecraft.world.entity.monster.breeze.BreezeAi.SPEED_MULTIPLIER_WHEN_SLIDING
+group int
+   @scope method net.minecraft.world.entity.monster.breeze.BreezeAi initFightActivity (Lnet/minecraft/world/entity/monster/breeze/Breeze;)Lnet/minecraft/world/entity/ai/ActivityData;
+   net.minecraft.world.entity.monster.breeze.BreezeAi.TICKS_TO_REMEMBER_SEEN_TARGET
+
+group float
+   @scope method net.minecraft.world.entity.monster.breeze.BreezeUtil getMaxLineOfSightTestRange (Lnet/minecraft/world/entity/monster/breeze/Breeze;)D
+   net.minecraft.world.entity.monster.breeze.BreezeUtil.MAX_LINE_OF_SIGHT_TEST_RANGE
+
+group int
+   @scope method net.minecraft.world.entity.monster.breeze.LongJump canRun (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/entity/monster/breeze/Breeze;)Z
+   net.minecraft.world.entity.monster.breeze.LongJump.REQUIRED_AIR_BLOCKS_ABOVE
+group int
+   @scope method net.minecraft.world.entity.monster.breeze.LongJump tick (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/entity/monster/breeze/Breeze;J)V
+   net.minecraft.world.entity.monster.breeze.LongJump.JUMP_COOLDOWN_TICKS
+   net.minecraft.world.entity.monster.breeze.LongJump.JUMP_COOLDOWN_WHEN_HURT_TICKS
+group float
+   @scope method net.minecraft.world.entity.monster.breeze.LongJump calculateOptimalJumpVector (Lnet/minecraft/world/entity/monster/breeze/Breeze;Lnet/minecraft/util/RandomSource;Lnet/minecraft/world/phys/Vec3;)Ljava/util/Optional;
+   net.minecraft.world.entity.monster.breeze.LongJump.MAX_JUMP_VELOCITY_MULTIPLIER
+
+group int
+   @scope class net.minecraft.world.entity.monster.breeze.Shoot
+   net.minecraft.world.entity.monster.breeze.Shoot.ATTACK_RANGE_MAX_SQRT
+   net.minecraft.world.entity.monster.breeze.Shoot.UNCERTAINTY_BASE
+   net.minecraft.world.entity.monster.breeze.Shoot.UNCERTAINTY_MULTIPLIER
+group float
+   @scope class net.minecraft.world.entity.monster.breeze.Shoot
+   net.minecraft.world.entity.monster.breeze.Shoot.PROJECTILE_MOVEMENT_SCALE
