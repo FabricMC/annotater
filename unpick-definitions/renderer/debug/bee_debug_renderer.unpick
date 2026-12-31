@@ -6,7 +6,7 @@ group int
 group int
    @scope method net.minecraft.client.renderer.debug.BeeDebugRenderer lambda$doRender$1 (Lnet/minecraft/core/BlockPos;Ljava/util/Map;Lnet/minecraft/util/debug/DebugValueAccess;Lnet/minecraft/core/BlockPos;Lnet/minecraft/util/debug/DebugHiveInfo;)V
    net.minecraft.client.renderer.debug.BeeDebugRenderer.MAX_RENDER_DIST_FOR_BEE_OVERLAY
-group int
+group int argb_color
    @scope class net.minecraft.client.renderer.debug.BeeDebugRenderer
    net.minecraft.client.renderer.debug.BeeDebugRenderer.MAX_TARGETING_DIST
    net.minecraft.client.renderer.debug.BeeDebugRenderer.ORANGE
@@ -15,3 +15,5 @@ group int
 group float
    @scope class net.minecraft.client.renderer.debug.BeeDebugRenderer
    net.minecraft.client.renderer.debug.BeeDebugRenderer.TEXT_SCALE
+target_method net.minecraft.client.renderer.debug.BeeDebugRenderer renderTextOverHive (Ljava/lang/String;Lnet/minecraft/core/BlockPos;II)V
+   param 3 argb_color
