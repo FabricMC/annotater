@@ -1,0 +1,20 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.sounds.JOrbisAudioStream
+   net.minecraft.client.sounds.JOrbisAudioStream.BUFSIZE
+
+group int pageout_result
+   net.minecraft.client.sounds.JOrbisAudioStream.PAGEOUT_RECAPTURE
+   net.minecraft.client.sounds.JOrbisAudioStream.PAGEOUT_NEED_MORE_DATA
+   net.minecraft.client.sounds.JOrbisAudioStream.PAGEOUT_OK
+
+group int packetout_result
+   net.minecraft.client.sounds.JOrbisAudioStream.PACKETOUT_ERROR
+   net.minecraft.client.sounds.JOrbisAudioStream.PACKETOUT_NEED_MORE_DATA
+   net.minecraft.client.sounds.JOrbisAudioStream.PACKETOUT_OK
+
+target_method com.jcraft.jogg.SyncState pageout (Lcom/jcraft/jogg/Page;)I
+   return pageout_result
+target_method com.jcraft.jogg.StreamState packetout (Lcom/jcraft/jogg/Packet;)I
+   return packetout_result

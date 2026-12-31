@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.gui.screens.inventory.BookSignScreen
+   net.minecraft.client.gui.screens.inventory.BookEditScreen.TEXT_WIDTH

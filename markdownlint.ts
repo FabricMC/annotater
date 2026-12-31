@@ -24,12 +24,21 @@ const config: Configuration = {
 const REFERENCE = /^(?:(?![0-9])[\w$]+(?:[.](?![0-9])[\w$]+)*)?(?:#(?![0-9])[\w$]+(?:\(.*\))?)?$/;
 const QUALIFIED_NAME = /^(?:[a-z_][\w$]*\.)+[A-Z_$][\w$]*(?:\.[A-Z_$][\w$]*)*$/;
 const TAG_WITH_REFERENCE = /^\s*@(?:see|throws)\s+([^\s(]+(?:\([^)]*\))?)/;
+const TYPE_PARAM_TAG = /^([ \t]*@param[ \t]+)<([$_A-Za-z][$_A-Za-z0-9]*)>/gm;
 
 const findTokens = (tokens: MicromarkToken[], ...types: string[]): MicromarkToken[] =>
   tokens.flatMap((t) => [
     ...(types.includes(t.type) ? [t] : []),
     ...findTokens(t.children, ...types),
   ]);
+
+// Sanitize the input string before passing it to markdownlint
+const strings = Object.fromEntries(
+  Object.entries((await consumers.json(process.stdin)) as Record<string, string>).map(([name, text]) => [
+    name,
+    text.replace(TYPE_PARAM_TAG, (_, prefix: string, param: string) => `${prefix} ${param} `),
+  ]),
+);
 
 const customRules: Rule[] = [
   {
@@ -97,7 +106,7 @@ const customRules: Rule[] = [
 ];
 
 const results = await markdownlint.lint({
-  strings: (await consumers.json(process.stdin)) as Record<string, string>,
+  strings,
   frontMatter: null,
   config,
   customRules,

@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.client.gui.screens.reporting.ReportPlayerScreen <init> (Lnet/minecraft/client/gui/screens/Screen;Lnet/minecraft/client/multiplayer/chat/report/ReportingContext;Lnet/minecraft/client/gui/screens/social/PlayerEntry;Z)V
+   net.minecraft.client.gui.screens.reporting.ReportPlayerScreen.SPACING

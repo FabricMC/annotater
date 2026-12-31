@@ -1,0 +1,40 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.gui.screens.friends.AbstractFriendsEntryContainerWidget
+   net.minecraft.client.gui.screens.friends.AbstractFriendsEntryContainerWidget.FACE_SIZE
+
+group int
+   @scope class net.minecraft.client.gui.screens.friends.AddFriendWidget
+   net.minecraft.client.gui.screens.friends.AddFriendWidget.WINDOW_MARGIN
+   net.minecraft.client.gui.screens.friends.AddFriendWidget.WINDOW_MARGIN * 2
+   net.minecraft.client.gui.screens.friends.AddFriendWidget.SEPARATOR_HEIGHT
+   net.minecraft.client.gui.screens.friends.AddFriendWidget.INPUT_SPACING
+   net.minecraft.client.gui.screens.friends.AddFriendWidget.SEPARATOR_PADDING
+   net.minecraft.client.gui.screens.friends.AddFriendWidget.PROFILE_NAME_HEIGHT
+   net.minecraft.client.gui.screens.friends.AddFriendWidget.PROFILE_NAME_MARGIN
+
+group int
+   @scope method net.minecraft.client.gui.screens.friends.FriendEntry <init> (Lnet/minecraft/client/Minecraft;Lnet/minecraft/client/gui/screens/friends/FriendsOverlayScreen;Lnet/minecraft/client/gui/screens/social/PlayerSocialManager$PlayerData;Lcom/mojang/authlib/services/response/PresenceStatusDto;ZLjava/lang/Runnable;)V
+   net.minecraft.client.gui.screens.friends.AbstractFriendsEntryContainerWidget.BUTTON_SIZE
+
+group int
+   @scope class net.minecraft.client.gui.screens.friends.FriendsOverlayScreen
+   net.minecraft.client.gui.screens.friends.FriendsOverlayScreen.BG_BORDER_WIDTH
+   net.minecraft.client.gui.screens.friends.FriendsOverlayScreen.OVERLAY_WIDTH
+   net.minecraft.client.gui.screens.friends.FriendsOverlayScreen.TAB_BUTTON_WIDTH
+   net.minecraft.client.gui.screens.friends.FriendsOverlayScreen.TAB_BUTTON_HEIGHT
+
+group int
+   @scope class net.minecraft.client.gui.screens.friends.FriendsOverlayTabButton
+   net.minecraft.client.gui.screens.friends.FriendsOverlayTabButton.UNDERLINE_MARGIN_X
+
+group int
+   @scope method net.minecraft.client.gui.screens.friends.FriendsOverlayTabButton renderFocusUnderline (Lnet/minecraft/client/gui/GuiGraphicsExtractor;Lnet/minecraft/client/gui/Font;I)V
+   net.minecraft.client.gui.screens.friends.FriendsOverlayTabButton.UNDERLINE_HEIGHT
+
+group int
+   @scope class net.minecraft.client.gui.screens.friends.IncomingEntry
+   @scope class net.minecraft.client.gui.screens.friends.OutgoingEntry
+   net.minecraft.client.gui.screens.friends.AbstractFriendsEntryContainerWidget.BUTTON_SIZE
+   net.minecraft.client.gui.screens.friends.AbstractFriendsEntryContainerWidget.SPRITE_TEXTURE_SIZE

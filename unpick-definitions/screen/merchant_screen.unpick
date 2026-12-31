@@ -1,0 +1,38 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.gui.screens.inventory.MerchantScreen
+   net.minecraft.client.gui.screens.inventory.MerchantScreen.TEXTURE_WIDTH
+   net.minecraft.client.gui.screens.inventory.MerchantScreen.TEXTURE_HEIGHT
+   net.minecraft.client.gui.screens.inventory.MerchantScreen.MERCHANT_MENU_PART_X
+   net.minecraft.client.gui.screens.inventory.MerchantScreen.SCROLLER_WIDTH
+   net.minecraft.client.gui.screens.inventory.MerchantScreen.SCROLLER_HEIGHT
+   net.minecraft.client.gui.screens.inventory.MerchantScreen.SCROLL_BAR_HEIGHT
+   net.minecraft.client.gui.screens.inventory.MerchantScreen.SCROLL_BAR_TOP_POS_Y
+   net.minecraft.client.gui.screens.inventory.MerchantScreen.SCROLL_BAR_START_X
+group int
+   @scope method net.minecraft.client.gui.screens.inventory.MerchantScreen extractProgressBar (Lnet/minecraft/client/gui/GuiGraphicsExtractor;IILnet/minecraft/world/item/trading/MerchantOffer;)V
+   net.minecraft.client.gui.screens.inventory.MerchantScreen.PROGRESS_BAR_X
+   net.minecraft.client.gui.screens.inventory.MerchantScreen.PROGRESS_BAR_Y
+group int
+   @scope method net.minecraft.client.gui.screens.inventory.MerchantScreen init ()V
+   @scope method net.minecraft.client.gui.screens.inventory.MerchantScreen extractContents (Lnet/minecraft/client/gui/GuiGraphicsExtractor;IIF)V
+   @scope method net.minecraft.client.gui.screens.inventory.MerchantScreen extractButtonArrows (Lnet/minecraft/client/gui/GuiGraphicsExtractor;Lnet/minecraft/world/item/trading/MerchantOffer;II)V
+   net.minecraft.client.gui.screens.inventory.MerchantScreen.SELL_ITEM_1_X
+   net.minecraft.client.gui.screens.inventory.MerchantScreen.SELL_ITEM_2_X
+   net.minecraft.client.gui.screens.inventory.MerchantScreen.BUY_ITEM_X
+group int
+   @scope method net.minecraft.client.gui.screens.inventory.MerchantScreen extractLabels (Lnet/minecraft/client/gui/GuiGraphicsExtractor;II)V
+   net.minecraft.client.gui.screens.inventory.MerchantScreen.LABEL_Y
+group int
+   @scope method net.minecraft.client.gui.screens.inventory.MerchantScreen init ()V
+   @scope method net.minecraft.client.gui.screens.inventory.MerchantScreen extractScroller (Lnet/minecraft/client/gui/GuiGraphicsExtractor;IIIILnet/minecraft/world/item/trading/MerchantOffers;)V
+   @scope method net.minecraft.client.gui.screens.inventory.MerchantScreen extractContents (Lnet/minecraft/client/gui/GuiGraphicsExtractor;IIF)V
+   @scope method net.minecraft.client.gui.screens.inventory.MerchantScreen canScroll (I)Z
+   @scope method net.minecraft.client.gui.screens.inventory.MerchantScreen mouseScrolled (DDDD)Z
+   @scope method net.minecraft.client.gui.screens.inventory.MerchantScreen mouseDragged (Lnet/minecraft/client/input/MouseButtonEvent;DD)Z
+   net.minecraft.client.gui.screens.inventory.MerchantScreen.NUMBER_OF_OFFER_BUTTONS
+group int
+   @scope method net.minecraft.client.gui.screens.inventory.MerchantScreen$TradeOfferButton <init> (Lnet/minecraft/client/gui/screens/inventory/MerchantScreen;IIILnet/minecraft/client/gui/components/Button$OnPress;)V
+   net.minecraft.client.gui.screens.inventory.MerchantScreen.TRADE_BUTTON_WIDTH
+   net.minecraft.client.gui.screens.inventory.MerchantScreen.TRADE_BUTTON_HEIGHT

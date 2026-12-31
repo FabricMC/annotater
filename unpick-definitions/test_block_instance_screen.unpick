@@ -1,0 +1,11 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.gui.screens.inventory.TestInstanceBlockEditScreen
+   net.minecraft.client.gui.screens.inventory.TestInstanceBlockEditScreen.WIDTH
+   net.minecraft.client.gui.screens.inventory.TestInstanceBlockEditScreen.WIDTH / 2
+
+group int
+   @scope method net.minecraft.client.gui.screens.inventory.TestInstanceBlockEditScreen widgetX (II)I
+   @scope method net.minecraft.client.gui.screens.inventory.TestInstanceBlockEditScreen exactWidgetSize (I)F
+   net.minecraft.client.gui.screens.inventory.TestInstanceBlockEditScreen.BUTTON_PADDING

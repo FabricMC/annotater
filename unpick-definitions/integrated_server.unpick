@@ -1,0 +1,6 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.server.IntegratedServer
+   net.minecraft.client.server.IntegratedServer.MIN_SIM_DISTANCE
+   net.minecraft.client.server.IntegratedServer.MAX_PLAYERS

@@ -1,0 +1,8 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.gui.screens.worldselection.AbstractGameRulesScreen
+   net.minecraft.client.gui.screens.worldselection.AbstractGameRulesScreen.SEARCH_BOX_HEIGHT
+group int
+   @scope class net.minecraft.client.gui.screens.worldselection.AbstractGameRulesScreen$RuleList
+   net.minecraft.client.gui.screens.worldselection.AbstractGameRulesScreen$RuleList.ITEM_HEIGHT

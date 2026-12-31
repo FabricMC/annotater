@@ -1,0 +1,35 @@
+unpick v4
+
+group float
+   @scope class net.minecraft.client.gui.screens.recipebook.OverlayRecipeComponent
+   net.minecraft.client.gui.screens.recipebook.OverlayRecipeComponent.ITEM_RENDER_SCALE
+group int
+   @scope class net.minecraft.client.gui.screens.recipebook.OverlayRecipeComponent
+   net.minecraft.client.gui.screens.recipebook.OverlayRecipeComponent.BUTTON_SIZE
+
+group int
+   @scope class net.minecraft.client.gui.screens.recipebook.RecipeBookComponent
+   net.minecraft.client.gui.screens.recipebook.RecipeBookComponent.IMAGE_WIDTH
+   net.minecraft.client.gui.screens.recipebook.RecipeBookComponent.IMAGE_HEIGHT
+   net.minecraft.client.gui.screens.recipebook.RecipeBookComponent.OFFSET_X_POSITION
+   net.minecraft.client.gui.screens.recipebook.RecipeBookComponent.BORDER_WIDTH
+group int
+   @scope method net.minecraft.client.gui.screens.recipebook.RecipeBookComponent lambda$new$0 ()I
+   net.minecraft.client.gui.screens.recipebook.RecipeBookComponent.TICKS_TO_SWAP_SLOT
+
+group int
+   @scope class net.minecraft.client.gui.screens.recipebook.RecipeBookPage
+   net.minecraft.client.gui.screens.recipebook.RecipeBookPage.ITEMS_PER_PAGE
+   net.minecraft.client.gui.screens.recipebook.RecipeBookPage.TURN_PAGE_SPRITE_WIDTH
+   net.minecraft.client.gui.screens.recipebook.RecipeBookPage.TURN_PAGE_SPRITE_HEIGHT
+
+group int
+   @scope class net.minecraft.client.gui.screens.recipebook.RecipeBookTabButton
+   net.minecraft.client.gui.screens.recipebook.RecipeBookTabButton.WIDTH
+   net.minecraft.client.gui.screens.recipebook.RecipeBookTabButton.HEIGHT
+   net.minecraft.client.gui.screens.recipebook.RecipeBookTabButton.ANIMATION_TIME
+
+group int
+   @scope class net.minecraft.client.gui.screens.recipebook.RecipeButton
+   net.minecraft.client.gui.screens.recipebook.RecipeButton.ANIMATION_TIME
+   net.minecraft.client.gui.screens.recipebook.RecipeButton.BACKGROUND_SIZE

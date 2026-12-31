@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.client.renderer.entity.ItemFrameRenderer getBlockLightLevel (Lnet/minecraft/world/entity/decoration/ItemFrame;Lnet/minecraft/core/BlockPos;)I
+   net.minecraft.client.renderer.entity.ItemFrameRenderer.GLOW_FRAME_BRIGHTNESS

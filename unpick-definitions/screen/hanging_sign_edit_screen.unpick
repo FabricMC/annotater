@@ -1,0 +1,5 @@
+unpick v4
+
+group float
+   @scope class net.minecraft.client.gui.screens.inventory.HangingSignEditScreen
+   net.minecraft.client.gui.screens.inventory.HangingSignEditScreen.MAGIC_BACKGROUND_SCALE

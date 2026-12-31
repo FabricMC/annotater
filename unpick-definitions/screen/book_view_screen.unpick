@@ -1,0 +1,21 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.gui.screens.inventory.BookViewScreen
+   net.minecraft.client.gui.screens.inventory.BookViewScreen.PAGE_INDICATOR_TEXT_Y_OFFSET
+   net.minecraft.client.gui.screens.inventory.BookViewScreen.PAGE_TEXT_X_OFFSET
+   net.minecraft.client.gui.screens.inventory.BookViewScreen.PAGE_TEXT_Y_OFFSET
+   net.minecraft.client.gui.screens.inventory.BookViewScreen.TEXT_WIDTH
+   net.minecraft.client.gui.screens.inventory.BookViewScreen.TEXT_HEIGHT
+   net.minecraft.client.gui.screens.inventory.BookViewScreen.PAGE_INDICATOR_X_OFFSET
+   net.minecraft.client.gui.screens.inventory.BookViewScreen.PAGE_BUTTON_Y
+   net.minecraft.client.gui.screens.inventory.BookViewScreen.PAGE_BACK_BUTTON_X
+   net.minecraft.client.gui.screens.inventory.BookViewScreen.PAGE_FORWARD_BUTTON_X
+
+group int
+   @scope method net.minecraft.client.gui.screens.inventory.BookViewScreen backgroundLeft ()I
+   net.minecraft.client.gui.screens.inventory.BookViewScreen.IMAGE_WIDTH
+
+group int
+   @scope method net.minecraft.client.gui.screens.inventory.BookViewScreen menuControlsTop ()I
+   net.minecraft.client.gui.screens.inventory.BookViewScreen.IMAGE_HEIGHT

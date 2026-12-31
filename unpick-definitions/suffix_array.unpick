@@ -1,0 +1,9 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.client.searchtree.SuffixArray generate ()V
+   net.minecraft.client.searchtree.SuffixArray.END_OF_DATA
+group int
+   @scope method net.minecraft.client.searchtree.SuffixArray add (Ljava/lang/Object;Ljava/lang/String;)V
+   @scope method net.minecraft.client.searchtree.SuffixArray getString (I)Ljava/lang/String;
+   net.minecraft.client.searchtree.SuffixArray.END_OF_TEXT_MARKER
