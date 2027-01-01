@@ -1,9 +1,11 @@
 CLASS net/minecraft/world/entity/Entity
+	FIELD syncVelocity Z
+		COMMENT Whether this entity should sync its velocity from the server to client when next able to.
 	FIELD uuid Ljava/util/UUID;
 		COMMENT A [java.util.UUID] used to distinguish between different instances of Entity.
 	METHOD addDeltaMovement (Lnet/minecraft/world/phys/Vec3;)V
 		COMMENT Add the provided velocity vector to this entity's velocity.
-		COMMENT @see #markHurt()
+		COMMENT @see #syncVelocity
 	METHOD defineSynchedData (Lnet/minecraft/network/syncher/SynchedEntityData$Builder;)V
 		COMMENT Defines the data that will be synchronized from the server to the client.
 		COMMENT @see net.minecraft.network.syncher.SynchedEntityData
@@ -36,13 +38,13 @@ CLASS net/minecraft/world/entity/Entity
 		COMMENT
 		COMMENT Additionally, [net.minecraft.world.level.gameevent.GameEvent#ENTITY_DIE] is broadcast.
 	METHOD markHurt ()V
-		COMMENT Mark that this entity has taken damage to perform related actions, such as marking this entity to sync its velocity to clients tracking it.
+		COMMENT Mark that this entity has taken damage to perform related actions.
 	METHOD setDeltaMovement (DDD)V
 		COMMENT Set the velocity of this entity on each axis.
-		COMMENT @see #markHurt()
+		COMMENT @see #syncVelocity
 	METHOD setDeltaMovement (Lnet/minecraft/world/phys/Vec3;)V
 		COMMENT Set the velocity of this entity to the provided velocity vector.
-		COMMENT @see #markHurt()
+		COMMENT @see #syncVelocity
 	METHOD setSharedFlag (IZ)V
 		COMMENT Sets a shared flag that is synchronized from the server to the client.
 		COMMENT @param flag the flag to set
