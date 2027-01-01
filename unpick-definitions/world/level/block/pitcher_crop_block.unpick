@@ -1,0 +1,12 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.level.block.PitcherCropBlock grow (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/core/BlockPos;I)V
+   @scope method net.minecraft.world.level.block.PitcherCropBlock isMaxAge (Lnet/minecraft/world/level/block/state/BlockState;)Z
+   net.minecraft.world.level.block.PitcherCropBlock.MAX_AGE
+group int
+   @scope method net.minecraft.world.level.block.PitcherCropBlock isDouble (I)Z
+   net.minecraft.world.level.block.PitcherCropBlock.DOUBLE_PLANT_AGE_INTERSECTION
+group int
+   @scope method net.minecraft.world.level.block.PitcherCropBlock performBonemeal (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/util/RandomSource;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/block/BonemealSource;)V
+   net.minecraft.world.level.block.PitcherCropBlock.BONEMEAL_INCREASE

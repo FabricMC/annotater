@@ -1,0 +1,6 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.level.block.AbstractCauldronBlock <clinit> ()V
+   @scope method net.minecraft.world.level.block.LayeredCauldronBlock lambda$static$1 (I)Lnet/minecraft/world/phys/shapes/VoxelShape;
+   net.minecraft.world.level.block.AbstractCauldronBlock.FLOOR_LEVEL

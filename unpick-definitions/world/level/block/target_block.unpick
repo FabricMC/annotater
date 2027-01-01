@@ -1,0 +1,6 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.level.block.TargetBlock updateRedstoneOutput (Lnet/minecraft/world/level/LevelAccessor;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/phys/BlockHitResult;Lnet/minecraft/world/entity/Entity;)I
+   net.minecraft.world.level.block.TargetBlock.ACTIVATION_TICKS_ARROWS
+   net.minecraft.world.level.block.TargetBlock.ACTIVATION_TICKS_OTHER

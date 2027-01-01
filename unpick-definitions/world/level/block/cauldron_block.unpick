@@ -1,0 +1,6 @@
+unpick v4
+
+group float
+   @scope method net.minecraft.world.level.block.CauldronBlock shouldHandlePrecipitation (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/level/biome/Biome$Precipitation;)Z
+   net.minecraft.world.level.block.CauldronBlock.RAIN_FILL_CHANCE
+   net.minecraft.world.level.block.CauldronBlock.POWDER_SNOW_FILL_CHANCE

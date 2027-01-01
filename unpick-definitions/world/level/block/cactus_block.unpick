@@ -1,0 +1,12 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.level.block.CactusBlock randomTick (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;Lnet/minecraft/util/RandomSource;)V
+   net.minecraft.world.level.block.CactusBlock.MAX_AGE
+   net.minecraft.world.level.block.CactusBlock.MAX_CACTUS_GROWING_HEIGHT
+   net.minecraft.world.level.block.CactusBlock.ATTEMPT_GROW_CACTUS_FLOWER_AGE
+
+group double
+   @scope method net.minecraft.world.level.block.CactusBlock randomTick (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;Lnet/minecraft/util/RandomSource;)V
+   net.minecraft.world.level.block.CactusBlock.ATTEMPT_GROW_CACTUS_FLOWER_SMALL_CACTUS_CHANCE
+   net.minecraft.world.level.block.CactusBlock.ATTEMPT_GROW_CACTUS_FLOWER_TALL_CACTUS_CHANCE

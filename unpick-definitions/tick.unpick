@@ -72,12 +72,6 @@ target_method net.minecraft.world.effect.MobEffectInstance <init> (Lnet/minecraf
 # Miscellaneous Related Classes
 
 group int
-   @scope class net.minecraft.world.level.block.SnifferEggBlock
-   net.minecraft.world.level.block.SnifferEggBlock.REGULAR_HATCH_TIME_TICKS
-   net.minecraft.world.level.block.SnifferEggBlock.BOOSTED_HATCH_TIME_TICKS
-   net.minecraft.world.level.block.SnifferEggBlock.RANDOM_HATCH_OFFSET_TICKS
-
-group int
    @scope class net.minecraft.world.level.MoonPhase
    net.minecraft.world.level.MoonPhase.PHASE_LENGTH
 

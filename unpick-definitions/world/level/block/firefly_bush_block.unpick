@@ -1,0 +1,11 @@
+unpick v4
+
+group double
+   @scope class net.minecraft.world.level.block.FireflyBushBlock
+   net.minecraft.world.level.block.FireflyBushBlock.FIREFLY_CHANCE_PER_TICK
+   net.minecraft.world.level.block.FireflyBushBlock.FIREFLY_HORIZONTAL_RANGE
+   net.minecraft.world.level.block.FireflyBushBlock.FIREFLY_VERTICAL_RANGE
+group int
+   @scope class net.minecraft.world.level.block.FireflyBushBlock
+   net.minecraft.world.level.block.FireflyBushBlock.FIREFLY_SPAWN_MAX_BRIGHTNESS_LEVEL
+   net.minecraft.world.level.block.FireflyBushBlock.FIREFLY_AMBIENT_SOUND_CHANCE_ONE_IN

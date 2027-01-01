@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.level.block.SporeBlossomBlock
+   net.minecraft.world.level.block.SporeBlossomBlock.ADD_PARTICLE_ATTEMPTS

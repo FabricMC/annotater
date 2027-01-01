@@ -1,0 +1,9 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.level.block.FrostedIceBlock slightlyMelt (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;)Z
+   net.minecraft.world.level.block.FrostedIceBlock.MAX_AGE
+group int
+   @scope class net.minecraft.world.level.block.FrostedIceBlock
+   net.minecraft.world.level.block.FrostedIceBlock.NEIGHBORS_TO_AGE
+   net.minecraft.world.level.block.FrostedIceBlock.NEIGHBORS_TO_MELT

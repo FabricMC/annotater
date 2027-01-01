@@ -1,0 +1,12 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.level.block.LayeredCauldronBlock getEntityInsideCollisionShape (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/world/phys/shapes/VoxelShape;
+   net.minecraft.world.level.block.LayeredCauldronBlock.MIN_FILL_LEVEL
+group int
+   @scope method net.minecraft.world.level.block.LayeredCauldronBlock getPixelContentHeight (I)D
+   net.minecraft.world.level.block.LayeredCauldronBlock.BASE_CONTENT_HEIGHT
+   net.minecraft.world.level.block.LayeredCauldronBlock.HEIGHT_PER_LEVEL
+group int
+   @scope class net.minecraft.world.level.block.LayeredCauldronBlock
+   net.minecraft.world.level.block.LayeredCauldronBlock.MAX_FILL_LEVEL

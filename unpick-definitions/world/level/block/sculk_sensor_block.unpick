@@ -1,0 +1,8 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.level.block.SculkSensorBlock getActiveTicks ()I
+   net.minecraft.world.level.block.SculkSensorBlock.ACTIVE_TICKS
+group int
+   @scope method net.minecraft.world.level.block.SculkSensorBlock deactivate (Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;)V
+   net.minecraft.world.level.block.SculkSensorBlock.COOLDOWN_TICKS

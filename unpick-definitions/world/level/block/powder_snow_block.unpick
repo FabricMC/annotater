@@ -1,0 +1,14 @@
+unpick v4
+
+group float
+   @scope class net.minecraft.world.level.block.PowderSnowBlock
+   net.minecraft.world.level.block.PowderSnowBlock.HORIZONTAL_PARTICLE_MOMENTUM_FACTOR
+   net.minecraft.world.level.block.PowderSnowBlock.NUM_BLOCKS_TO_FALL_INTO_BLOCK
+group float
+   @scope method net.minecraft.world.level.block.PowderSnowBlock entityInside (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/entity/InsideBlockEffectApplier;Z)V
+   net.minecraft.world.level.block.PowderSnowBlock.IN_BLOCK_HORIZONTAL_SPEED_MULTIPLIER
+   net.minecraft.world.level.block.PowderSnowBlock.IN_BLOCK_VERTICAL_SPEED_MULTIPLIER
+group double
+   @scope method net.minecraft.world.level.block.PowderSnowBlock fallOn (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/entity/Entity;D)V
+   net.minecraft.world.level.block.PowderSnowBlock.MINIMUM_FALL_DISTANCE_FOR_SOUND
+   net.minecraft.world.level.block.PowderSnowBlock.MINIMUM_FALL_DISTANCE_FOR_BIG_SOUND

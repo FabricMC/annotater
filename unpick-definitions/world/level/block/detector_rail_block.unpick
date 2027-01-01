@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.level.block.DetectorRailBlock
+   net.minecraft.world.level.block.DetectorRailBlock.PRESSED_CHECK_PERIOD

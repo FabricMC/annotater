@@ -1,0 +1,11 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.level.block.FrogspawnBlock spawnTadpoles (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;Lnet/minecraft/util/RandomSource;)V
+   net.minecraft.world.level.block.FrogspawnBlock.MIN_TADPOLES_SPAWN
+   net.minecraft.world.level.block.FrogspawnBlock.MAX_TADPOLES_SPAWN + 1
+
+group int
+   @scope class net.minecraft.world.level.block.FrogspawnBlock
+   net.minecraft.world.level.block.FrogspawnBlock.DEFAULT_MIN_HATCH_TICK_DELAY
+   net.minecraft.world.level.block.FrogspawnBlock.DEFAULT_MAX_HATCH_TICK_DELAY

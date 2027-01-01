@@ -1,0 +1,15 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.level.block.SculkSpreader
+   @scope class net.minecraft.world.level.block.SculkSpreader$ChargeCursor
+   net.minecraft.world.level.block.SculkSpreader.MAX_CHARGE
+   net.minecraft.world.level.block.SculkSpreader.MAX_CURSORS
+   net.minecraft.world.level.block.SculkSpreader.MAX_CURSOR_DISTANCE
+group int
+   @scope method net.minecraft.world.level.block.SculkSpreader$ChargeCursor lambda$static$3 (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+   @scope method net.minecraft.world.level.block.SculkSpreader$ChargeCursor <init> (Lnet/minecraft/core/BlockPos;I)V
+   net.minecraft.world.level.block.SculkSpreader$ChargeCursor.MAX_CURSOR_DECAY_DELAY
+group int
+   @scope method net.minecraft.world.level.block.SculkSpreader$ChargeCursor canMoveToPos (Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/SculkSpreader;)Z
+   net.minecraft.world.level.block.SculkSpreader$ChargeCursor.MAX_WORLDGEN_SPREAD * net.minecraft.world.level.block.SculkSpreader$ChargeCursor.MAX_WORLDGEN_SPREAD

@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.level.block.CampfireBlock isSmokeyPos (Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;)Z
+   net.minecraft.world.level.block.CampfireBlock.SMOKE_DISTANCE

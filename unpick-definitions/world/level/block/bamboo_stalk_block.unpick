@@ -1,0 +1,12 @@
+unpick v4
+
+group int   
+   @scope method net.minecraft.world.level.block.BambooStalkBlock getStateForPlacement (Lnet/minecraft/world/item/context/BlockPlaceContext;)Lnet/minecraft/world/level/block/state/BlockState;
+   net.minecraft.world.level.block.BambooStalkBlock.AGE_THIN_BAMBOO
+   net.minecraft.world.level.block.BambooStalkBlock.AGE_THICK_BAMBOO
+group int
+   @scope method net.minecraft.world.level.block.BambooStalkBlock isRandomlyTicking (Lnet/minecraft/world/level/block/state/BlockState;)Z
+   net.minecraft.world.level.block.BambooStalkBlock.STAGE_GROWING
+group int
+   @scope class net.minecraft.world.level.block.BambooStalkBlock
+   net.minecraft.world.level.block.BambooStalkBlock.MAX_HEIGHT

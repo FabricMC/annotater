@@ -1,0 +1,9 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.level.block.GrassBlock
+   net.minecraft.world.level.block.GrassBlock.ATTEMPT_COUNT
+group float
+   @scope class net.minecraft.world.level.block.GrassBlock
+   net.minecraft.world.level.block.GrassBlock.GROW_TALL_GRASS_CHANCE
+   net.minecraft.world.level.block.GrassBlock.PLACE_FLOWER_CHANCE
