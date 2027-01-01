@@ -1,0 +1,59 @@
+CLASS net/minecraft/network/codec/StreamCodec
+	COMMENT A codec that is used to serialize a network stream.
+	COMMENT
+	COMMENT Streams codecs serialize to, and deserialize from, [net.minecraft.network.FriendlyByteBuf],
+	COMMENT which is a stream of data. To integrate the classic`FriendlyByteBuf`-based code, use
+	COMMENT [#ofMember(net.minecraft.network.codec.StreamMemberEncoder, net.minecraft.network.codec.StreamDecoder)].
+	COMMENT
+	COMMENT While this serves similar functions as [com.mojang.serialization.Codec]s in the DataFixerUpper library, the two are
+	COMMENT wholy seperate and DataFixerUpper methods cannot be used with this. However, a stream codec may reference a regular
+	COMMENT codec by using [net.minecraft.network.codec.ByteBufCodecs#fromCodec(com.mojang.serialization.Codec)], which serializes
+	COMMENT the data to NBT.
+	COMMENT
+	COMMENT See [net.minecraft.network.codec.ByteBufCodecs] for codecs to serialize various objects.
+	COMMENT
+	COMMENT @param <B> the type of the buffer, typically [io.netty.buffer.ByteBuf], [net.minecraft.network.FriendlyByteBuf], or [net.minecraft.network.RegistryFriendlyByteBuf] depending on what functionality is used during encoding/decoding
+	COMMENT @param <V> the value to be encoded/decoded
+	METHOD apply (Lnet/minecraft/network/codec/StreamCodec$CodecOperation;)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Creates a new stream codec by applying the given `operation` to this stream codec.
+	METHOD cast ()Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT {@return the same codec, casted to work with buffers of type `S`}
+		COMMENT
+		COMMENT For example, [net.minecraft.core.BlockPos#STREAM_CODEC] is defines as `StreamCodec<ByteBuf, BlockPos>` to use this codec where [net.minecraft.network.FriendlyByteBuf] is expected, you can use this method for easy casting.
+	METHOD dispatch (Ljava/util/function/Function;Ljava/util/function/Function;)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Creates a stream codec that dispatches to one of the subcodecs based on the `type`.
+		COMMENT
+		COMMENT For example, subtypes of [net.minecraft.stats.Stat] requires different values to be
+		COMMENT serialized, yet it makes sense to use the same codec for all stats.
+		COMMENT
+		COMMENT @param type a function that takes an object and returns its type
+		COMMENT @param codec a function that takes a type and returns its codec
+	METHOD map (Ljava/util/function/Function;Ljava/util/function/Function;)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Creates a new stream codec that maps its encode input and decode output with `to` and `from` respectively.
+		COMMENT
+		COMMENT This can be used to transform a codec for a simple value (like a string) to a more complex value (like an [net.minecraft.resources.Identifier])
+	METHOD of (Lnet/minecraft/network/codec/StreamEncoder;Lnet/minecraft/network/codec/StreamDecoder;)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Creates a stream codec from the specified `encoder` and `decoder`.
+		COMMENT
+		COMMENT @apiNote
+		COMMENT This method is for when the `encoder` and `decoder` functions are static methods or lambdas. If `encoder` is an instance method, use [#ofMember(net.minecraft.network.codec.StreamMemberEncoder, net.minecraft.network.codec.StreamDecoder)] instead.
+	METHOD ofMember (Lnet/minecraft/network/codec/StreamMemberEncoder;Lnet/minecraft/network/codec/StreamDecoder;)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Creates a stream codec from the specified `encoder` and `decoder`.
+		COMMENT
+		COMMENT @apiNote
+		COMMENT This method is for `encoder` is an instance method. If `encoder` is a static method or a lambda, use [#of(net.minecraft.network.codec.StreamEncoder, net.minecraft.network.codec.StreamDecoder)] instead.
+	METHOD recursive (Ljava/util/function/UnaryOperator;)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Creates a stream codec that references itself during its creation.
+		COMMENT
+		COMMENT For example, [net.minecraft.world.effect.MobEffectInstance]s have a hidden effect, which is itself a `MobEffectInstance`. This method can be used to create codecs for such patterns.
+		COMMENT
+		COMMENT @param factory the factory to create the codec, typically a lambda whose parameter represents the codec under construction
+	METHOD unit (Ljava/lang/Object;)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Creates a stream codec that always decodes to `instance`.
+		COMMENT
+		COMMENT The resulting codec will throw an [java.lang.IllegalStateException] when attempting to encode a value that does not equal (as if by [java.lang.Object#equals]) `instance`.
+		COMMENT
+		COMMENT @implNote
+		COMMENT A unit codec encodes to nothing and always decodes to `instance`.
+		COMMENT
+		COMMENT @param instance The instance to encode/decode

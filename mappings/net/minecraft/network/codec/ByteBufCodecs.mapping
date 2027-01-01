@@ -1,0 +1,245 @@
+CLASS net/minecraft/network/codec/ByteBufCodecs
+	COMMENT A collection of [net.minecraft.network.codec.StreamCodec]s for a variety of objects.
+	METHOD byteArray (I)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Creates a stream codec for a `byte[]`.
+		COMMENT
+		COMMENT The resulting codec throws when attempting to read or write an array bigger than `maxSize` elements.
+		COMMENT
+		COMMENT @param maxSize the maximum array size the resulting codec is expected to handle
+		COMMENT
+		COMMENT @see #BYTE_ARRAY
+		COMMENT @see net.minecraft.network.FriendlyByteBuf#readByteArray()
+		COMMENT @see net.minecraft.network.FriendlyByteBuf#writeByteArray(byte[])
+	METHOD collection (Ljava/util/function/IntFunction;)Lnet/minecraft/network/codec/StreamCodec$CodecOperation;
+		COMMENT Creates a codec operation that transforms a stream codec for some type into a stream codec for a collection of that type.
+		COMMENT
+		COMMENT @implNote
+		COMMENT Collections are encoded by first encoding their length as a VarInt, and then encoding each element in order.
+		COMMENT
+		COMMENT @param constructor the constructor used to create the collection
+	METHOD collection (Ljava/util/function/IntFunction;I)Lnet/minecraft/network/codec/StreamCodec$CodecOperation;
+		COMMENT Creates a codec operation that transforms a stream codec for some type into a stream codec for a collection of that type.
+		COMMENT
+		COMMENT The resulting codec throws when attempting to read or write a collection larger than `maxSize` elements.
+		COMMENT
+		COMMENT @implNote
+		COMMENT Collections are encoded by first encoding their length as a VarInt, and then encoding each element in order.
+		COMMENT
+		COMMENT @param constructor the constructor used to create the collection
+		COMMENT @param maxSize the maximum collection size the resulting codec is expected to handle
+	METHOD collection (Ljava/util/function/IntFunction;Lnet/minecraft/network/codec/StreamCodec;)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Wraps a stream codec for some type into a stream codec for a collection of that type.
+		COMMENT
+		COMMENT @implNote
+		COMMENT Collections are encoded by first encoding their length as a VarInt, and then encoding each element in order.
+		COMMENT
+		COMMENT @param constructor the constructor used to create the collection
+		COMMENT @param elementCodec the stream codec used to encode/decode each element
+	METHOD collection (Ljava/util/function/IntFunction;Lnet/minecraft/network/codec/StreamCodec;I)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Wraps a stream codec for some type into a stream codec for a collection of that type.
+		COMMENT
+		COMMENT The resulting codec throws when attempting to read or write a collection larger than `maxSize` elements.
+		COMMENT
+		COMMENT @implNote
+		COMMENT Collections are encoded by first encoding their length as a VarInt, and then encoding each element in order.
+		COMMENT
+		COMMENT @param constructor the constructor used to create the collection
+		COMMENT @param elementCodec the stream codec used to encode/decode each element
+		COMMENT @param maxSize the maximum collection size this codec is expected to handle
+	METHOD compoundTagCodec (Ljava/util/function/Supplier;)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Creates a stream codec for a [net.minecraft.nbt.CompoundTag].
+		COMMENT
+		COMMENT @param accounter a supplier that returns an [net.minecraft.nbt.NbtAccounter] for checking size constraints
+	METHOD either (Lnet/minecraft/network/codec/StreamCodec;Lnet/minecraft/network/codec/StreamCodec;)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Creates a stream codec for an [com.mojang.datafixers.util.Either]
+		COMMENT
+		COMMENT @implNote
+		COMMENT Eithers are encoded by first encoding a boolean for the element type, then encoding the element using its corresponding codec.
+		COMMENT
+		COMMENT @param leftCodec the codec to use when the either is of the left type
+		COMMENT @param rightCodec the codec to use when the either is of the right type
+	METHOD fixedBitSet (I)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Creates a stream codec for a [java.util.BitSet] of a fixed size.
+		COMMENT
+		COMMENT Attempting to use the resulting codec to read or write a `BitSet` of a size other than `size` bits is undefined behavior.
+		COMMENT
+		COMMENT @param size the expected sized of the `BitSet`
+		COMMENT
+		COMMENT @see #BIT_SET
+		COMMENT @see net.minecraft.network.FriendlyByteBuf#readFixedBitSet(int)
+		COMMENT @see net.minecraft.network.FriendlyByteBuf#writeFixedBitSet(java.util.BitSet, int)
+	METHOD fixedSizeCollection (Ljava/util/function/IntFunction;I)Lnet/minecraft/network/codec/StreamCodec$CodecOperation;
+		COMMENT Creates a codec operation that transforms a stream codec for some type into a stream codec for a collection of that type.
+		COMMENT
+		COMMENT The resulting codec throws when attempting to encode a collection with a size other than `maxSize` elements.
+		COMMENT
+		COMMENT @implNote
+		COMMENT Collections are encoded by first encoding their length as a VarInt, and then encoding each element in order.
+		COMMENT
+		COMMENT @param constructor the constructor used to create the collection
+		COMMENT @param size the expected size of the collection the resulting codec is expected to handle
+	METHOD fixedSizeCollection (Ljava/util/function/IntFunction;Lnet/minecraft/network/codec/StreamCodec;I)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Wraps a stream codec for some type into a stream codec for a collection of that type.
+		COMMENT
+		COMMENT The resulting codec throws when attempting to encode a collection with a size other than `maxSize` elements.
+		COMMENT
+		COMMENT @implNote
+		COMMENT Collections are encoded by first encoding their length as a VarInt, and then encoding each element in order.
+		COMMENT
+		COMMENT @param constructor the constructor used to create the collection
+		COMMENT @param elementCodec the stream codec used to encode/decode each element
+		COMMENT @param size the expected size of the collection the resulting codec is expected to handle
+	METHOD fixedSizeList (I)Lnet/minecraft/network/codec/StreamCodec$CodecOperation;
+		COMMENT Creates a codec operation that transforms a stream codec for some type into a stream codec for a [java.util.List] of that type.
+		COMMENT
+		COMMENT The resulting codec throws when attempting to encode a list with a size other than `maxSize` elements.
+		COMMENT
+		COMMENT @implNote
+		COMMENT Lists are encoded by first encoding their length as a VarInt, and then encoding each element in order.
+		COMMENT
+		COMMENT @param size the expected size of the list the resulting codec is expected to handle
+	METHOD fromCodec (Lcom/mojang/serialization/Codec;)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Creates a stream codec from a [com.mojang.serialization.Codec]
+		COMMENT
+		COMMENT Internally, the data is encoded as NBT data and read back with an accounter with the [default quota][net.minecraft.nbt.NbtAccounter#DEFAULT_NBT_QUOTA].
+	METHOD fromCodec (Lcom/mojang/serialization/Codec;Ljava/util/function/Supplier;)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Creates a stream codec from a [com.mojang.serialization.Codec]
+		COMMENT
+		COMMENT @param accounter a supplier that returns an [net.minecraft.nbt.NbtAccounter] for checking size constraints
+	METHOD fromCodec (Lcom/mojang/serialization/DynamicOps;Lcom/mojang/serialization/Codec;)Lnet/minecraft/network/codec/StreamCodec$CodecOperation;
+		COMMENT Creates a codec operation that uses `codec` to transform a stream codec's input/output.
+	METHOD fromCodecTrusted (Lcom/mojang/serialization/Codec;)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Creates a stream codec from a [com.mojang.serialization.Codec].
+		COMMENT
+		COMMENT Internally, the data is encoded as NBT data and read back with an accounter with an unlimited heap.
+	METHOD fromCodecWithRegistries (Lcom/mojang/serialization/Codec;)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Creates a stream codec from a [com.mojang.serialization.Codec].
+		COMMENT
+		COMMENT The resulting codec has access to registries through [net.minecraft.network.RegistryFriendlyByteBuf].
+		COMMENT
+		COMMENT Internally, the data is encoded as NBT data and read back with an accounter with the [default quota][net.minecraft.nbt.NbtAccounter#DEFAULT_NBT_QUOTA].
+	METHOD fromCodecWithRegistries (Lcom/mojang/serialization/Codec;Ljava/util/function/Supplier;)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Creates a stream codec from a [com.mojang.serialization.Codec].
+		COMMENT
+		COMMENT The resulting codec has access to registries through [net.minecraft.network.RegistryFriendlyByteBuf].
+		COMMENT
+		COMMENT @param accounter A supplier that returns an [net.minecraft.nbt.NbtAccounter] for checking size constraints
+	METHOD fromCodecWithRegistriesTrusted (Lcom/mojang/serialization/Codec;)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Creates a stream codec from a [com.mojang.serialization.Codec].
+		COMMENT
+		COMMENT The resulting codec has access to registries through [net.minecraft.network.RegistryFriendlyByteBuf].
+		COMMENT
+		COMMENT Internally, the data is encoded as NBT data and read back with an accounter with an unlimited heap.
+	METHOD holder (Lnet/minecraft/resources/ResourceKey;Lnet/minecraft/network/codec/StreamCodec;)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Creates a stream codec for a [net.minecraft.core.Holder].
+		COMMENT
+		COMMENT @implNote
+		COMMENT [Reference holders][net.minecraft.core.Holder.Reference] are encoded by their internal ID. [Direct holders][net.minecraft.core.Holder.Direct] are encoded with ID 0, then the object's encoded form.
+		COMMENT
+		COMMENT @param registryKey the registry used by the the holders the resulting codec will handle
+		COMMENT @param directCodec the codec to use for direct holders
+	METHOD holderRegistry (Lnet/minecraft/resources/ResourceKey;)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Creates a stream codec for a registry holder.
+		COMMENT
+		COMMENT @implNote
+		COMMENT Registry holders are encoded by encoding their internal ID as a VarInt.
+		COMMENT
+		COMMENT @param registryKey the registry that holders handled by the resulting codec will belong to
+	METHOD holderSet (Lnet/minecraft/resources/ResourceKey;)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Creates a stream codec for a [net.minecraft.core.HolderSet].
+		COMMENT
+		COMMENT @implNote
+		COMMENT [Direct holder sets][net.minecraft.core.HolderSet.Direct] are encoded by first encoding `size + 1` as a VarInt and then encoding each holder with [#holderRegistry]. [Named holder sets][net.minecraft.core.HolderSet.Named] are encoded by first encoding a `0` byte and then encoding the set's ID.
+	METHOD idMapper (Ljava/util/function/IntFunction;Ljava/util/function/ToIntFunction;)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Creates a stream codec that encodes elements by first mapping them to an ID and then encoding that.
+	METHOD lenientJson (I)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Creates a stream codec for a [com.google.gson.JsonElement].
+		COMMENT
+		COMMENT The resulting codec will throw when attempting to read or write JSON if its string form is longer than `maxStringLength` characters.
+		COMMENT
+		COMMENT JSON is parsed using the [net.minecraft.util.LenientJsonParser].
+		COMMENT
+		COMMENT @param maxStringLength The maximum length (in characters) of the string form of the JSON the resulting codec is expected to handle
+	METHOD list ()Lnet/minecraft/network/codec/StreamCodec$CodecOperation;
+		COMMENT Wraps a stream codec for some type into a stream codec for a [java.util.List] of that type.
+		COMMENT
+		COMMENT @implNote
+		COMMENT Lists are encoded by first encoding their length as a VarInt, and then encoding each element in order.
+	METHOD list (I)Lnet/minecraft/network/codec/StreamCodec$CodecOperation;
+		COMMENT Wraps a stream codec for some type into a stream codec for a [java.util.List] of that type.
+		COMMENT
+		COMMENT The resulting codec throws when attempting to read or write a list larger than `maxSize` elements.
+		COMMENT
+		COMMENT @implNote
+		COMMENT Lists are encoded by first encoding their length as a VarInt, and then encoding each element in order.
+		COMMENT
+		COMMENT @param maxSize the maximum list size this codec is expected to handle
+	METHOD map (Ljava/util/function/IntFunction;Lnet/minecraft/network/codec/StreamCodec;Lnet/minecraft/network/codec/StreamCodec;)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Creates a stream codec for a map.
+		COMMENT
+		COMMENT @implNote
+		COMMENT Maps are encoded by first encoding their size as a VarInt, then encoding each key-value pair in order.
+		COMMENT
+		COMMENT @param constructor the constructor used to create the map
+		COMMENT @param keyCodec the codec used to encode/decode the keys of the map
+		COMMENT @param valueCodec the codec used to encode/decode the values of the map
+	METHOD map (Ljava/util/function/IntFunction;Lnet/minecraft/network/codec/StreamCodec;Lnet/minecraft/network/codec/StreamCodec;I)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Creates a stream codec for a map.
+		COMMENT
+		COMMENT The resulting codec throws when attempting to read or write a map larger than `maxSize` elements.
+		COMMENT
+		COMMENT @implNote
+		COMMENT Maps are encoded by first encoding their size as a VarInt, then encoding each key-value pair in order.
+		COMMENT
+		COMMENT @param constructor the constructor used to create the map
+		COMMENT @param keyCodec the codec used to encode/decode the keys of the map
+		COMMENT @param valueCodec the codec used to encode/decode the values of the map
+		COMMENT @param maxSize the maximum map size the resulting codec is expected to handle
+	METHOD optional (Lnet/minecraft/network/codec/StreamCodec;)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Wraps a stream codec for some type into a stream codec for an optional of that type.
+		COMMENT
+		COMMENT @implNote
+		COMMENT An optional is encoded by first encoding a `boolean` for whether it is present, and then encoding the object if it is present.
+		COMMENT
+		COMMENT @param original the stream codec to wrap
+	METHOD optionalTagCodec (Ljava/util/function/Supplier;)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Creates a stream codec for an [java.util.Optional] containing an NBT tag.
+		COMMENT
+		COMMENT @implNote
+		COMMENT The absence of a tag is represented by an [net.minecraft.nbt.EndTag] in the encoded data.
+		COMMENT
+		COMMENT @param accounter a supplier that returns an [net.minecraft.nbt.NbtAccounter] for checking size constraints
+	METHOD registry (Lnet/minecraft/resources/ResourceKey;)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Creates a stream codec for a registry object.
+		COMMENT
+		COMMENT @implNote
+		COMMENT Registry objects are encoded by encoding their internal ID as a VarInt.
+		COMMENT
+		COMMENT @param registryKey the registry that objects handled by the resulting codec will belong to
+	METHOD registry (Lnet/minecraft/resources/ResourceKey;Ljava/util/function/Function;)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Creates a stream codec for a registry object.
+		COMMENT
+		COMMENT @implNote
+		COMMENT Registry objects are encoded by encoding their internal ID as a VarInt.
+		COMMENT
+		COMMENT @param registryKey the registry objects handled by the resulting codec will belong to
+		COMMENT @param mapExtractor a function to extract an [net.minecraft.core.IdMap] from the registry
+	METHOD stringUtf8 (I)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Creates a stream codec for a UTF-8 string
+		COMMENT
+		COMMENT The resulting codec throws when attempting to read or write a string larger than `maxStringLength` elements.
+		COMMENT
+		COMMENT @param maxStringLength the maximum string size (in characters) the resulting codec is expected to handle
+		COMMENT
+		COMMENT @see #STRING_UTF8
+		COMMENT @see net.minecraft.network.Utf8String#read(io.netty.buffer.ByteBuf, int)
+		COMMENT @see net.minecraft.network.Utf8String#write(io.netty.buffer.ByteBuf, java.lang.CharSequence, int)
+	METHOD tagCodec (Ljava/util/function/Supplier;)Lnet/minecraft/network/codec/StreamCodec;
+		COMMENT Creates a stream codec for an NBT tag.
+		COMMENT
+		COMMENT @param accounter a supplier that returns an [net.minecraft.nbt.NbtAccounter] for checking size constraints
+		COMMENT
+		COMMENT @see #TAG
+		COMMENT @see #TRUSTED_TAG
+		COMMENT @see net.minecraft.network.FriendlyByteBuf#readNbt()
+		COMMENT @see net.minecraft.network.FriendlyByteBuf#writeNbt(net.minecraft.nbt.Tag)
