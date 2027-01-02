@@ -1,0 +1,6 @@
+unpick v4
+
+group String
+   @scope class net.minecraft.util.datafix.fixes.ExplorerMapItemFix
+   net.minecraft.util.datafix.fixes.ExplorerMapItemFix.ITEM_NAME_KEY
+   net.minecraft.util.datafix.fixes.ExplorerMapItemFix.DECORATION_KEY

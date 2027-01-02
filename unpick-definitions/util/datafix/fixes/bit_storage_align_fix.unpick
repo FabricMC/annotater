@@ -1,0 +1,14 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.util.datafix.fixes.BitStorageAlignFix
+   net.minecraft.util.datafix.fixes.BitStorageAlignFix.BIT_TO_LONG_SHIFT
+   net.minecraft.util.datafix.fixes.BitStorageAlignFix.HEIGHTMAP_BITS
+   net.minecraft.util.datafix.fixes.BitStorageAlignFix.HEIGHTMAP_SIZE
+   net.minecraft.util.datafix.fixes.BitStorageAlignFix.SECTION_BLOCK_COUNT
+group int section_block_count
+   net.minecraft.util.datafix.fixes.BitStorageAlignFix.SECTION_SIZE * net.minecraft.util.datafix.fixes.BitStorageAlignFix.HEIGHTMAP_SIZE
+target_field net.minecraft.util.datafix.fixes.BitStorageAlignFix SECTION_BLOCK_COUNT I section_block_count
+group int
+   @scope method net.minecraft.util.datafix.fixes.BitStorageAlignFix addPadding (II[J)[J
+   java.lang.Long.SIZE

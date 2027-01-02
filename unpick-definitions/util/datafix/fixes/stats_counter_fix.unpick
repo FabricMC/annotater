@@ -1,0 +1,6 @@
+unpick v4
+
+group String
+   @scope class net.minecraft.util.datafix.fixes.StatsCounterFix
+   net.minecraft.util.datafix.fixes.StatsCounterFix.BLOCK_KEY
+   net.minecraft.util.datafix.fixes.StatsCounterFix.NEW_BLOCK_KEY

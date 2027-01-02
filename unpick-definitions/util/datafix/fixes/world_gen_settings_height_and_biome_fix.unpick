@@ -1,0 +1,6 @@
+unpick v4
+
+group String
+   @scope class net.minecraft.util.datafix.fixes.WorldGenSettingsHeightAndBiomeFix
+   net.minecraft.util.datafix.fixes.WorldGenSettingsHeightAndBiomeFix.NAME
+   net.minecraft.util.datafix.fixes.WorldGenSettingsHeightAndBiomeFix.WAS_PREVIOUSLY_INCREASED_KEY

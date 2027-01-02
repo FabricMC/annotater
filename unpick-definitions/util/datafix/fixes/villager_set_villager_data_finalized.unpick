@@ -1,0 +1,5 @@
+unpick v4
+
+group String
+   @scope class net.minecraft.util.datafix.fixes.VillagerSetVillagerDataFinalized
+   net.minecraft.util.datafix.fixes.VillagerSetVillagerDataFinalized.VILLAGER_DATA_FINALIZED

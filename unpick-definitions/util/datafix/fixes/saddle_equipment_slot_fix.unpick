@@ -1,0 +1,6 @@
+unpick v4
+
+group String
+   @scope class net.minecraft.util.datafix.fixes.SaddleEquipmentSlotFix
+   net.minecraft.util.datafix.fixes.SaddleEquipmentSlotFix.SADDLE_FLAG
+   net.minecraft.util.datafix.fixes.SaddleEquipmentSlotFix.NEW_SADDLE

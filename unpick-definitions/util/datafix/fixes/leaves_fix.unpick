@@ -1,0 +1,32 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.util.datafix.fixes.LeavesFix getSideMask (ZZZZ)I
+   net.minecraft.util.datafix.fixes.LeavesFix.NORTH_WEST_MASK
+   net.minecraft.util.datafix.fixes.LeavesFix.WEST_MASK
+   net.minecraft.util.datafix.fixes.LeavesFix.SOUTH_WEST_MASK
+   net.minecraft.util.datafix.fixes.LeavesFix.SOUTH_MASK
+   net.minecraft.util.datafix.fixes.LeavesFix.SOUTH_EAST_MASK
+   net.minecraft.util.datafix.fixes.LeavesFix.EAST_MASK
+   net.minecraft.util.datafix.fixes.LeavesFix.NORTH_EAST_MASK
+   net.minecraft.util.datafix.fixes.LeavesFix.NORTH_MASK
+group int
+   @scope method net.minecraft.util.datafix.fixes.LeavesFix lambda$makeRule$2 (Lcom/mojang/datafixers/OpticFinder;[ILcom/mojang/datafixers/Typed;)Lcom/mojang/datafixers/Typed;
+   @scope method net.minecraft.util.datafix.fixes.LeavesFix$LeavesSection skippable ()Z
+   net.minecraft.util.datafix.fixes.LeavesFix.DECAY_DISTANCE
+   net.minecraft.util.datafix.fixes.LeavesFix.SIZE_BITS
+group int
+   @scope class net.minecraft.util.datafix.fixes.LeavesFix
+   @scope class net.minecraft.util.datafix.fixes.LeavesFix$LeavesSection
+   net.minecraft.util.datafix.fixes.LeavesFix.SIZE
+group String
+   @scope class net.minecraft.util.datafix.fixes.LeavesFix$LeavesSection
+   net.minecraft.util.datafix.fixes.LeavesFix$LeavesSection.PERSISTENT
+   net.minecraft.util.datafix.fixes.LeavesFix$LeavesSection.DECAYABLE
+   net.minecraft.util.datafix.fixes.LeavesFix$LeavesSection.DISTANCE
+group String
+   @scope class net.minecraft.util.datafix.fixes.LeavesFix$Section
+   @scope class net.minecraft.util.datafix.fixes.LeavesFix$LeavesSection
+   net.minecraft.util.datafix.fixes.LeavesFix$Section.BLOCK_STATES_TAG
+   net.minecraft.util.datafix.fixes.LeavesFix$Section.NAME_TAG
+   net.minecraft.util.datafix.fixes.LeavesFix$Section.PROPERTIES_TAG
