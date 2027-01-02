@@ -34,6 +34,7 @@ import org.gradle.api.tasks.InputFiles;
 import org.gradle.api.tasks.OutputDirectory;
 import org.gradle.api.tasks.OutputFile;
 import org.gradle.api.tasks.TaskAction;
+import org.gradle.api.tasks.options.Option;
 import org.gradle.workers.WorkAction;
 import org.gradle.workers.WorkParameters;
 import org.gradle.workers.WorkerExecutor;
@@ -73,6 +74,7 @@ public abstract class DecompileTask extends DefaultTask {
 	public abstract ConfigurableFileCollection getLibraries();
 
 	@OutputDirectory
+	@Option(option = "output", description = "The output directory")
 	public abstract DirectoryProperty getOutput();
 
 	/// The invalid javadocs, one "element\treason" per line.
