@@ -1,0 +1,70 @@
+unpick v4
+
+# Growth lengths
+group int speleothem_growth_length
+   net.minecraft.world.level.block.SpeleothemBlock.MAX_GROWTH_LENGTH
+   net.minecraft.world.level.block.IcicleBlock.MAX_GROWING_LENGTH
+   net.minecraft.world.level.block.SulfurSpikeBlock.MAX_GROWING_LENGTH
+
+target_method net.minecraft.world.level.block.SpeleothemBlock getMaxGrowthLength ()I
+   return speleothem_growth_length
+
+# Falling stalactite damage values
+group int
+   @scope method net.minecraft.world.level.block.SpeleothemBlock spawnFallingStalactite (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;)V
+   net.minecraft.world.level.block.SpeleothemBlock.STALACTITE_MAX_DAMAGE
+   net.minecraft.world.level.block.SpeleothemBlock.MAX_STALACTITE_HEIGHT_FOR_DAMAGE_CALCULATION
+
+group float
+   @strict
+   @scope method net.minecraft.world.level.block.SpeleothemBlock spawnFallingStalactite (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;)V
+   net.minecraft.world.level.block.SpeleothemBlock.STALACTITE_DAMAGE_PER_FALL_DISTANCE_AND_SIZE
+
+# Random tick values
+group float
+   @scope method net.minecraft.world.level.block.SpeleothemBlock randomTick (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;Lnet/minecraft/util/RandomSource;)V
+   net.minecraft.world.level.block.SpeleothemBlock.GROWTH_PROBABILITY_PER_RANDOM_TICK
+
+# Stalagmite fall damage values
+group float
+   @scope method net.minecraft.world.level.block.SpeleothemBlock fallOnDamage (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/entity/Entity;D)V
+   net.minecraft.world.level.block.SpeleothemBlock.STALAGMITE_FALL_DAMAGE_MODIFIER
+   net.minecraft.world.level.block.SpeleothemBlock.STALAGMITE_FALL_DISTANCE_OFFSET
+
+# Projectile hit values
+group double
+   @scope method net.minecraft.world.level.block.SpeleothemBlock onProjectileHit (Lnet/minecraft/world/level/Level;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/phys/BlockHitResult;Lnet/minecraft/world/entity/projectile/Projectile;)V
+   net.minecraft.world.level.block.SpeleothemBlock.MIN_TRIDENT_VELOCITY_TO_BREAK_SPELEOTHEM
+
+# Stalagmite growth values
+group int
+   @scope method net.minecraft.world.level.block.SpeleothemBlock growStalagmiteBelow (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;)V
+   net.minecraft.world.level.block.SpeleothemBlock.MAX_STALAGMITE_SEARCH_RANGE_WHEN_GROWING
+
+# Icicle melting values
+group int
+   @scope method net.minecraft.world.level.block.IcicleBlock isTooBright (Lnet/minecraft/world/level/LevelReader;Lnet/minecraft/core/BlockPos;)Z
+   net.minecraft.world.level.block.IcicleBlock.BREAKS_IF_ABOVE_LIGHT_LEVEL
+
+# Dripstone drip values
+group float
+   @scope method net.minecraft.world.level.block.PointedDripstoneBlock animateTick (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/util/RandomSource;)V
+   @scope method net.minecraft.world.level.block.PointedDripstoneBlock lambda$animateTick$0 (FLnet/minecraft/world/level/block/PointedDripstoneBlock$FluidInfo;)Z
+   net.minecraft.world.level.block.PointedDripstoneBlock.DRIP_PROBABILITY_PER_ANIMATE_TICK
+   net.minecraft.world.level.block.PointedDripstoneBlock.DRIP_PROBABILITY_PER_ANIMATE_TICK_IF_UNDER_LIQUID_SOURCE
+
+# Dripstone fluid transfer values
+group float
+   @scope method net.minecraft.world.level.block.PointedDripstoneBlock maybeTransferFluid (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;F)V
+   net.minecraft.world.level.block.PointedDripstoneBlock.MINIMUM_TRANSFER_PROBABILITY_PER_RANDOM_TICK
+
+group int
+   @scope method net.minecraft.world.level.block.PointedDripstoneBlock maybeTransferFluid (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;F)V
+   @scope method net.minecraft.world.level.block.PointedDripstoneBlock findFillableCauldronBelowStalactiteTip (Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/material/Fluid;)Lnet/minecraft/core/BlockPos;
+   @scope method net.minecraft.world.level.block.PointedDripstoneBlock findStalactiteTipAboveCauldron (Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;)Lnet/minecraft/core/BlockPos;
+   net.minecraft.world.level.block.PointedDripstoneBlock.MAX_SEARCH_LENGTH_BETWEEN_STALACTITE_TIP_AND_CAULDRON
+
+# Dripstone fluid search values
+group int
+   @scope method net.minecraft.world.level.block.PointedDripstoneBlock getFluidAboveStalactite (Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;)Ljava/util/Optional;
+   net.minecraft.world.level.block.PointedDripstoneBlock.MAX_SEARCH_LENGTH_WHEN_CHECKING_DRIP_TYPE
