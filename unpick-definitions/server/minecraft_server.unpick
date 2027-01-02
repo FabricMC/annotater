@@ -19,7 +19,7 @@ group int
    net.minecraft.server.MinecraftServer.SPAWN_POSITION_SEARCH_RADIUS
    -net.minecraft.server.MinecraftServer.SPAWN_POSITION_SEARCH_RADIUS
 group int
-   @scope method net.minecraft.server.MinecraftServer <init> (Ljava/lang/Thread;Lnet/minecraft/world/level/storage/LevelStorageSource$LevelStorageAccess;Lnet/minecraft/server/packs/repository/PackRepository;Lnet/minecraft/server/WorldStem;Ljava/util/Optional;Ljava/net/Proxy;Lcom/mojang/datafixers/DataFixer;Lnet/minecraft/server/Services;Lnet/minecraft/server/level/progress/LevelLoadListener;ZLnet/minecraft/server/notifications/NotificationManager;)V
+   @scope method net.minecraft.server.MinecraftServer <init> (Ljava/lang/Thread;Lnet/minecraft/world/level/storage/LevelStorageSource$LevelStorageAccess;Lnet/minecraft/server/packs/repository/PackRepository;Lnet/minecraft/server/WorldStem;Ljava/util/Optional;Ljava/net/Proxy;Lcom/mojang/datafixers/DataFixer;Lnet/minecraft/server/Services;Lnet/minecraft/server/level/progress/LevelLoadListener;ZLnet/minecraft/server/notifications/NotificationManager;J)V
    net.minecraft.server.MinecraftServer.SERVER_ACTIVITY_MONITOR_SECONDS_BETWEEN_NOTIFICATIONS
    net.minecraft.server.MinecraftServer.AUTOSAVE_INTERVAL
 group int

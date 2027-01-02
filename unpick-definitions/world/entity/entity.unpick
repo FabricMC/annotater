@@ -35,9 +35,6 @@ group double
    net.minecraft.world.entity.Entity.DEFAULT_NAME_TAG_DISTANCE
    net.minecraft.world.entity.Entity.DEFAULT_BELOW_NAME_DISTANCE
    net.minecraft.world.entity.Entity.MAX_NAME_TAG_DISTANCE
-   net.minecraft.world.entity.Entity.WATER_FLOW_SCALE
-   net.minecraft.world.entity.Entity.LAVA_FAST_FLOW_SCALE
-   net.minecraft.world.entity.Entity.LAVA_SLOW_FLOW_SCALE
 group int
    @scope method net.minecraft.world.entity.Entity getMaxAirSupply ()I
    net.minecraft.world.entity.Entity.TOTAL_AIR_SUPPLY

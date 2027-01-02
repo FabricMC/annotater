@@ -6,5 +6,5 @@ group int
    net.minecraft.client.gui.screens.reporting.ReportReasonSelectionScreen.DESCRIPTION_BOX_HEIGHT
    net.minecraft.client.gui.screens.reporting.ReportReasonSelectionScreen.PADDING
 group int   
-   @scope method net.minecraft.client.gui.screens.reporting.ReportReasonSelectionScreen$ReasonSelectionList$Entry extractContent (Lnet/minecraft/client/gui/GuiGraphicsExtractor;IIZF)V
+   @scope method net.minecraft.client.gui.screens.reporting.ReportReasonSelectionScreen$ReasonSelectionList$Entry extractContent (Lnet/minecraft/client/gui/GuiGraphicsExtractor;Z)V
    net.minecraft.client.gui.Font.lineHeight:instance

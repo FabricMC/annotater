@@ -26,25 +26,25 @@ group String vertex_format_names
    com.mojang.blaze3d.vertex.DefaultVertexFormat.CHUNK_VISIBILITY_SEMANTIC_NAME
 
 # VertexFormat
-target_method com.mojang.renderpearl.api.vertex.VertexFormat contains (Ljava/lang/String;)Z
+target_method com.mojang.blaze3d.vertex.VertexFormat contains (Ljava/lang/String;)Z
    param 0 vertex_format_names
-target_method com.mojang.renderpearl.api.vertex.VertexFormat getElement (Ljava/lang/String;)Lcom/mojang/renderpearl/api/vertex/VertexFormatElement;
+target_method com.mojang.blaze3d.vertex.VertexFormat getElement (Ljava/lang/String;)Lcom/mojang/blaze3d/vertex/VertexFormatElement;
    param 0 vertex_format_names
 
 # VertexFormat$Builder
-target_method com.mojang.renderpearl.api.vertex.VertexFormat$Builder createAttribute (Ljava/lang/String;ILcom/mojang/renderpearl/api/GpuFormat;)V
+target_method com.mojang.blaze3d.vertex.VertexFormat$Builder createAttribute (Ljava/lang/String;ILcom/mojang/renderpearl/api/GpuFormat;)V
    param 0 vertex_format_names
-target_method com.mojang.renderpearl.api.vertex.VertexFormat$Builder validateUniqueName (Ljava/lang/String;)V
+target_method com.mojang.blaze3d.vertex.VertexFormat$Builder validateUniqueName (Ljava/lang/String;)V
    param 0 vertex_format_names
-target_method com.mojang.renderpearl.api.vertex.VertexFormat$Builder addAttribute (Ljava/lang/String;Lcom/mojang/renderpearl/api/GpuFormat;)Lcom/mojang/renderpearl/api/vertex/VertexFormat$Builder;
+target_method com.mojang.blaze3d.vertex.VertexFormat$Builder addAttribute (Ljava/lang/String;Lcom/mojang/renderpearl/api/GpuFormat;)Lcom/mojang/blaze3d/vertex/VertexFormat$Builder;
    param 0 vertex_format_names
-target_method com.mojang.renderpearl.api.vertex.VertexFormat$Builder addAttribute (Ljava/lang/String;ILcom/mojang/renderpearl/api/GpuFormat;)Lcom/mojang/renderpearl/api/vertex/VertexFormat$Builder;
+target_method com.mojang.blaze3d.vertex.VertexFormat$Builder addAttribute (Ljava/lang/String;ILcom/mojang/renderpearl/api/GpuFormat;)Lcom/mojang/blaze3d/vertex/VertexFormat$Builder;
    param 0 vertex_format_names
-target_method com.mojang.renderpearl.api.vertex.VertexFormat$Builder addAttribute (Ljava/lang/String;Lcom/mojang/renderpearl/api/GpuFormat;I)Lcom/mojang/renderpearl/api/vertex/VertexFormat$Builder;
+target_method com.mojang.blaze3d.vertex.VertexFormat$Builder addAttribute (Ljava/lang/String;Lcom/mojang/renderpearl/api/GpuFormat;I)Lcom/mojang/blaze3d/vertex/VertexFormat$Builder;
    param 0 vertex_format_names
-target_method com.mojang.renderpearl.api.vertex.VertexFormat$Builder addAttribute (Ljava/lang/String;IILcom/mojang/renderpearl/api/GpuFormat;I)Lcom/mojang/renderpearl/api/vertex/VertexFormat$Builder;
+target_method com.mojang.blaze3d.vertex.VertexFormat$Builder addAttribute (Ljava/lang/String;IILcom/mojang/renderpearl/api/GpuFormat;I)Lcom/mojang/blaze3d/vertex/VertexFormat$Builder;
    param 0 vertex_format_names
 
 # VertexFormatElement
-target_method com.mojang.renderpearl.api.vertex.VertexFormatElement <init> (Ljava/lang/String;ILcom/mojang/renderpearl/api/GpuFormat;)V
+target_method com.mojang.blaze3d.vertex.VertexFormatElement <init> (Ljava/lang/String;ILcom/mojang/renderpearl/api/GpuFormat;)V
    param 0 vertex_format_names
