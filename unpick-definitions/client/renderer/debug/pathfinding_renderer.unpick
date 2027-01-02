@@ -4,3 +4,8 @@ group float
    @scope class net.minecraft.client.renderer.debug.PathfindingRenderer
    net.minecraft.client.renderer.debug.PathfindingRenderer.MAX_RENDER_DIST
    net.minecraft.client.renderer.debug.PathfindingRenderer.TEXT_SCALE
+group int argb_color
+   @scope class net.minecraft.client.renderer.debug.PathfindingRenderer
+   net.minecraft.client.renderer.debug.PathfindingRenderer.TARGET_NODE_COLOR
+   net.minecraft.client.renderer.debug.PathfindingRenderer.PAST_NODE_COLOR
+   net.minecraft.client.renderer.debug.PathfindingRenderer.NEXT_NODE_COLOR
