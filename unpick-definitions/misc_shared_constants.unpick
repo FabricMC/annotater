@@ -13,7 +13,7 @@ group int
 
 # DATA_VERSION_TAG
 group String
-   @scope method net.minecraft.nbt.SnbtPrinterTagVisitor lambda$static$0 (Ljava/util/HashMap;)V
+   @scope class net.minecraft.nbt.SnbtPrinterTagVisitor
    @scope method net.minecraft.stats.ServerStatsCounter toJson ()Lcom/google/gson/JsonElement;
    @scope class net.minecraft.nbt.NbtUtils
    @scope method net.minecraft.world.level.levelgen.structure.StructureCheck tryLoadFromStorage (Lnet/minecraft/world/level/ChunkPos;Lnet/minecraft/world/level/levelgen/structure/Structure;Z)Lnet/minecraft/world/level/levelgen/structure/StructureCheckResult;

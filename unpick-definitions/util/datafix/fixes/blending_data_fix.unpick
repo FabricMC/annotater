@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.util.datafix.fixes.BlendingDataFix blockToSectionCoord (I)I
+   net.minecraft.util.datafix.fixes.BlendingDataFix.SECTION_BITS
