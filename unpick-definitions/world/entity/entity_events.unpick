@@ -1,0 +1,7 @@
+unpick v4
+
+group int entity_event
+   net.minecraft.world.entity.EntityEvent.*
+
+target_method net.minecraft.world.level.Level broadcastEntityEvent (Lnet/minecraft/world/entity/Entity;B)V
+   param 1 entity_event
