@@ -1,0 +1,5 @@
+unpick v4
+
+group float
+   @scope class net.minecraft.client.renderer.debug.EntityBlockIntersectionDebugRenderer
+   net.minecraft.client.renderer.debug.EntityBlockIntersectionDebugRenderer.PADDING

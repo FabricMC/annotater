@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.renderer.debug.GoalSelectorDebugRenderer
+   net.minecraft.client.renderer.debug.GoalSelectorDebugRenderer.MAX_RENDER_DIST

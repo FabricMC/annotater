@@ -1,0 +1,8 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.client.renderer.debug.RaidDebugRenderer
+   net.minecraft.client.renderer.debug.RaidDebugRenderer.MAX_RENDER_DIST
+group float
+   @scope class net.minecraft.client.renderer.debug.RaidDebugRenderer
+   net.minecraft.client.renderer.debug.RaidDebugRenderer.TEXT_SCALE
