@@ -19,7 +19,7 @@ group float consumeSeconds
 target_method net.minecraft.world.item.component.Consumable$Builder consumeSeconds (F)Lnet/minecraft/world/item/component/Consumable$Builder;
    param 0 consumeSeconds
 
-target_method net.minecraft.world.item.component.Consumable <init> (FLnet/minecraft/world/item/ItemUseAnimation;Lnet/minecraft/core/Holder;ZLjava/util/List;)V
+target_method net.minecraft.world.item.component.Consumable <init> (FLnet/minecraft/world/item/ItemUseAnimation;Ljava/util/Optional;ZLjava/util/List;)V
    param 0 consumeSeconds
 
 target_method net.minecraft.world.item.component.Consumable consumeSeconds ()F

@@ -7,7 +7,7 @@ group int
    net.minecraft.client.gui.screens.inventory.SmithingScreen.ARMOR_STAND_Y_ROT
    net.minecraft.client.gui.screens.inventory.SmithingScreen.ARMOR_STAND_X_ROT
 group int
-   @scope method net.minecraft.client.gui.screens.inventory.SmithingScreen extractBackground (Lnet/minecraft/client/gui/GuiGraphicsExtractor;IIF)V
+   @scope method net.minecraft.client.gui.screens.inventory.SmithingScreen extractBackground (Lnet/minecraft/client/gui/GuiGraphicsExtractor;)V
    net.minecraft.client.gui.screens.inventory.SmithingScreen.ARMOR_STAND_SCALE
    net.minecraft.client.gui.screens.inventory.SmithingScreen.ARMOR_STAND_LEFT
    net.minecraft.client.gui.screens.inventory.SmithingScreen.ARMOR_STAND_TOP

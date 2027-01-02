@@ -55,7 +55,7 @@ group float
    net.minecraft.world.entity.LivingEntity.DEFAULT_BABY_SCALE
 group float
    @scope method net.minecraft.world.entity.LivingEntity goDownInWater ()V
-   @scope method net.minecraft.world.entity.LivingEntity jumpInLiquid (Lnet/minecraft/tags/TagKey;)V
+   @scope method net.minecraft.world.entity.LivingEntity jumpInLiquid (Ljava/util/List;)V
    net.minecraft.world.entity.LivingEntity.SWIMMING_VERTICAL_SPEED
    -net.minecraft.world.entity.LivingEntity.SWIMMING_VERTICAL_SPEED
 group int
@@ -67,21 +67,15 @@ group float
    net.minecraft.world.entity.LivingEntity.BASE_HORIZONTAL_AIR_DRAG
    net.minecraft.world.entity.LivingEntity.BASE_VERTICAL_AIR_DRAG
 group float
-   @scope method net.minecraft.world.entity.LivingEntity getWaterSlowDown ()F
-   net.minecraft.world.entity.LivingEntity.WATER_DRAG
-group float
    @scope method net.minecraft.world.entity.LivingEntity travelInWater (Lnet/minecraft/world/phys/Vec3;DZD)V
    net.minecraft.world.entity.LivingEntity.SPRINTING_WATER_DRAG
    net.minecraft.world.entity.LivingEntity.DOLPHINS_GRACE_WATER_DRAG
    net.minecraft.world.entity.LivingEntity.BASE_SWIM_SPEED
 group float
    @scope method net.minecraft.world.entity.LivingEntity travelInLava (Lnet/minecraft/world/phys/Vec3;DZD)V
-   net.minecraft.world.entity.LivingEntity.LAVA_DRAG
    net.minecraft.world.entity.LivingEntity.LAVA_SHALLOW_VERTICAL_DRAG
 group float
-   @scope method net.minecraft.world.entity.LivingEntity travelFlying (Lnet/minecraft/world/phys/Vec3;FFF)V
-   net.minecraft.world.entity.LivingEntity.FLYING_WATER_DRAG
-   net.minecraft.world.entity.LivingEntity.FLYING_LAVA_DRAG
+   @scope method net.minecraft.world.entity.LivingEntity travelFlying (Lnet/minecraft/world/phys/Vec3;FF)V
    net.minecraft.world.entity.LivingEntity.FLYING_AIR_DRAG
 group float
    @scope method net.minecraft.world.entity.LivingEntity updateFallFlyingMovement (Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;

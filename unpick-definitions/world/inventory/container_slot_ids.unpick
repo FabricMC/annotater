@@ -10,7 +10,7 @@ target_method net.minecraft.world.inventory.AbstractContainerMenu clicked (IILne
 target_method net.minecraft.world.inventory.AbstractContainerMenu isValidSlotIndex (I)Z
    param 0 container_slot_id
 
-target_method net.minecraft.client.gui.screens.inventory.AbstractContainerScreen slotClicked (Lnet/minecraft/world/inventory/Slot;IILnet/minecraft/world/inventory/ContainerInput;)V
+target_method net.minecraft.client.gui.screens.inventory.AbstractContainerScreen slotClicked (Lnet/minecraft/client/gui/components/inventory/SlotWidget;IILnet/minecraft/world/inventory/ContainerInput;)V
    param 1 container_slot_id
 
 target_method net.minecraft.client.multiplayer.MultiPlayerGameMode handleContainerInput (IIILnet/minecraft/world/inventory/ContainerInput;Lnet/minecraft/world/entity/player/Player;)V

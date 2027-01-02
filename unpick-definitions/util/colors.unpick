@@ -133,14 +133,14 @@ target_method net.minecraft.client.gui.GuiGraphicsExtractor verticalLine (IIII)V
    param 3 argb_color
 target_method net.minecraft.client.gui.GuiGraphicsExtractor fill (IIIII)V
    param 4 argb_color
-target_method net.minecraft.client.gui.GuiGraphicsExtractor fill (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;IIIII)V
+target_method net.minecraft.client.gui.GuiGraphicsExtractor fill (Lnet/minecraft/client/gui/GuiPipeline;IIIII)V
    param 5 argb_color
 target_method net.minecraft.client.gui.GuiGraphicsExtractor fillGradient (IIIIII)V
    param 4 argb_color
    param 5 argb_color
 target_method net.minecraft.client.gui.GuiGraphicsExtractor outline (IIIII)V
    param 4 argb_color
-target_method net.minecraft.client.gui.GuiGraphicsExtractor innerFill (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/client/gui/render/TextureSetup;IIIIILjava/lang/Integer;)V
+target_method net.minecraft.client.gui.GuiGraphicsExtractor innerFill (Lnet/minecraft/client/gui/GuiPipeline;Lnet/minecraft/client/gui/render/TextureSetup;IIIIILjava/lang/Integer;)V
    param 6 argb_color
 target_method net.minecraft.client.gui.GuiGraphicsExtractor text (Lnet/minecraft/client/gui/Font;Ljava/lang/String;III)V
    param 4 argb_color
@@ -166,34 +166,34 @@ target_method net.minecraft.client.gui.GuiGraphicsExtractor textWithWordWrap (Ln
    param 5 argb_color
 target_method net.minecraft.client.gui.GuiGraphicsExtractor textWithBackdrop (Lnet/minecraft/client/gui/Font;Lnet/minecraft/network/chat/Component;IIII)V
    param 5 argb_color
-target_method net.minecraft.client.gui.GuiGraphicsExtractor blit (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/resources/Identifier;IIFFIIIII)V
+target_method net.minecraft.client.gui.GuiGraphicsExtractor blit (Lnet/minecraft/client/gui/GuiPipeline;Lnet/minecraft/resources/Identifier;IIFFIIIII)V
    param 10 argb_color
-target_method net.minecraft.client.gui.GuiGraphicsExtractor blit (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/resources/Identifier;IIFFIIIIIII)V
+target_method net.minecraft.client.gui.GuiGraphicsExtractor blit (Lnet/minecraft/client/gui/GuiPipeline;Lnet/minecraft/resources/Identifier;IIFFIIIIIII)V
    param 12 argb_color
-target_method net.minecraft.client.gui.GuiGraphicsExtractor blitSprite (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/resources/Identifier;IIIII)V
+target_method net.minecraft.client.gui.GuiGraphicsExtractor blitSprite (Lnet/minecraft/client/gui/GuiPipeline;Lnet/minecraft/resources/Identifier;IIIII)V
    param 6 argb_color
-target_method net.minecraft.client.gui.GuiGraphicsExtractor blitSprite (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/resources/Identifier;IIIIIIIII)V
+target_method net.minecraft.client.gui.GuiGraphicsExtractor blitSprite (Lnet/minecraft/client/gui/GuiPipeline;Lnet/minecraft/resources/Identifier;IIIIIIIII)V
    param 10 argb_color
-target_method net.minecraft.client.gui.GuiGraphicsExtractor blitSprite (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;IIIII)V
+target_method net.minecraft.client.gui.GuiGraphicsExtractor blitSprite (Lnet/minecraft/client/gui/GuiPipeline;Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;IIIII)V
    param 6 argb_color
-target_method net.minecraft.client.gui.GuiGraphicsExtractor blitSprite (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;IIIIIIIII)V
+target_method net.minecraft.client.gui.GuiGraphicsExtractor blitSprite (Lnet/minecraft/client/gui/GuiPipeline;Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;IIIIIIIII)V
    param 10 argb_color
-target_method net.minecraft.client.gui.GuiGraphicsExtractor blitNineSlicedSprite (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;Lnet/minecraft/client/resources/metadata/gui/GuiSpriteScaling$NineSlice;IIIII)V
+target_method net.minecraft.client.gui.GuiGraphicsExtractor blitNineSlicedSprite (Lnet/minecraft/client/gui/GuiPipeline;Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;Lnet/minecraft/client/resources/metadata/gui/GuiSpriteScaling$NineSlice;IIIII)V
    param 7 argb_color
-target_method net.minecraft.client.gui.GuiGraphicsExtractor blitNineSliceInnerSegment (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/client/resources/metadata/gui/GuiSpriteScaling$NineSlice;Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;IIIIIIIIIII)V
+target_method net.minecraft.client.gui.GuiGraphicsExtractor blitNineSliceInnerSegment (Lnet/minecraft/client/gui/GuiPipeline;Lnet/minecraft/client/resources/metadata/gui/GuiSpriteScaling$NineSlice;Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;IIIIIIIIIII)V
    param 13 argb_color
-target_method net.minecraft.client.gui.GuiGraphicsExtractor blitTiledSprite (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;IIIIIIIIIII)V
+target_method net.minecraft.client.gui.GuiGraphicsExtractor blitTiledSprite (Lnet/minecraft/client/gui/GuiPipeline;Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;IIIIIIIIIII)V
    param 12 argb_color
-target_method net.minecraft.client.gui.GuiGraphicsExtractor innerBlit (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/resources/Identifier;IIIIFFFFI)V
+target_method net.minecraft.client.gui.GuiGraphicsExtractor innerBlit (Lnet/minecraft/client/gui/GuiPipeline;Lnet/minecraft/resources/Identifier;IIIIFFFFI)V
    param 10 argb_color
-target_method net.minecraft.client.gui.GuiGraphicsExtractor innerBlit (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lcom/mojang/renderpearl/api/textures/GpuTextureView;Lcom/mojang/renderpearl/api/textures/GpuSampler;IIIIFFFFI)V
+target_method net.minecraft.client.gui.GuiGraphicsExtractor innerBlit (Lnet/minecraft/client/gui/GuiPipeline;Lcom/mojang/renderpearl/api/textures/GpuTextureView;Lcom/mojang/renderpearl/api/textures/GpuSampler;IIIIFFFFI)V
    param 11 argb_color
-target_method net.minecraft.client.gui.GuiGraphicsExtractor innerTiledBlit (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lcom/mojang/renderpearl/api/textures/GpuTextureView;Lcom/mojang/renderpearl/api/textures/GpuSampler;IIIIIIFFFFI)V
+target_method net.minecraft.client.gui.GuiGraphicsExtractor innerTiledBlit (Lnet/minecraft/client/gui/GuiPipeline;Lcom/mojang/renderpearl/api/textures/GpuTextureView;Lcom/mojang/renderpearl/api/textures/GpuSampler;IIIIIIFFFFI)V
    param 13 argb_color
 
-target_method net.minecraft.client.renderer.state.gui.BlitRenderState <init> (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/client/gui/render/TextureSetup;Lorg/joml/Matrix3x2f;IIIIFFFFILnet/minecraft/client/gui/navigation/ScreenRectangle;)V
+target_method net.minecraft.client.renderer.state.gui.BlitRenderState <init> (Lnet/minecraft/client/gui/GuiPipeline;Lnet/minecraft/client/gui/render/TextureSetup;Lorg/joml/Matrix3x2f;IIIIFFFFILnet/minecraft/client/gui/navigation/ScreenRectangle;)V
    param 11 argb_color
-target_method net.minecraft.client.renderer.state.gui.BlitRenderState <init> (Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;Lnet/minecraft/client/gui/render/TextureSetup;Lorg/joml/Matrix3x2fc;IIIIFFFFILnet/minecraft/client/gui/navigation/ScreenRectangle;Lnet/minecraft/client/gui/navigation/ScreenRectangle;)V
+target_method net.minecraft.client.renderer.state.gui.BlitRenderState <init> (Lnet/minecraft/client/gui/GuiPipeline;Lnet/minecraft/client/gui/render/TextureSetup;Lorg/joml/Matrix3x2fc;IIIIFFFFILnet/minecraft/client/gui/navigation/ScreenRectangle;Lnet/minecraft/client/gui/navigation/ScreenRectangle;)V
    param 11 argb_color
 target_method net.minecraft.client.renderer.state.gui.BlitRenderState color ()I
    return argb_color

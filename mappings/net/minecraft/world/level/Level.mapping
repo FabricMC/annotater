@@ -59,14 +59,6 @@ CLASS net/minecraft/world/level/Level
 		COMMENT Checks if entities of the given `type` exist in `bb`.
 		COMMENT
 		COMMENT This has the same performance cost as [`getEntities`][#getEntities(net.minecraft.world.level.entity.EntityTypeTest, net.minecraft.world.phys.AABB, java.util.function.Predicate, java.util.List, int)] with `maxResults` set to 1.
-	METHOD isDebug ()Z
-		COMMENT Checks if this level is a debug level.
-		COMMENT
-		COMMENT Debug levels are not modifiable. They have a barrier layer at y=60,
-		COMMENT and lists all possible block states in game at y=70, helpful for finding
-		COMMENT block rendering and model errors.
-		COMMENT
-		COMMENT @see net.minecraft.world.level.levelgen.DebugLevelSource
 	METHOD isInSpawnableBounds (Lnet/minecraft/core/BlockPos;)Z
 		COMMENT {@return whether the `pos` is in spawnable bounds}
 		COMMENT

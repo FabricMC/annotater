@@ -4,8 +4,8 @@ group int
    @scope class net.minecraft.client.gui.screens.reporting.ChatSelectionScreen
    @scope class net.minecraft.client.gui.screens.reporting.ChatSelectionScreen$ChatSelectionList
    @scope class net.minecraft.client.gui.screens.reporting.ChatSelectionScreen$ChatSelectionList$DividerEntry
-   @scope method net.minecraft.client.gui.screens.reporting.ChatSelectionScreen$ChatSelectionList$MessageEntry extractContent (Lnet/minecraft/client/gui/GuiGraphicsExtractor;IIZF)V
-   @scope method net.minecraft.client.gui.screens.reporting.ChatSelectionScreen$ChatSelectionList$MessageHeadingEntry extractContent (Lnet/minecraft/client/gui/GuiGraphicsExtractor;IIZF)V
+   @scope method net.minecraft.client.gui.screens.reporting.ChatSelectionScreen$ChatSelectionList$MessageEntry extractContent (Lnet/minecraft/client/gui/GuiGraphicsExtractor;Z)V
+   @scope method net.minecraft.client.gui.screens.reporting.ChatSelectionScreen$ChatSelectionList$MessageHeadingEntry extractContent (Lnet/minecraft/client/gui/GuiGraphicsExtractor;Z)V
    net.minecraft.client.gui.Font.lineHeight:instance
 group int
    @scope class net.minecraft.client.gui.screens.reporting.ChatSelectionScreen$ChatSelectionList

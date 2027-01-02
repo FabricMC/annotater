@@ -9,5 +9,5 @@ group int
    net.minecraft.client.gui.screens.debug.GameModeSwitcherScreen.SLOT_PADDING
    net.minecraft.client.gui.screens.debug.GameModeSwitcherScreen.SLOT_AREA_PADDED
 group int
-   @scope method net.minecraft.client.gui.screens.debug.GameModeSwitcherScreen extractRenderState (Lnet/minecraft/client/gui/GuiGraphicsExtractor;IIF)V
+   @scope method net.minecraft.client.gui.screens.debug.GameModeSwitcherScreen extractRenderState (Lnet/minecraft/client/gui/GuiGraphicsExtractor;)V
    net.minecraft.client.gui.screens.debug.GameModeSwitcherScreen.HELP_TIPS_OFFSET_Y
