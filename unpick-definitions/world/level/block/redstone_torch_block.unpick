@@ -1,0 +1,10 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.level.block.RedstoneTorchBlock
+   net.minecraft.world.level.block.RedstoneTorchBlock.RECENT_TOGGLE_TIMER
+   net.minecraft.world.level.block.RedstoneTorchBlock.MAX_RECENT_TOGGLES
+   net.minecraft.world.level.block.RedstoneTorchBlock.RESTART_DELAY
+group int
+   @scope method net.minecraft.world.level.block.RedstoneTorchBlock neighborChanged (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/Block;Lnet/minecraft/world/level/redstone/Orientation;Z)V
+   net.minecraft.world.level.block.RedstoneTorchBlock.TOGGLE_DELAY

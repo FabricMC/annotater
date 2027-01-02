@@ -1,0 +1,15 @@
+unpick v4
+
+group float
+   @scope class net.minecraft.world.level.block.PointedDripstoneBlock
+   net.minecraft.world.level.block.PointedDripstoneBlock.DRIP_PROBABILITY_PER_ANIMATE_TICK
+   net.minecraft.world.level.block.PointedDripstoneBlock.DRIP_PROBABILITY_PER_ANIMATE_TICK_IF_UNDER_LIQUID_SOURCE
+   net.minecraft.world.level.block.PointedDripstoneBlock.MINIMUM_TRANSFER_PROBABILITY_PER_RANDOM_TICK
+group int
+   @scope method net.minecraft.world.level.block.PointedDripstoneBlock findFillableCauldronBelowStalactiteTip (Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/material/Fluid;)Lnet/minecraft/core/BlockPos;
+   @scope method net.minecraft.world.level.block.PointedDripstoneBlock findStalactiteTipAboveCauldron (Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;)Lnet/minecraft/core/BlockPos;
+   net.minecraft.world.level.block.PointedDripstoneBlock.MAX_SEARCH_LENGTH_BETWEEN_STALACTITE_TIP_AND_CAULDRON
+group int
+   @scope method net.minecraft.world.level.block.PointedDripstoneBlock maybeTransferFluid (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;F)V
+   @scope method net.minecraft.world.level.block.PointedDripstoneBlock getFluidAboveStalactite (Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;)Ljava/util/Optional;
+   net.minecraft.world.level.block.PointedDripstoneBlock.MAX_SEARCH_LENGTH_WHEN_CHECKING_DRIP_TYPE

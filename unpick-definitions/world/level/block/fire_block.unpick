@@ -1,0 +1,19 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.level.block.FireBlock tick (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;Lnet/minecraft/util/RandomSource;)V
+   @scope method net.minecraft.world.level.block.FireBlock checkBurnOut (Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;ILnet/minecraft/util/RandomSource;I)V
+   net.minecraft.world.level.block.FireBlock.MAX_AGE
+group int ignite_odds
+   net.minecraft.world.level.block.FireBlock.IGNITE_INSTANT
+   net.minecraft.world.level.block.FireBlock.IGNITE_EASY
+   net.minecraft.world.level.block.FireBlock.IGNITE_MEDIUM
+   net.minecraft.world.level.block.FireBlock.IGNITE_HARD
+group int burn_odds
+   net.minecraft.world.level.block.FireBlock.BURN_INSTANT
+   net.minecraft.world.level.block.FireBlock.BURN_EASY
+   net.minecraft.world.level.block.FireBlock.BURN_MEDIUM
+   net.minecraft.world.level.block.FireBlock.BURN_HARD
+target_method net.minecraft.world.level.block.FireBlock setFlammable (Lnet/minecraft/world/level/block/Block;II)V
+   param 1 ignite_odds
+   param 2 burn_odds

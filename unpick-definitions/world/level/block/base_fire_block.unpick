@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.level.block.BaseFireBlock
+   net.minecraft.world.level.block.BaseFireBlock.SECONDS_ON_FIRE

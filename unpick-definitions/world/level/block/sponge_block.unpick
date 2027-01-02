@@ -1,0 +1,6 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.level.block.SpongeBlock removeWaterBreadthFirstSearch (Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;)Z
+   net.minecraft.world.level.block.SpongeBlock.MAX_DEPTH
+   net.minecraft.world.level.block.SpongeBlock.MAX_COUNT + 1

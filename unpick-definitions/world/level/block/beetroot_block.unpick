@@ -1,0 +1,6 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.level.block.BeetrootBlock <clinit> ()V
+   @scope method net.minecraft.world.level.block.BeetrootBlock getMaxAge ()I
+   net.minecraft.world.level.block.BeetrootBlock.MAX_AGE

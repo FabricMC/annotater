@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.level.block.LiquidBlock tryScheduleBubbleBlockColumn (Lnet/minecraft/world/level/ScheduledTickAccess;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;)V
+   net.minecraft.world.level.block.LiquidBlock.BUBBLE_COLUMN_CHECK_DELAY

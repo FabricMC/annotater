@@ -1,0 +1,8 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.level.block.EyeblossomBlock tryChangingState (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;Lnet/minecraft/util/RandomSource;)Z
+   net.minecraft.world.level.block.EyeblossomBlock.EYEBLOSSOM_XZ_RANGE
+   net.minecraft.world.level.block.EyeblossomBlock.EYEBLOSSOM_Y_RANGE
+   -net.minecraft.world.level.block.EyeblossomBlock.EYEBLOSSOM_XZ_RANGE
+   -net.minecraft.world.level.block.EyeblossomBlock.EYEBLOSSOM_Y_RANGE

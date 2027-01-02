@@ -1,0 +1,8 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.level.block.CandleBlock getShape (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/phys/shapes/CollisionContext;)Lnet/minecraft/world/phys/shapes/VoxelShape;
+   net.minecraft.world.level.block.CandleBlock.MIN_CANDLES
+group int
+   @scope method net.minecraft.world.level.block.CandleBlock canBeReplaced (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/item/context/BlockPlaceContext;)Z
+   net.minecraft.world.level.block.CandleBlock.MAX_CANDLES

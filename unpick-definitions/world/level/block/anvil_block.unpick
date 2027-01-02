@@ -1,0 +1,6 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.level.block.AnvilBlock falling (Lnet/minecraft/world/entity/item/FallingBlockEntity;)V
+   net.minecraft.world.level.block.AnvilBlock.FALL_DAMAGE_PER_DISTANCE
+   net.minecraft.world.level.block.AnvilBlock.FALL_DAMAGE_MAX

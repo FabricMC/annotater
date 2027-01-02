@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.level.block.StemBlock
+   net.minecraft.world.level.block.StemBlock.MAX_AGE

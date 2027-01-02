@@ -1,0 +1,14 @@
+unpick v4
+
+group double
+   @scope class net.minecraft.world.level.block.HoneyBlock
+   -net.minecraft.world.level.block.HoneyBlock.SLIDE_STARTS_WHEN_VERTICAL_SPEED_IS_AT_LEAST
+   net.minecraft.world.level.block.HoneyBlock.MIN_FALL_SPEED_TO_BE_CONSIDERED_SLIDING
+   -net.minecraft.world.level.block.HoneyBlock.MIN_FALL_SPEED_TO_BE_CONSIDERED_SLIDING
+   -net.minecraft.world.level.block.HoneyBlock.THROTTLE_SLIDE_SPEED_TO
+group int
+   @scope class net.minecraft.world.level.block.HoneyBlock
+   net.minecraft.world.level.block.HoneyBlock.SLIDE_ADVANCEMENT_CHECK_INTERVAL
+group float
+   @scope class net.minecraft.world.level.block.HoneyBlock
+   net.minecraft.world.entity.LivingEntity.BASE_VERTICAL_AIR_DRAG

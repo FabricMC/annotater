@@ -1,0 +1,11 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.level.block.IcicleBlock getMaxGrowthLength ()I
+   net.minecraft.world.level.block.IcicleBlock.MAX_GROWING_LENGTH
+group int
+   @scope method net.minecraft.world.level.block.IcicleBlock isTooBright (Lnet/minecraft/world/level/LevelReader;Lnet/minecraft/core/BlockPos;)Z
+   net.minecraft.world.level.block.IcicleBlock.BREAKS_IF_ABOVE_LIGHT_LEVEL
+group float
+   @scope method net.minecraft.world.level.block.IcicleBlock animateTick (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/util/RandomSource;)V
+   net.minecraft.world.level.block.IcicleBlock.DRIP_PROBABILITY_PER_ANIMATE_TICK

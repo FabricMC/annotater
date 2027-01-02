@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.level.block.CrackingIceBlock
+   net.minecraft.world.level.block.CrackingIceBlock.MAX_AGE

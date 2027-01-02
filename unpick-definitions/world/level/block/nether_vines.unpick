@@ -1,0 +1,10 @@
+unpick v4
+
+group double
+   @scope class net.minecraft.world.level.block.NetherVines
+   net.minecraft.world.level.block.NetherVines.BONEMEAL_GROW_PROBABILITY_DECREASE_RATE
+
+group double
+   @scope class net.minecraft.world.level.block.TwistingVinesBlock
+   @scope class net.minecraft.world.level.block.WeepingVinesBlock
+   net.minecraft.world.level.block.NetherVines.GROW_PER_TICK_PROBABILITY

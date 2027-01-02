@@ -1,0 +1,6 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.level.block.RespawnAnchorBlock getScaledChargeLevel (Lnet/minecraft/world/level/block/state/BlockState;I)I
+   net.minecraft.world.level.block.RespawnAnchorBlock.MIN_CHARGES
+   net.minecraft.world.level.block.RespawnAnchorBlock.MAX_CHARGES

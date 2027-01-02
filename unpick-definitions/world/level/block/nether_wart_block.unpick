@@ -1,0 +1,6 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.level.block.NetherWartBlock isRandomlyTicking (Lnet/minecraft/world/level/block/state/BlockState;)Z
+   @scope method net.minecraft.world.level.block.NetherWartBlock randomTick (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;Lnet/minecraft/util/RandomSource;)V
+   net.minecraft.world.level.block.NetherWartBlock.MAX_AGE

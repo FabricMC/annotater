@@ -1,0 +1,11 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.level.block.SnifferEggBlock isReadyToHatch (Lnet/minecraft/world/level/block/state/BlockState;)Z
+   net.minecraft.world.level.block.SnifferEggBlock.MAX_HATCH_LEVEL
+
+group int
+   @scope class net.minecraft.world.level.block.SnifferEggBlock
+   net.minecraft.world.level.block.SnifferEggBlock.REGULAR_HATCH_TIME_TICKS
+   net.minecraft.world.level.block.SnifferEggBlock.BOOSTED_HATCH_TIME_TICKS
+   net.minecraft.world.level.block.SnifferEggBlock.RANDOM_HATCH_OFFSET_TICKS

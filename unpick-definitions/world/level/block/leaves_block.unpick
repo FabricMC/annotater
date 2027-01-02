@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.level.block.LeavesBlock
+   net.minecraft.world.level.block.LeavesBlock.DECAY_DISTANCE

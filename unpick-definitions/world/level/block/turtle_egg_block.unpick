@@ -1,0 +1,8 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.level.block.TurtleEggBlock randomTick (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;Lnet/minecraft/util/RandomSource;)V
+   net.minecraft.world.level.block.TurtleEggBlock.MAX_HATCH_LEVEL
+group int
+   @scope class net.minecraft.world.level.block.TurtleEggBlock
+   net.minecraft.world.level.block.TurtleEggBlock.MAX_EGGS

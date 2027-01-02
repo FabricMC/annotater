@@ -1,0 +1,6 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.level.block.SulfurSpikeBlock
+   net.minecraft.world.level.block.SulfurSpikeBlock.MAX_GROWING_LENGTH
+   

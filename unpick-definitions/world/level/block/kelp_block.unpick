@@ -1,0 +1,5 @@
+unpick v4
+
+group double
+   @scope class net.minecraft.world.level.block.KelpBlock
+   net.minecraft.world.level.block.KelpBlock.GROW_PER_TICK_PROBABILITY

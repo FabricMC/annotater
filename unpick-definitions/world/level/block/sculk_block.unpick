@@ -1,0 +1,6 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.level.block.SculkBlock canPlaceGrowth (Lnet/minecraft/world/level/LevelAccessor;Lnet/minecraft/core/BlockPos;)Z
+   net.minecraft.world.level.block.SculkBlock.GROWTH_INHIBITOR_RANGE
+   -net.minecraft.world.level.block.SculkBlock.GROWTH_INHIBITOR_RANGE

@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.level.block.BrittleIceBlock getTickDelay (Lnet/minecraft/util/RandomSource;)I
+   net.minecraft.world.level.block.BrittleIceBlock.TICK_DELAY

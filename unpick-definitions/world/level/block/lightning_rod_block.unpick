@@ -1,0 +1,6 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.level.block.LightningRodBlock
+   net.minecraft.world.level.block.LightningRodBlock.ACTIVATION_TICKS
+   net.minecraft.world.level.block.LightningRodBlock.SPARK_CYCLE

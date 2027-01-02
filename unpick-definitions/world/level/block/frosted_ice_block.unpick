@@ -1,0 +1,11 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.level.block.FrostedIceBlock
+   net.minecraft.world.level.block.FrostedIceBlock.NEIGHBORS_TO_AGE
+   net.minecraft.world.level.block.FrostedIceBlock.NEIGHBORS_TO_MELT
+
+group int
+   @scope method net.minecraft.world.level.block.FrostedIceBlock getTickDelay (Lnet/minecraft/util/RandomSource;)I
+   net.minecraft.world.level.block.FrostedIceBlock.MIN_TICK_DELAY
+   net.minecraft.world.level.block.FrostedIceBlock.MAX_TICK_DELAY

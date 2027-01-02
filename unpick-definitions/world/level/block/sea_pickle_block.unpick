@@ -1,0 +1,7 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.level.block.SeaPickleBlock getStateForPlacement (Lnet/minecraft/world/item/context/BlockPlaceContext;)Lnet/minecraft/world/level/block/state/BlockState;
+   @scope method net.minecraft.world.level.block.SeaPickleBlock canBeReplaced (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/item/context/BlockPlaceContext;)Z
+   @scope method net.minecraft.world.level.block.SeaPickleBlock performBonemeal (Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/util/RandomSource;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/block/BonemealSource;)V
+   net.minecraft.world.level.block.SeaPickleBlock.MAX_PICKLES

@@ -1,0 +1,8 @@
+unpick v4
+
+group float
+   @scope class net.minecraft.world.level.block.SweetBerryBushBlock
+   net.minecraft.world.level.block.SweetBerryBushBlock.HURT_SPEED_THRESHOLD
+group int
+   @scope class net.minecraft.world.level.block.SweetBerryBushBlock
+   net.minecraft.world.level.block.SweetBerryBushBlock.MAX_AGE

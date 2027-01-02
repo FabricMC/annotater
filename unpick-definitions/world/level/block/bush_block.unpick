@@ -1,0 +1,5 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.level.block.BushBlock <init> (Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;)V
+   net.minecraft.world.level.block.BushBlock.DEFAULT_SHAPE_HEIGHT

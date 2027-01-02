@@ -1,0 +1,6 @@
+unpick v4
+
+group int
+   @scope class net.minecraft.world.level.block.TripWireHookBlock
+   net.minecraft.world.level.block.TripWireHookBlock.WIRE_DIST_MAX
+   net.minecraft.world.level.block.TripWireHookBlock.RECHECK_PERIOD

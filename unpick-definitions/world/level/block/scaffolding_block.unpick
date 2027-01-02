@@ -1,0 +1,9 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.level.block.ScaffoldingBlock onPlace (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Z)V
+   @scope method net.minecraft.world.level.block.ScaffoldingBlock updateShape (Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/LevelReader;Lnet/minecraft/world/level/ScheduledTickAccess;Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/Direction;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/util/RandomSource;)Lnet/minecraft/world/level/block/state/BlockState;
+   net.minecraft.world.level.block.ScaffoldingBlock.TICK_DELAY
+group int
+   @scope class net.minecraft.world.level.block.ScaffoldingBlock
+   net.minecraft.world.level.block.ScaffoldingBlock.STABILITY_MAX_DISTANCE

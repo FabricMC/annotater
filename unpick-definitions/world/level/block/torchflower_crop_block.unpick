@@ -1,0 +1,8 @@
+unpick v4
+
+group int
+   @scope method net.minecraft.world.level.block.TorchflowerCropBlock <clinit> ()V
+   net.minecraft.world.level.block.TorchflowerCropBlock.MAX_AGE
+group int
+   @scope method net.minecraft.world.level.block.TorchflowerCropBlock getBonemealAgeIncrease (Lnet/minecraft/world/level/Level;)I
+   net.minecraft.world.level.block.TorchflowerCropBlock.BONEMEAL_INCREASE
