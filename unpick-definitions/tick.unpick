@@ -2,10 +2,10 @@ unpick v4
 
 # Ticks Per Second
 group float
-   @scope method net.minecraft.client.gui.Hud extractOverlayMessage (Lnet/minecraft/client/gui/GuiGraphicsExtractor;Lnet/minecraft/client/DeltaTracker;)V
+   @scope method net.minecraft.client.gui.Hud extractOverlayMessage (Lnet/minecraft/client/gui/GuiGraphicsExtractor;)V
    net.minecraft.SharedConstants.TICKS_PER_SECOND
 group int
-   @scope method net.minecraft.client.gui.Hud extractEffects (Lnet/minecraft/client/gui/GuiGraphicsExtractor;Lnet/minecraft/client/DeltaTracker;)V
+   @scope method net.minecraft.client.gui.Hud extractEffects (Lnet/minecraft/client/gui/GuiGraphicsExtractor;)V
    @scope method net.minecraft.commands.arguments.TimeArgument <clinit> ()V
    net.minecraft.SharedConstants.TICKS_PER_SECOND
 group int
@@ -135,6 +135,6 @@ group int
 
 # Demo Total Play Ticks
 group long
-   @scope method net.minecraft.client.gui.Hud extractDemoOverlay (Lnet/minecraft/client/gui/GuiGraphicsExtractor;Lnet/minecraft/client/DeltaTracker;)V
+   @scope method net.minecraft.client.gui.Hud extractDemoOverlay (Lnet/minecraft/client/gui/GuiGraphicsExtractor;)V
    @scope class net.minecraft.server.level.DemoMode
    net.minecraft.server.level.DemoMode.TOTAL_PLAY_TICKS

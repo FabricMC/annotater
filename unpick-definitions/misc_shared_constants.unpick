@@ -157,11 +157,7 @@ target_method net.minecraft.world.level.storage.DataVersion <init> (ILjava/lang/
 group int pack_format_major_version
    net.minecraft.SharedConstants.DATA_PACK_FORMAT_MAJOR
    net.minecraft.SharedConstants.RESOURCE_PACK_FORMAT_MAJOR
-group int pack_format_minor_version
-   net.minecraft.SharedConstants.DATA_PACK_FORMAT_MINOR
-   net.minecraft.SharedConstants.RESOURCE_PACK_FORMAT_MINOR
 target_method net.minecraft.server.packs.metadata.pack.PackFormat of (II)Lnet/minecraft/server/packs/metadata/pack/PackFormat;
    param 0 pack_format_major_version
-   param 1 pack_format_minor_version
 target_method net.minecraft.server.packs.metadata.pack.PackFormat of (I)Lnet/minecraft/server/packs/metadata/pack/PackFormat;
    param 0 pack_format_major_version

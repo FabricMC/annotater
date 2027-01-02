@@ -1,7 +1,7 @@
 unpick v4
 
 group int
-   @scope method com.mojang.blaze3d.vertex.BufferBuilder <init> (Lcom/mojang/blaze3d/vertex/ByteBufferBuilder;Lcom/mojang/renderpearl/api/pipeline/PrimitiveTopology;Lcom/mojang/renderpearl/api/vertex/VertexFormat;)V
+   @scope method com.mojang.blaze3d.vertex.BufferBuilder <init> (Lcom/mojang/blaze3d/vertex/ByteBufferBuilder;Lcom/mojang/renderpearl/api/pipeline/PrimitiveTopology;Lcom/mojang/blaze3d/vertex/VertexFormat;)V
    @scope method com.mojang.blaze3d.vertex.BufferBuilder beginVertex ()J
    @scope method com.mojang.blaze3d.vertex.BufferBuilder build ()Lcom/mojang/blaze3d/vertex/MeshData;
    com.mojang.blaze3d.vertex.BufferBuilder.MAX_VERTEX_COUNT

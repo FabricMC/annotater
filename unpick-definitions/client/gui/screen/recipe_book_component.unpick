@@ -14,7 +14,7 @@ group int
    net.minecraft.client.gui.screens.recipebook.RecipeBookComponent.OFFSET_X_POSITION
    net.minecraft.client.gui.screens.recipebook.RecipeBookComponent.BORDER_WIDTH
 group int
-   @scope method net.minecraft.client.gui.screens.recipebook.RecipeBookComponent lambda$new$0 ()I
+   @scope method net.minecraft.client.gui.screens.recipebook.RecipeBookComponent lambda$new$4 ()I
    net.minecraft.client.gui.screens.recipebook.RecipeBookComponent.TICKS_TO_SWAP_SLOT
 
 group int
@@ -24,12 +24,6 @@ group int
    net.minecraft.client.gui.screens.recipebook.RecipeBookPage.TURN_PAGE_SPRITE_HEIGHT
 
 group int
-   @scope class net.minecraft.client.gui.screens.recipebook.RecipeBookTabButton
-   net.minecraft.client.gui.screens.recipebook.RecipeBookTabButton.WIDTH
-   net.minecraft.client.gui.screens.recipebook.RecipeBookTabButton.HEIGHT
-   net.minecraft.client.gui.screens.recipebook.RecipeBookTabButton.ANIMATION_TIME
-
-group int
    @scope class net.minecraft.client.gui.screens.recipebook.RecipeButton
    net.minecraft.client.gui.screens.recipebook.RecipeButton.ANIMATION_TIME
-   net.minecraft.client.gui.screens.recipebook.RecipeButton.BACKGROUND_SIZE
+   net.minecraft.client.gui.screens.recipebook.RecipeButton.SIZE

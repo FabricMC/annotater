@@ -39,7 +39,7 @@ group int biome_range_check
    @scope method net.minecraft.world.level.levelgen.structure.structures.OceanMonumentStructure findGenerationPoint (Lnet/minecraft/world/level/levelgen/structure/Structure$GenerationContext;)Ljava/util/Optional;
    net.minecraft.world.level.levelgen.structure.structures.OceanMonumentPieces$MonumentBuilding.BIOME_RANGE_CHECK
 
-target_method net.minecraft.world.level.biome.BiomeResolver getBiomesWithin (IIII)Ljava/util/Set;
+target_method net.minecraft.world.level.biome.NoiseBiomeResolver getBiomesWithin (IIII)Ljava/util/Set;
    param 3 biome_range_check
 
 #: Room index

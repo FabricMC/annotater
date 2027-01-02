@@ -7,5 +7,5 @@ group int
    net.minecraft.client.gui.screens.options.LanguageSelectScreen.SEARCH_BOX_HEIGHT
 
 group int
-   @scope method net.minecraft.client.gui.screens.options.LanguageSelectScreen$LanguageSelectionList$Entry extractContent (Lnet/minecraft/client/gui/GuiGraphicsExtractor;IIZF)V
+   @scope method net.minecraft.client.gui.screens.options.LanguageSelectScreen$LanguageSelectionList$Entry extractContent (Lnet/minecraft/client/gui/GuiGraphicsExtractor;Z)V
    net.minecraft.client.gui.Font.lineHeight:instance

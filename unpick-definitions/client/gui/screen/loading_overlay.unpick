@@ -10,7 +10,6 @@ group float
    @scope class net.minecraft.client.gui.screens.LoadingOverlay
    net.minecraft.client.gui.screens.LoadingOverlay.LOGO_QUARTER_FLOAT
    net.minecraft.client.gui.screens.LoadingOverlay.LOGO_OVERLAP
-   net.minecraft.client.gui.screens.LoadingOverlay.SMOOTHING
 
 group long
    @scope class net.minecraft.client.gui.screens.LoadingOverlay

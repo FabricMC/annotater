@@ -11,7 +11,7 @@ group int
     @scope method net.minecraft.client.gui.screens.achievement.StatsScreen getTranslationKey (Lnet/minecraft/stats/Stat;)Ljava/lang/String;
     @scope method net.minecraft.client.gui.screens.inventory.CreativeModeInventoryScreen updateVisibleTags (Ljava/lang/String;)V
     @scope method net.minecraft.client.searchtree.IdSearchTree search (Ljava/lang/String;)Ljava/util/List;
-    @scope method net.minecraft.commands.SharedSuggestionProvider filterResources (Ljava/lang/Iterable;Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Consumer;)V
+    @scope method net.minecraft.commands.suggestions.SuggestionContext filterResources (Ljava/lang/Iterable;Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Consumer;)V
     @scope method net.minecraft.gametest.framework.TestCommand outputTestCoordinates (Lnet/minecraft/commands/CommandSourceStack;Ljava/util/Set;)V
     @scope method net.minecraft.gametest.framework.TestCommand outputPlayerCoordinates (Lnet/minecraft/commands/CommandSourceStack;Ljava/util/Set;)V
     @scope class net.minecraft.resources.Identifier
